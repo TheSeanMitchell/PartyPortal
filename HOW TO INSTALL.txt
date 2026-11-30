@@ -1,14 +1,11 @@
-PARTY PORTAL 3.4.2 - HOW TO INSTALL (29 November 2026)
+Party Portal 3.4.3 - more SWIM runway shows (29 Nov 2026 PST)
 
-Four files, on top of Party Portal 3.4.1 (what the site runs now):
-  index.html     - no repeats: when a video ends (a one-video channel, or a playlist at its end) the tile moves
-                   on to another channel of the same lane, never the same video again
-  channels.json  - the playlists, the same as 3.4.1 (rock 383, bikini runway 241, fashion 119)
-  sw.js          - cache party-portal-v8, so phones and Argus pick up the new page
-  CHANGELOG.md   - the 3.4.2 entry on top
+Upload ONLY channels.json to the PartyPortal GitHub repo, over the 3.4.2 one (keep index.html, sw.js,
+CHANGELOG.md and everything else as they are). The page fetches channels.json network-first, so no cache
+bump is needed - visitors get the new list on their next visit.
 
-1. Open the PartyPortal repository on github.com.
-2. "Add file" -> "Upload files", drag in all four files (they replace the old ones).
-3. "Commit changes".
-
-The site's daily workflow keeps checking every video (curate.py) as before. Nothing else is needed.
+What changed: SWIM 61 channels / 241 videos -> 63 channels / 253 videos (12 official Miami Swim Week runway
+shows, 2016-2026: Montage, Vaida, Luli Fama, Anna, Daze Dayz, Smokke Show, Relleciga, Mineral Melange,
+Supermodel Swimwear, Vichi, Atelier Martinez, Smart Swimsuits). Every one is embeddable, not age-restricted,
+women's swimwear only (frames read by eye), and played on theseanmitchell.github.io in the embed test.
+Every other channel is unchanged.
