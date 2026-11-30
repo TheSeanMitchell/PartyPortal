@@ -1,7 +1,7 @@
 {
  "version": "3.4.0",
- "built_utc": "2026-11-30T03:47:56Z",
- "build_seconds": 38.0,
+ "built_utc": "2026-11-30T03:57:12Z",
+ "build_seconds": 25.7,
  "feeds": {
   "total": 253,
   "returned_items": 239,
@@ -15,27 +15,27 @@
   "hot": 27,
   "tabs": {
    "Las Vegas": 9,
-   "Tickets & Lineups": 8,
-   "Fashion & Swim": 12,
+   "Tickets & Lineups": 7,
+   "Fashion & Swim": 11,
    "Ibiza & Global": 10,
-   "Festivals": 23,
+   "Festivals": 18,
    "Hip-Hop": 7,
-   "Rock": 10,
-   "Retro & Culture": 10,
+   "Rock": 11,
+   "Retro & Culture": 9,
    "Techno & House": 6,
-   "EDM & Dance": 7,
-   "Nightlife & Clubs": 12,
-   "Pop & Tours": 26
+   "EDM & Dance": 6,
+   "Nightlife & Clubs": 15,
+   "Pop & Tours": 31
   },
   "promo_filtered": {
-   "how to watch": 12,
-   "off-topic outlet": 37,
-   "shopping": 36,
-   "promo publisher": 5,
+   "how to watch": 11,
+   "off-topic outlet": 35,
+   "shopping": 37,
+   "promo publisher": 7,
    "horoscope": 4,
    "ticket resale": 2,
    "quiz / poll": 1,
-   "promo code": 5,
+   "promo code": 4,
    "betting": 3,
    "puzzle answers": 2
   }
@@ -43,7 +43,7 @@
  "calendar": {
   "events": 784,
   "festivals": 50,
-  "events_updated": 1796010476,
+  "events_updated": 1796011032,
   "las_vegas": {
    "next_30_days": 291,
    "next_60_days": 441,
@@ -178,8 +178,8 @@
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 497,
-  "videos": 2236,
+  "channels": 499,
+  "videos": 2248,
   "live": 94
  }
 }
