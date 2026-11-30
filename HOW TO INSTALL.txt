@@ -1,12 +1,14 @@
-PARTY PORTAL 3.4.1 - HOW TO INSTALL (27 November 2026)
+PARTY PORTAL 3.4.2 - HOW TO INSTALL (29 November 2026)
 
-Two files, on top of Party Portal 3.4 (upload 3.4 first if it is not on the site yet):
-  channels.json  - the playlists: rock 166 -> 383 videos, bikini runway 150 -> 241, fashion 102 -> 119
-  CHANGELOG.md   - the 3.4.1 entry on top
+Four files, on top of Party Portal 3.4.1 (what the site runs now):
+  index.html     - no repeats: when a video ends (a one-video channel, or a playlist at its end) the tile moves
+                   on to another channel of the same lane, never the same video again
+  channels.json  - the playlists, the same as 3.4.1 (rock 383, bikini runway 241, fashion 119)
+  sw.js          - cache party-portal-v8, so phones and Argus pick up the new page
+  CHANGELOG.md   - the 3.4.2 entry on top
 
 1. Open the PartyPortal repository on github.com.
-2. "Add file" -> "Upload files", drag in channels.json and CHANGELOG.md (they replace the old ones).
+2. "Add file" -> "Upload files", drag in all four files (they replace the old ones).
 3. "Commit changes".
 
-Nothing else is needed: the page fetches channels.json network-first, so visitors get the new playlists on their
-next visit - no cache change in sw.js. The site's daily workflow keeps checking every video (curate.py) as before.
+The site's daily workflow keeps checking every video (curate.py) as before. Nothing else is needed.

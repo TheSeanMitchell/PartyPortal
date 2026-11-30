@@ -1,5 +1,23 @@
 # Changelog
 
+## v3.4.2 — No repeats: an ended video moves on in its lane (29 Nov 2026)
+
+Asked for on 29 November: a one-video bikini or fashion channel could end and come round again while the other
+three tiles played their multi-hour shows - "a single video repeating numerous times while the others play".
+
+### The wall never replays a video back to back
+- When a tile's video ends - a one-video channel, or a playlist at its last video - the tile moves on to another
+  channel of the same lane (a bikini runway stays a bikini runway, a rock set a rock set, a DJ set a DJ set), and
+  starts on a video this device has not seen lately - never the one that just played.
+- Playlists play through their list once and no longer loop back to the start; mid-list they carry on as before.
+- Unchanged: the wall's mix (live rock, a DJ / party lane, a bikini runway and one free tile), the held wall
+  across resizes and reloads, and skip keeping the sound with the tile that had it.
+- Measured in a hidden browser: 17 ends fired across all four tiles - every one moved to another channel of the
+  same lane with a new video, a mid-playlist end stayed, the mix held, sound and mute stayed where they were.
+
+### Also
+- Service worker cache party-portal-v8, so phones pick up the new page.
+
 ## v3.4.1 — Twice the live rock, more bikini runway (27 Nov 2026)
 
 Asked for on 26 November: "a solid doubling" of the rock and bikini lanes so they "never run out of LIVE ROCK and

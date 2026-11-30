@@ -878,7 +878,8 @@ function ppSrc(feed, startV){
     }
     var order=items.slice(k).concat(items.slice(0,k)), first=order[0];
     var rest=order.slice(1).map(function(it){ return it.v; });
-    var f2={embed:'https://www.youtube.com/embed/'+first.v+(rest.length?('?playlist='+rest.join(',')+'&loop=1'):''), len:first.len, cat:feed.cat, live:feed.live};
+    /* 3.4.2: no loop - at the end of its list the tile moves on to another channel of its lane (ppMoveOn) */
+    var f2={embed:'https://www.youtube.com/embed/'+first.v+(rest.length?('?playlist='+rest.join(',')):''), len:first.len, cat:feed.cat, live:feed.live};
     return {src:getFeedSrc(f2), v:first.v, item:first};
   }
   return {src:getFeedSrc(feed), v:ppVidOf(feed), item:null};
@@ -1279,14 +1280,40 @@ function ppSetTile(holder, iframe, feed, keepChannel){
   var cat=holder.querySelector('.pp-inset-cat,.pp-wrcatbadge'); if(cat) cat.textContent=ppCat(feed.cat).label;
   var fav=holder.querySelector('[data-fav-id]'); if(fav){ fav.setAttribute('data-fav-id',feed.id); fav.classList.toggle('pp-tool-on',isFav(feed.id)); fav.innerHTML=isFav(feed.id)?'★':'☆'; }
   delete PP_PROGRESS[iframe.src];
-  iframe.src=s.src;
+  iframe.src=s.src; iframe.__ppV=s.v||null; iframe.__ppT=null;
   if(heard) ppKeepSound(iframe, feed.id);
   if(!keepChannel) ppRemember([feed.id]);
   ppRememberV(s.v);
   ppWsSetSlot(iframe, feed, s);   /* 3.4 (F5) */
   setTimeout(function(){ ppHandshake(iframe); }, 1200);
 }
-function ppIsPlaylist(feed){ return !!(feed && ((feed.items && feed.items.length>1) || (feed.maxIdx && feed.maxIdx>1) || /[?&](list|playlist)=/.test(feed.embed||''))); }
+/* 3.4.2 (no repeats): a tile's run is the list in its own src - the video, then playlist=... once, no loop.
+   It has ended when a one-video tile ends or the list's last video ends; then the tile moves on to another
+   channel of the SAME lane (else of its party group), never the video that just played. A YouTube list=
+   embed moves on by itself (the stall check backs it up). */
+function ppOrderOf(src){
+  var m=(src||'').match(/\/embed\/([A-Za-z0-9_-]{11})/), p=(src||'').match(/[?&]playlist=([^&#]*)/), o=m?[m[1]]:[];
+  if(p && p[1]) decodeURIComponent(p[1]).split(',').forEach(function(v){ if(v && o.indexOf(v)<0) o.push(v); });
+  return o;
+}
+function ppAtListEnd(iframe, holder){
+  var src=iframe.src||''; if(/[?&]list=/.test(src)) return false;
+  var o=ppOrderOf(src); if(o.length<2) return true;
+  var cv=iframe.__ppV || (holder||iframe).getAttribute('data-v');
+  return !!cv && o.indexOf(cv)===o.length-1;
+}
+function ppMoveOn(iframe){
+  if(iframe.id==='pp-mp-iframe'){ ppReplaceTile(iframe, false); return; }
+  var holder=iframe.closest('.pp-inset') || iframe.closest('.pp-wrcell'); if(!holder) return;
+  var cur=feedById(holder.getAttribute('data-id')), cat=cur ? cur.cat : holder.getAttribute('data-cat');
+  var was=iframe.__ppV || holder.getAttribute('data-v'), on=ppOnScreen(), pool=getActivePool(), grp=[cat];
+  PP_MIX.forEach(function(l){ if(l.indexOf(cat)>=0) grp=l; });
+  function fresh(f){ var it=ppItems(f); return !on[f.id] && !(cur && f.id===cur.id) && !(it.length===1 && it[0].v===was) && !(!it.length && ppVidOf(f)===was); }
+  var next=ppPick(pool.filter(function(f){ return f.cat===cat && fresh(f); }),1,on)[0]
+        || ppPick(pool.filter(function(f){ return grp.indexOf(f.cat)>=0 && fresh(f); }),1,on)[0];
+  if(!next){ ppReplaceTile(iframe, false); return; }
+  ppSetTile(holder, iframe, next);   /* ppSrc starts on its least-recently-shown video: never the one just played */
+}
 function ppReplaceTile(iframe, dead){
   try {
     if(iframe.id==='pp-mp-iframe'){
@@ -1352,9 +1379,11 @@ window.addEventListener('message', function(e){
   var st=(d.event==='onStateChange') ? d.info : (d.event==='infoDelivery' && typeof info.playerState!=='undefined') ? info.playerState : null;
   if(st===0){
     var ended=ppFrameFromSource(e.source); if(!ended) return;
-    var eh=ended.closest('.pp-inset') || ended.closest('.pp-wrcell'), ef=eh ? feedById(eh.getAttribute('data-id')) : curMobileFeed();
-    if(ppIsPlaylist(ef)) return;      /* playlists move on to their next video by themselves */
-    ppReplaceTile(ended, false); return;
+    var eh=ended.closest('.pp-inset') || ended.closest('.pp-wrcell');
+    if(!ppAtListEnd(ended, eh)) return;      /* a playlist moves on to its next video by itself */
+    var now2=Date.now(); if(ended.__ppEndAt && now2-ended.__ppEndAt<4000) return;   /* one move per end (YouTube reports it twice) */
+    ended.__ppEndAt=now2;
+    ppMoveOn(ended); return;   /* 3.4.2: another channel of the same lane - no repeats */
   }
   if(d.event==='infoDelivery' && typeof info.currentTime==='number'){
     var f=ppFrameFromSource(e.source); if(!f) return;
