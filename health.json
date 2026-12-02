@@ -1,51 +1,53 @@
 {
  "version": "3.4.0",
- "built_utc": "2026-12-01T08:19:55Z",
- "build_seconds": 30.1,
+ "built_utc": "2026-12-02T09:54:04Z",
+ "build_seconds": 30.7,
  "feeds": {
   "total": 253,
-  "returned_items": 241,
-  "empty": 12,
+  "returned_items": 245,
+  "empty": 8,
   "failed": 0,
   "failed_names": []
  },
  "news": {
-  "items": 112,
-  "multi_outlet": 70,
+  "items": 127,
+  "multi_outlet": 73,
   "hot": 69,
   "tabs": {
-   "Las Vegas": 12,
-   "Tickets & Lineups": 5,
-   "Fashion & Swim": 22,
-   "Ibiza & Global": 5,
-   "Festivals": 9,
-   "Hip-Hop": 6,
-   "Rock": 3,
+   "Las Vegas": 13,
+   "Tickets & Lineups": 7,
+   "Fashion & Swim": 10,
+   "Ibiza & Global": 6,
+   "Festivals": 13,
+   "Hip-Hop": 8,
+   "Rock": 6,
    "Retro & Culture": 7,
-   "Techno & House": 5,
-   "EDM & Dance": 6,
-   "Nightlife & Clubs": 6,
-   "Pop & Tours": 26
+   "Techno & House": 8,
+   "EDM & Dance": 5,
+   "Nightlife & Clubs": 7,
+   "Pop & Tours": 37
   },
   "promo_filtered": {
-   "off-topic outlet": 28,
-   "shopping": 71,
-   "promo code": 3,
-   "promo publisher": 8,
-   "how to watch": 10,
-   "ticket how-to": 7,
-   "horoscope": 5,
+   "promo code": 5,
+   "horoscope": 12,
+   "off-topic outlet": 40,
+   "how to watch": 11,
+   "shopping": 56,
+   "ticket how-to": 32,
+   "promo publisher": 3,
+   "quiz / poll": 1,
+   "puzzle answers": 1,
    "ticket resale": 2
   }
  },
  "calendar": {
-  "events": 864,
+  "events": 871,
   "festivals": 50,
-  "events_updated": 1796113195,
+  "events_updated": 1796205244,
   "las_vegas": {
-   "next_30_days": 354,
-   "next_60_days": 527,
-   "next_120_days": 733,
+   "next_30_days": 370,
+   "next_60_days": 540,
+   "next_120_days": 740,
    "venues": 63
   },
   "sources": {
@@ -69,7 +71,7 @@
    "Concerts.Vegas ph-live-at-planet-hollywood": 25,
    "Concerts.Vegas reynolds-hall-at-the-smith-center": 51,
    "Concerts.Vegas myrons-at-the-smith-center": 12,
-   "Concerts.Vegas shows-at-stratosphere": 44,
+   "Concerts.Vegas shows-at-stratosphere": 42,
    "Concerts.Vegas westgate-shows": 29,
    "Concerts.Vegas harrahs": 30,
    "Concerts.Vegas the-showroom-at-the-golden-nugget": 43,
@@ -96,15 +98,15 @@
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 4,
-   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 19,
-   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 26,
-   "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 38,
-   "Concerts.Vegas liv-nightclub-at-fontainebleau": 2,
+   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 23,
+   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 25,
+   "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 37,
+   "Concerts.Vegas liv-nightclub-at-fontainebleau": 1,
    "Concerts.Vegas thomas-mack-center": 29,
-   "Concerts.Vegas sports": 29,
+   "Concerts.Vegas sports": 28,
    "Concerts.Vegas sphere": 30,
    "No Cover zouk-nightclub": 5,
-   "No Cover xs-nightclub": 0,
+   "No Cover xs-nightclub": 6,
    "No Cover omnia-nightclub-las-vegas": 20,
    "No Cover marquee-nightclub-las-vegas": 16,
    "No Cover tao-nightclub-las-vegas": 15,
@@ -133,7 +135,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 6,
-   "Las Vegas (merged)": 725,
+   "Las Vegas (merged)": 732,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -150,18 +152,18 @@
   }
  },
  "onsale": {
-  "alerts": 1,
+  "alerts": 2,
   "sources": {
    "TicketNews": 3,
-   "Google News": 2,
+   "Google News": 4,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
  },
  "tickets": {
   "coming_up": {
-   "7_days": 41,
-   "30_days": 126,
+   "7_days": 40,
+   "30_days": 142,
    "90_days": 269
   },
   "tags_90_days": {
@@ -171,7 +173,7 @@
    "special": 4
   },
   "just_announced": 4,
-  "going_on_sale": 0,
+  "going_on_sale": 1,
   "just_went_on_sale": 1,
   "seen_since": 1795788808
  },
