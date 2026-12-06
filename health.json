@@ -1,52 +1,52 @@
 {
  "version": "3.4.0",
- "built_utc": "2026-12-06T14:57:45Z",
- "build_seconds": 28.6,
+ "built_utc": "2026-12-06T23:48:13Z",
+ "build_seconds": 49.3,
  "feeds": {
   "total": 253,
-  "returned_items": 245,
-  "empty": 8,
+  "returned_items": 247,
+  "empty": 6,
   "failed": 0,
   "failed_names": []
  },
  "news": {
   "items": 140,
-  "multi_outlet": 63,
-  "hot": 48,
+  "multi_outlet": 71,
+  "hot": 44,
   "tabs": {
-   "Las Vegas": 7,
-   "Tickets & Lineups": 6,
-   "Fashion & Swim": 15,
-   "Ibiza & Global": 6,
+   "Las Vegas": 14,
+   "Tickets & Lineups": 7,
+   "Fashion & Swim": 13,
+   "Ibiza & Global": 8,
    "Festivals": 15,
-   "Hip-Hop": 11,
-   "Rock": 14,
-   "Retro & Culture": 5,
-   "Techno & House": 14,
-   "EDM & Dance": 9,
-   "Nightlife & Clubs": 15,
-   "Pop & Tours": 23
+   "Hip-Hop": 15,
+   "Rock": 9,
+   "Retro & Culture": 7,
+   "Techno & House": 6,
+   "EDM & Dance": 8,
+   "Nightlife & Clubs": 9,
+   "Pop & Tours": 29
   },
   "promo_filtered": {
-   "off-topic outlet": 69,
-   "horoscope": 4,
+   "off-topic outlet": 48,
+   "ticket how-to": 6,
    "promo code": 3,
-   "how to watch": 19,
+   "promo publisher": 1,
+   "horoscope": 4,
+   "how to watch": 14,
    "lottery": 1,
    "ticket resale": 2,
-   "ticket how-to": 6,
-   "shopping": 4,
-   "quiz / poll": 1
+   "shopping": 1
   }
  },
  "calendar": {
-  "events": 934,
+  "events": 924,
   "festivals": 50,
-  "events_updated": 1796569065,
+  "events_updated": 1796600893,
   "las_vegas": {
-   "next_30_days": 333,
-   "next_60_days": 539,
-   "next_120_days": 801,
+   "next_30_days": 325,
+   "next_60_days": 531,
+   "next_120_days": 792,
    "venues": 63
   },
   "sources": {
@@ -68,9 +68,9 @@
    "Concerts.Vegas venetian": 30,
    "Concerts.Vegas pearl-concert-theater-at-palms-casino-resort": 20,
    "Concerts.Vegas ph-live-at-planet-hollywood": 25,
-   "Concerts.Vegas reynolds-hall-at-the-smith-center": 49,
-   "Concerts.Vegas myrons-at-the-smith-center": 6,
-   "Concerts.Vegas shows-at-stratosphere": 36,
+   "Concerts.Vegas reynolds-hall-at-the-smith-center": 50,
+   "Concerts.Vegas myrons-at-the-smith-center": 5,
+   "Concerts.Vegas shows-at-stratosphere": 37,
    "Concerts.Vegas westgate-shows": 30,
    "Concerts.Vegas harrahs": 30,
    "Concerts.Vegas the-showroom-at-the-golden-nugget": 42,
@@ -84,11 +84,11 @@
    "Concerts.Vegas primm-valley-event-center": 1,
    "Concerts.Vegas house-of-blues-las-vegas": 30,
    "Concerts.Vegas b-side-room-at-house-of-blues-las-vegas": 1,
-   "Concerts.Vegas brooklyn-bowl-las-vegas": 15,
+   "Concerts.Vegas brooklyn-bowl-las-vegas": 14,
    "Concerts.Vegas cosmopolitan": 14,
    "Concerts.Vegas the-stage-at-zouk-at-resorts-world-las-vegas": 4,
    "Concerts.Vegas a-lot-at-area15": 3,
-   "Concerts.Vegas portal-at-area15": 6,
+   "Concerts.Vegas portal-at-area15": 5,
    "Concerts.Vegas llama-lot": 1,
    "Concerts.Vegas backstage-bar-billiards": 4,
    "Concerts.Vegas bel-aire-backyard": 1,
@@ -98,7 +98,7 @@
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 4,
    "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 20,
-   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 22,
+   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 21,
    "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 26,
    "Concerts.Vegas liv-nightclub-at-fontainebleau": 1,
    "Concerts.Vegas thomas-mack-center": 26,
@@ -124,7 +124,7 @@
    "No Cover drais-after-hours": 0,
    "No Cover drais-beachclub": 0,
    "No Cover on-the-record": 0,
-   "No Cover daylight-beach-club": 13,
+   "No Cover daylight-beach-club": 12,
    "No Cover wet-republic": 0,
    "No Cover omnia-dayclub": 0,
    "No Cover stadium-swim": 0,
@@ -133,9 +133,9 @@
    "No Cover las-vegas-edm-club": 0,
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
-   "Wynn Nightlife XS (official)": 33,
-   "Las Vegas (merged)": 795,
-   "Discotech Miami": 20,
+   "Wynn Nightlife XS (official)": 32,
+   "Las Vegas (merged)": 786,
+   "Discotech Miami": 19,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
    "19hz Bay Area": 15,
@@ -147,14 +147,14 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 2
+   "Las Vegas first seen this build": 0
   }
  },
  "onsale": {
   "alerts": 5,
   "sources": {
    "TicketNews": 4,
-   "Google News": 12,
+   "Google News": 10,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
@@ -162,8 +162,8 @@
  "tickets": {
   "coming_up": {
    "7_days": 49,
-   "30_days": 125,
-   "90_days": 294
+   "30_days": 124,
+   "90_days": 295
   },
   "tags_90_days": {
    "nfr": 19,
@@ -171,7 +171,7 @@
    "nye": 16,
    "special": 3
   },
-  "just_announced": 18,
+  "just_announced": 19,
   "going_on_sale": 2,
   "just_went_on_sale": 3,
   "seen_since": 1795788808
