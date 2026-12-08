@@ -1,11 +1,20 @@
-Party Portal 3.4.3 - more SWIM runway shows (29 Nov 2026 PST)
+Party Portal 3.5 - the whole Las Vegas calendar (7 Dec 2026 PST)
 
-Upload ONLY channels.json to the PartyPortal GitHub repo, over the 3.4.2 one (keep index.html, sw.js,
-CHANGELOG.md and everything else as they are). The page fetches channels.json network-first, so no cache
-bump is needed - visitors get the new list on their next visit.
+Upload these FOUR files to the PartyPortal GitHub repo, over the ones there:
+    bot.py
+    index.html
+    sw.js
+    CHANGELOG.md
+Keep everything else as it is (channels.json, events.json, feed.json, health.json, the .github folder, the icons).
+They were made from your "PartyPortal-main December 7th backup.zip", so nothing newer is overwritten.
 
-What changed: SWIM 61 channels / 241 videos -> 63 channels / 253 videos (12 official Miami Swim Week runway
-shows, 2016-2026: Montage, Vaida, Luli Fama, Anna, Daze Dayz, Smokke Show, Relleciga, Mineral Melange,
-Supermodel Swimwear, Vichi, Atelier Martinez, Smart Swimsuits). Every one is embeddable, not age-restricted,
-women's swimwear only (frames read by eye), and played on theseanmitchell.github.io in the embed test.
-Every other channel is unchanged.
+After uploading: the calendar fills itself at the bot's next run (6:00, 12:00 or 18:00 UTC), or start it now from
+the repo's Actions tab -> the daily content workflow -> "Run workflow". The new service worker (party-portal-v9)
+makes phones pick up the new page on their next visit.
+
+What changed (ORDER-711 A2 - "full 100 percent coverage of all Vegas events"):
+  * 27 more Las Vegas venue listings read, plus O, Mystere and the resort / comedy / magic / burlesque / adult /
+    attractions / this-week listings: measured 1,138 Las Vegas events at 97 venues (was 769 at 63).
+  * Three new groups under "Venues" in the Las Vegas view: Burlesque & adult shows, Comedy & magic, Attractions.
+  * Every new show room counts as "Theaters & shows"; nightly shows still take three lines each.
+Full notes: CHANGELOG.md, v3.5.0.

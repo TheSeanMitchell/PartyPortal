@@ -1859,7 +1859,7 @@ function ppLvParts(ms){ try{ var o={}; new Intl.DateTimeFormat('en-US',{timeZone
 function ppLvDay(ms){ var o=ppLvParts(ms); return o ? o.year+'-'+o.month+'-'+o.day : ppDayKey(new Date(ms)); }
 function ppDayAdd(day, k){ var a=day.split('-'), d=new Date(Date.UTC(+a[0], +a[1]-1, +a[2]+k)); return d.getUTCFullYear()+'-'+('0'+(d.getUTCMonth()+1)).slice(-2)+'-'+('0'+d.getUTCDate()).slice(-2); }
 function ppDayLabel(day, opts){ var a=String(day||'').split('-'); if(a.length<3) return ''; var o=opts||{weekday:'short',month:'short',day:'numeric'}; o.timeZone='UTC'; return new Date(Date.UTC(+a[0], +a[1]-1, +a[2])).toLocaleDateString('en-US', o); }
-var PP_LV_GROUPS=[['nightclub','Nightclubs'],['dayclub','Dayclubs'],['concert','Concerts & arenas'],['theater','Theaters & shows'],['festival','Festivals'],['sports','Sports']];
+var PP_LV_GROUPS=[['nightclub','Nightclubs'],['dayclub','Dayclubs'],['concert','Concerts & arenas'],['theater','Theaters & shows'],['adult','Burlesque & adult shows'],['comedy','Comedy & magic'],['attraction','Attractions'],['festival','Festivals'],['sports','Sports']];  /* 3.5: burlesque, comedy & magic, attractions */
 function ppLvGroup(ev){ if(ev.type==='festival') return 'festival'; if(ev.group) return ev.group; return ev.type==='pool'?'dayclub':ev.type==='club'?'nightclub':ev.type==='sports'?'sports':(ev.type==='residency'||ev.type==='theater')?'theater':'concert'; }
 var PP_REGIONS = [['vegas','Las Vegas'],['ibiza','Ibiza'],['miami','Miami'],['la','LA'],['nyc','NYC'],['world','Worldwide']];
 var PP_TYPES = [['festival','Festival'],['club','Club'],['pool','Dayclub'],['concert','Concert'],['residency','Residency']];
@@ -2113,7 +2113,7 @@ function ppTkWhen(ev){
 function ppTkCard(ev, now){
   var tg=ppTkTags(ev), g=ppLvGroup(ev), lab={nfr:'NFR',holiday:'Holiday',nye:'New Year’s Eve',special:'Special event'};
   var tags=tg.map(function(k){ return '<span class="pp-tk-tag pp-tk-gold">'+escHtml(lab[k]||k)+'</span>'; }).join('')
-    +'<span class="pp-tk-tag">'+escHtml({concert:'Concert',theater:ev.type==='residency'?'Residency':'Show',festival:'Festival',sports:'Sports',nightclub:'Nightclub',dayclub:'Dayclub'}[g]||'Event')+'</span>'
+    +'<span class="pp-tk-tag">'+escHtml({concert:'Concert',theater:ev.type==='residency'?'Residency':'Show',adult:'Burlesque',comedy:'Comedy & magic',attraction:'Attraction',festival:'Festival',sports:'Sports',nightclub:'Nightclub',dayclub:'Dayclub'}[g]||'Event')+'</span>'
     +(ev.seen && now-ev.seen*1000<7*86400000?'<span class="pp-tk-tag pp-tk-new">New</span>':'')
     +(ev.more?'<span class="pp-tk-tag">+'+ev.more+' more dates</span>':'');
   var official=/official/i.test(ev.src||'');

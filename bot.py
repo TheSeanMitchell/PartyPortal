@@ -1669,13 +1669,30 @@ LV_VENUES = [   # first match wins; "Sphere" never matches "Stratosphere Las Veg
     (r"on the record", "On The Record", "club", "nightclub", "https://ontherecordlv.com/"),
     (r"discopussy", "Discopussy", "club", "nightclub", ""),
     (r"ghostbar|forty deuce|vinyl room|foundation room|1 oak|hyde|intrigue|apex|chateau|light nightclub|ebc at night", "", "club", "nightclub", ""),
+    # 3.5 (ORDER-711 A2): the show rooms 3.5 reads (Michael Jackson ONE Theatre, the Atrium Showroom, Bugsy's Cabaret,
+    # the Copa Room...) are theaters, never "concerts & arenas" - last, so every room named above keeps its own place.
+    (r"theat(er|re)|showroom|cabaret|spiegeltent|copa room|showlounge|ballroom", "", "theater", "theater", ""),
 ]
 _LV_VENUE_RES = [(re.compile(rx, re.I), n, t, gname, u) for rx, n, t, gname, u in LV_VENUES]
 _LV_SPORTS = re.compile(r"\bvs\.?\s|\bv\.\s|golden knights|raiders\b|\bufc\b|boxing|\bnfr\b|rodeo|championship|basketball|"
                         r"football|hockey|\bncaa\b|soccer|rugby|wrestling|\bwwe\b|\bpbr\b|nascar|\bbowl game|las vegas bowl|"
                         r"supercross|grand prix|\baces\b|monster jam|tournament", re.I)
 _LV_FEST = re.compile(r"festival|\bfest\b|edc\b|electric daisy", re.I)
-_LV_ARTS = re.compile(r"ballet|nutcracker|symphony|philharmonic|orchestra|the musical\b|\bopera\b", re.I)
+_LV_ARTS = re.compile(r"ballet|nutcracker|symphony|philharmonic|orchestra|the musical\b|\bopera\b|"
+                      r"tournament of kings", re.I)   # 3.5: Excalibur's dinner show, not a tournament
+# 3.5 (ORDER-711 A2): three more calendar groups - burlesque and adult revues, comedy and magic, attractions. A show is
+# placed by its own name, or by a room that only ever holds that kind of show.
+_LV_ADULT = re.compile(r"burlesque|chippendales|thunder from down under|magic mike|^fantasy$|absinthe|sexiest|"
+                       r"strips back|men of the strip|hunks|sex tips|peepshow|drag race|drag brunch|drag show", re.I)
+_LV_ADULT_ROOM = re.compile(r"chippendales theater|magic mike theater|empire strips back", re.I)
+_LV_COMEDY = re.compile(r"comedy|comedian|stand-?up|\bmagic\b|magician|hypnos|hypnotist|illusion|mentalist|carrot top|"
+                        r"penn (&|and) teller|mat franco|criss angel|copperfield|\bpiff\b|tape face|colin cloud|"
+                        r"jabbawockeez|laugh factory|\bimprov\b|ventriloqu", re.I)
+_LV_COMEDY_ROOM = re.compile(r"comedy|laugh factory|magician'?s room|mat franco theater|criss angel theater|"
+                             r"jabbawockeez theater", re.I)
+_LV_ATTRACTION = re.compile(r"exhibition|\b4-?d\b|high roller|zip ?line|battlebots|eiffel tower|bodies|titanic|king tut|"
+                            r"observation deck|thrill ride|escape room|museum", re.I)
+_LV_ATTRACTION_ROOM = re.compile(r"exhibition|4-d theater|high roller|eiffel tower|battlebots arena|museum", re.I)
 
 
 def lv_venue(name):
@@ -1700,6 +1717,13 @@ def lv_event(artist, venue_raw, y, mo, d, hh=None, mi=0, url="", src="", ld_type
         typ, grp = "sports", "sports"
     elif _LV_FEST.search(artist) and grp in ("concert", "festival"):
         grp = "festival"
+    if typ not in ("sports", "pool", "club", "sphere", "arena", "stadium") and grp not in ("festival", "sports"):
+        room = venue_raw or ""       # the show's own name first; a room only when the name says nothing
+        kind = ("adult" if _LV_ADULT.search(artist) else "comedy" if _LV_COMEDY.search(artist) else
+                "attraction" if _LV_ATTRACTION.search(artist) else "adult" if _LV_ADULT_ROOM.search(room) else
+                "comedy" if _LV_COMEDY_ROOM.search(room) else "attraction" if _LV_ATTRACTION_ROOM.search(room) else "")
+        if kind:
+            typ, grp = "theater", kind
     known = hh is not None
     ts = lv_ts(y, mo, d, hh if known else (11 if typ == "pool" else 22 if typ == "club" else 19), mi if known else 0)
     ev = {"artist": artist, "venue": short or venue_raw, "type": typ, "group": grp, "city": "Las Vegas",
@@ -1734,7 +1758,35 @@ LV_CV_PAGES = [
     # 3.4 (F1): Thomas & Mack (the Wrangler NFR, UNLV) is not linked from concerts.vegas/venues/; the sports listing
     # adds Lee's Family Forum, Allegiant and the Speedway; Sphere's venue listing holds more than sphere/schedule/.
     "venue/thomas-mack-center/", "sports/", "venue/sphere/",
+    # 3.5 (ORDER-711 A2, the user 7 Dec 2026: "full 100 percent coverage of all Vegas events" - "every live venue,
+    # ticketed event, attraction, burlesque shows, and every type of event"). MEASURED 7 Dec: concerts.vegas lists
+    # these rooms on venue pages this list never read - the nightly shows, comedy clubs, magic rooms, burlesque and
+    # adult revues and attractions of Luxor, Excalibur, Flamingo, the LINQ, Planet Hollywood, Caesars, Rio, MGM Grand,
+    # Mandalay Bay, Tuscany, Alexis Park, Silver Sevens, Durango, the Strat and Harrah's (each answered with events).
+    "venue/atrium-showroom-at-the-luxor-hotel/", "venue/blue-man-theater-at-the-luxor-hotel/",
+    "venue/bodies-the-exhibition-at-the-luxor-hotel/", "venue/thunderland-showroom-at-excalibur-hotel-casino/",
+    "venue/excalibur-arena-at-excalibur-hotel-casino/", "venue/bugsys-cabaret-at-flamingo-hotel/",
+    "venue/jimmy-kimmels-comedy-club-at-the-linq/", "venue/the-magicians-room-at-the-linq/",
+    "venue/mat-franco-theater-at-the-linq/", "venue/chippendales-theater-at-planet-hollywood-resort-casino/",
+    "venue/saxe-theater-planet-hollywood-resort-casino-events/", "venue/spiegeltent-at-caesars-palace-events/",
+    "venue/comedy-cellar-at-rio-las-vegas-events/", "venue/the-empire-strips-back-at-rio-las-vegas/",
+    "venue/ka-theatre-at-mgm-grand/", "venue/david-copperfield-theater-at-mgm-grand-events/",
+    "venue/house-of-tape-in-the-underground-theater/", "venue/brad-garretts-comedy-club-at-the-mgm-grand/",
+    "venue/michael-jackson-one-theatre-at-mandalay-bay-resort-events/", "venue/copa-room-at-tuscany-suites-casino/",
+    "venue/athena-showlounge-at-alexis-park/", "venue/ahern-luxury-boutique-hotel/",
+    "venue/delirious-comedy-club-silver-sevens-hotel-casino/", "venue/agave-ballroom-at-durango-casino-resort/",
+    "venue/battlebots-arena/", "venue/the-strat-theater-at-stratosphere-las-vegas/",
+    "venue/harrahs-showroom-at-harrahs-las-vegas/",
+    # O (Bellagio) and Mystere (Treasure Island) have no venue page; Magic Mike (Sahara), the Laugh Factory
+    # (Horseshoe), the High Roller, the Eiffel Tower, King Tut and Titanic, Jabbawockeez and the smaller rooms are
+    # only on the resort, category and week listings - read two pages of each (LV_CV_SHORT).
+    "tickets/cirque-du-soleil-o/", "tickets/cirque-du-soleil-mystere/",
+    "shows/sahara/", "shows/horseshoe/", "shows/linq/", "shows/paris/", "shows/luxor/", "city/las-vegas/",
+    "comedy/", "magic-shows/", "burlesque-shows/", "adult-shows/", "attractions/", "this-week/",
 ]
+LV_CV_SHORT = {p: 2 for p in ("shows/sahara/", "shows/horseshoe/", "shows/linq/", "shows/paris/", "shows/luxor/",
+                              "city/las-vegas/", "comedy/", "magic-shows/", "burlesque-shows/", "adult-shows/",
+                              "attractions/", "this-week/")}
 LV_HORIZON_DAYS = 120
 LV_CV_MAX_PAGES = 4
 CV_PAGE_COVER = {}    # 3.4: listing -> the latest start its pages reached, when the page limit or a failure cut it short
@@ -1746,7 +1798,7 @@ def _cv_ld_page(path):
     """One concerts.vegas listing (all its pages up to the horizon) -> Las Vegas events. Never raises."""
     out, horizon = [], time.time() + LV_HORIZON_DAYS * 86400
     complete = False
-    for pg in range(1, LV_CV_MAX_PAGES + 1):
+    for pg in range(1, LV_CV_SHORT.get(path, LV_CV_MAX_PAGES) + 1):
         u = "https://concerts.vegas/" + path + ("" if pg == 1 else "?pagenum=%d" % pg)
         try:
             page = _fetch_page(u)
@@ -2562,7 +2614,7 @@ if __name__ == "__main__":
         _vg_ev = [e for e in _ev.get("events", []) if e.get("region") == "vegas"]
         _now_h = int(time.time())
         health = {
-            "version": "3.4.0",
+            "version": "3.5.0",
             "built_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "build_seconds": round(time.time() - _T0, 1),
             "feeds": {"total": len(CULTURE_SOURCES),

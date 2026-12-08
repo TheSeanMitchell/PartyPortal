@@ -1,5 +1,47 @@
 # Changelog
 
+## v3.5.0 — The whole Las Vegas calendar: shows, burlesque, comedy & magic, attractions (7 Dec 2026)
+
+Asked for on 7 December: "every live venue, ticketed event, attraction, burlesque shows, and every type of event we
+can scan through and find in Las Vegas ... It really needs to have full 100 percent coverage of all Vegas events."
+
+### What the calendar was missing (measured on 7 Dec)
+- The calendar read 54 Concerts.Vegas listings and the nightclub / dayclub calendars: 769 Las Vegas events at 63
+  venues. Whole resorts were never read - Luxor, Excalibur, Flamingo, the LINQ, Sahara, Horseshoe, Mandalay Bay's
+  show room, Caesars' Spiegeltent, Rio's comedy and burlesque rooms, MGM Grand's show rooms, Planet Hollywood's V
+  Theater and Chippendales rooms - so the nightly shows, burlesque revues, comedy clubs, magic rooms and attractions
+  that make up most of what happens on the Strip each night were not on it.
+
+### Now read (each answered with events on 7 Dec)
+- 27 more venue listings: Luxor (Atrium Showroom, Blue Man Theater, Bodies), Excalibur (Thunderland Showroom,
+  Excalibur Arena, 4-D Theater), Flamingo (Bugsy's Cabaret, Flamingo Showroom), the LINQ (Jimmy Kimmel's Comedy
+  Club, the Magician's Room, Mat Franco Theater), Planet Hollywood (Chippendales Theater, V Theater / Saxe Theater),
+  Caesars (Spiegeltent - Absinthe), Rio (Comedy Cellar, The Empire Strips Back), MGM Grand (KA, David Copperfield,
+  the Underground Theater, Brad Garrett's), Mandalay Bay (Michael Jackson ONE), Tuscany (Copa Room), Alexis Park,
+  Silver Sevens (Delirious Comedy Club), Durango (Agave Ballroom), the Ahern, BattleBots Arena, the Strat Theater,
+  Harrah's Showroom.
+- Cirque du Soleil's O (Bellagio) and Mystere (Treasure Island), which have no venue page of their own.
+- Two pages each of the Sahara, Horseshoe, LINQ, Paris and Luxor show listings, the comedy, magic, burlesque, adult
+  and attractions listings and this week's listing - for Magic Mike Live, the Laugh Factory, the High Roller,
+  Jabbawockeez and every smaller room.
+- Measured: 1,138 Las Vegas events at 97 venues (was 769 at 63), gathered in under a minute.
+
+### Three new groups under "Venues" in the Las Vegas view
+- **Burlesque & adult shows** - Absinthe, Chippendales, Fantasy, Magic Mike Live, Rouge, X Burlesque, Zombie
+  Burlesque, Thunder from Down Under, The Empire Strips Back, RuPaul's Drag Race Live.
+- **Comedy & magic** - the comedy clubs (Jimmy Kimmel's, Comedy Cellar, Laugh Factory, Brad Garrett's, Delirious,
+  Wiseguys), Penn & Teller, Mat Franco, Criss Angel, Carrot Top, Mac King, Jabbawockeez, the Magician's Room.
+- **Attractions** - the High Roller, BattleBots, Bodies, Real Bodies, the 4-D Theater.
+- A show is placed by its own name first; a room only when the name says nothing. Every show room new to the
+  calendar counts as Theaters & shows, never Concerts & arenas. Excalibur's Tournament of Kings is a dinner show, not
+  a sports tournament.
+- Nightly shows still take three lines (the next three dates, "and N more"), so the new rooms never flood a day.
+
+### Also
+- Service worker cache party-portal-v9, so phones pick up the new page.
+- Known gaps: the Eiffel Tower Experience, King Tut and Titanic appear only deep in Concerts.Vegas' monthly listings
+  and are not reached yet; Concerts.Vegas' Downtown Las Vegas Events Center listing answers with no events.
+
 ## v3.4.2 — No repeats: an ended video moves on in its lane (29 Nov 2026)
 
 Asked for on 29 November: a one-video bikini or fashion channel could end and come round again while the other

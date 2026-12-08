@@ -2,7 +2,7 @@
    App-shell caching for offline support + faster repeat loads.
    Strategy: navigations & every .json data file = network-first (fresh content),
    static assets = cache-first. */
-var CACHE = 'party-portal-v8';   // 3.4.2: no repeats - an ended tile moves on in its lane
+var CACHE = 'party-portal-v9';   // 3.5: the Las Vegas calendar's burlesque, comedy & magic and attractions
 var SHELL = [
   './',
   'index.html',
