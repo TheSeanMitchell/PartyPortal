@@ -1,22 +1,24 @@
 {
  "version": "3.5.0",
- "built_utc": "2026-12-08T05:24:08Z",
- "build_seconds": 29.3,
+ "built_utc": "2026-12-08T06:03:12Z",
+ "build_seconds": 77.2,
  "feeds": {
   "total": 253,
-  "returned_items": 244,
+  "returned_items": 243,
   "empty": 9,
-  "failed": 0,
-  "failed_names": []
+  "failed": 1,
+  "failed_names": [
+   "Afterlife / Anyma"
+  ]
  },
  "news": {
   "items": 140,
-  "multi_outlet": 97,
-  "hot": 69,
+  "multi_outlet": 95,
+  "hot": 68,
   "tabs": {
-   "Las Vegas": 14,
+   "Las Vegas": 13,
    "Tickets & Lineups": 10,
-   "Fashion & Swim": 9,
+   "Fashion & Swim": 10,
    "Ibiza & Global": 12,
    "Festivals": 13,
    "Hip-Hop": 8,
@@ -30,7 +32,7 @@
   "promo_filtered": {
    "shopping": 3,
    "how to watch": 7,
-   "off-topic outlet": 49,
+   "off-topic outlet": 52,
    "ticket resale": 4,
    "promo code": 2,
    "promo publisher": 4,
@@ -41,13 +43,13 @@
   }
  },
  "calendar": {
-  "events": 1292,
+  "events": 1273,
   "festivals": 48,
-  "events_updated": 1796707448,
+  "events_updated": 1796709792,
   "las_vegas": {
-   "next_30_days": 614,
-   "next_60_days": 864,
-   "next_120_days": 1161,
+   "next_30_days": 609,
+   "next_60_days": 849,
+   "next_120_days": 1142,
    "venues": 99
   },
   "sources": {
@@ -176,7 +178,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 33,
-   "Las Vegas (merged)": 1156,
+   "Las Vegas (merged)": 1137,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -204,16 +206,16 @@
  "tickets": {
   "coming_up": {
    "7_days": 48,
-   "30_days": 125,
-   "90_days": 321
+   "30_days": 124,
+   "90_days": 320
   },
   "tags_90_days": {
    "nfr": 17,
    "holiday": 18,
-   "nye": 19,
+   "nye": 18,
    "special": 3
   },
-  "just_announced": 26,
+  "just_announced": 25,
   "going_on_sale": 2,
   "just_went_on_sale": 3,
   "seen_since": 1795788808
