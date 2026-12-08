@@ -1,5 +1,5 @@
 {
-  "updated": 1796709750,
+  "updated": 1796770379,
   "tabs": [
     "Las Vegas",
     "Tickets & Lineups",
@@ -16,56 +16,1287 @@
   ],
   "items": [
     {
-      "title": "Electric Forest unveils stacked 2027 lineup",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODhncW5hVWRlUjFUVkNtd2Q1d29uNFBaQmd4T3JwT1Y5MGVSSExaS1pXSWJ3d21nRTRDbFF4V2VfaVdOZ3RXS2x0TW4zVVhla2tLTlZ3MGlDUURtdmRObUxBc3RfS2ZLT0wyNDJqbWNBZlN0UHhUYlM2dXpDeTJwblRMelJ5OU9IRGtDOThmUkMxZ29TX1RXOWRfWWNuMlBhOTNpZEJ4clJud0YzS3JzLXRnWQ?oc=5",
-      "src": "We Rave You",
-      "domain": "weraveyou.com",
-      "time": "14 min ago",
+      "title": "Toy Factory Project Announces 13-Date 2027 Tour With Marcus King, Oteil Burbridge and Southern Rock All-Stars",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLWYyS3ZkVUQ5ZVVYcWNxVU5SUENzYWdzU190TjkxOTk0elN5VmM3VzMtUlI1XzlKYkhKVnJ4eExpSS1WWU5QNDZPcVNpc2pobVZSbncxbk8wQTFNNVVNN3FGU05scjNGLUU4ZDZudXg0enQxaXZNZ3NnMVhJYWhlUHNQSDNnbGxkYWhkSGJjelk1VTFUZTIyQWdzMXJtWTdJUmFWbkFkNW1PbjRaMkpBZU9Yb2JhSFpKaEdfTFctWkVmWlJWLVViWXBJd3hKTWlGcUpTQXFaSlY3Nm9VcklhTUt2VEU?oc=5",
+      "src": "That Eric Alper",
+      "domain": "thatericalper.com",
+      "time": "31 min ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796768461,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "The Hype Magazine"
+      ]
+    },
+    {
+      "title": "You, Me, & Harry Announces ‘The Better Place To Be Tour 2027’",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWEzMHRJUmhPMmVPYXlHdE1HaU9TV2YwT2JZRXJ2SFpta19wQkVJd2pfR3RITll2R1BoNE9tbEpPMkp6X09JaEpWSVJKNzdyWUI5NTNOeWw0dm5nTWFBUkN0Ni1zLUhoeWh3cVdEZ0NMcEZSQVVGZ3ptX2xPS2wxM3V1UFpJQ05KR3d6Z1NVX0ZDb19ycjlQdWZMS1kzLTdXMzVHdEdfMlM?oc=5",
+      "src": "Detroit Free Press",
+      "domain": "freep.com",
+      "time": "44 min ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796767684,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Cincinnati Enquirer"
+      ]
+    },
+    {
+      "title": "Drake Is Spotify's Most-Streamed Rap Artist of 2026, Don Toliver's Octane Most-Streamed Rap Album",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2V3OXhPNjdtNVdROTJQbWwzczFlS2U0eGh6LXlNZjJmb2FrYk0yNVZPeXZDVEQweUwzVDVCaHk1RUZnSEhWNEFHR0tMWUhNVWd4VFBHN0JtZlVZYjdtRTBDNTNNN3o4cjhCRmFEenEtNkdMLWc1SUI4Q0djOTFSWHdEZVM5Q1U?oc=5",
+      "src": "XXL Mag",
+      "domain": "xxlmag.com",
+      "time": "1 hr ago",
+      "cat": "Hip-Hop",
+      "hot": true,
+      "ts": 1796766759,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "HotNewHipHop"
+      ]
+    },
+    {
+      "title": "John Summit Purged His Instagram",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNNDBkYU5JeEY3Mkk0aEZyUlFsRVhxYkhydnIxQTZyMGwycE5jdnZwVktYR1diRnFmU2lZeWxmMWJCLUNjcFJzY1dhMEtxNGdlMkFRMF9JQ2xsdDZhQWRPc3FjN3psdm5SZm8wVWlsVW9qLXc?oc=5",
+      "src": "EDMTunes",
+      "domain": "edmtunes.com",
+      "time": "1 hr ago",
+      "cat": "Techno & House",
+      "hot": false,
+      "ts": 1796766355,
+      "tier": 2,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Beyond Creation Add Three Dates To ‘The Aura’ 15th Anniversary Tour",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQjFVTnZOYjBZNkVqTDQwTnVBeVBsMXZwOWJnako1WjlrS0Q5bVRsc1VMTE5XN05kbC01QVBLbjEwV3hhb01HLU8xdE9MaVh1T2EzcWlzckdrZWkxNFBpSEVqelpOUUwxb2VtZThsUjBHZkx0UDFBRlNIQ3Vsdw?oc=5",
+      "src": "The Mosh Network",
+      "domain": "themosh.net",
+      "time": "1 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796766159,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Theprp.com"
+      ]
+    },
+    {
+      "title": "Cryptopsy & Waking The Cadaver To Headline 2027 Shamrock Slaughter Fest",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2EzcVp3dEs5YWZ4M0FCaXBMSk1NWEJId044cU1XY3ZNSzM0cXlaOEQtbmVRMjdMVHVxUFdsZ1BXNzFfME9halhadEpoSVBMeTBDTWFmcm82b193SG1EVEdaSmJ0RWM0MG01SG13SmpCa04xUDRPREdPemFWbDZOSWZtSWI?oc=5",
+      "src": "The Mosh Network",
+      "domain": "themosh.net",
+      "time": "1 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796765575,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Theprp.com"
+      ]
+    },
+    {
+      "title": "Madness Announce 2027 North American Tour",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsV2dkQ01Eam5FZUE1NUZXRTJpNGt1Rng0WFlMbjN1R29ZUEk2Y2tOSER3NXoyWkE0RjVnZGlBSU1KVngwZzZYX3BvQlI3Z1RuTnBzUHZ0VlZXRmJuWDJlSkh4OEpRaWdQc2JraHJkWjA2Ums?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "1 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796765117,
+      "tier": 1,
+      "n": 12,
+      "also": [
+        "mxdwn Music",
+        "The Concert Chronicles",
+        "BLABBERMOUTH.NET",
+        "Exclaim!",
+        "Theprp.com"
+      ]
+    },
+    {
+      "title": "Algoriddim’s djay Pro 6 Maps Song Structure On-Device",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0hTTnQ3WnlUV09IczFBdDVvUGhISWJwYWtYajZIc0V4LVhaSEpnZVV6aVFCWERKTWthbU9Zc1J3aTh2NmZkcXhLZzhsamlQelVOc3RZNnM2dVpSLWx0UzlfVV92SEJtSnhvdHpSd285elFPalFWTHlSWk02NmJlTnVwdDZKck1MWUNJMDNHWlFaQUk?oc=5",
+      "src": "Attack Magazine",
+      "domain": "attackmagazine.com",
+      "time": "1 hr ago",
+      "cat": "Techno & House",
+      "hot": false,
+      "ts": 1796764459,
+      "tier": 2,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Banderas Bay or the Tulum Coast? Haute Retreats Sets Out Mexico for Presidents' Day Week 2027",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oWnFzZ3VrOERneGdyQ0djSU9rdnhlbEhVMVVENGFUdkw1Q3Jkdk81aUxaZ0VlMXRzWVFoa3ZYbm1tVWVRVjRjaTdGMDdrdnJNSFlvZ3kycjFkN2FabU0yVmZxamNzRk0?oc=5",
+      "src": "ADVFN",
+      "domain": "br.advfn.com",
+      "time": "1 hr ago",
+      "cat": "Ibiza & Global",
+      "hot": false,
+      "ts": 1796763900,
+      "tier": 3,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Hard Rock Beach Club upgrade revealed as F1 Miami Grand Prix tickets go on sale",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODZHc2dlRlN0ZVFGbWNqOE9Bcm05YmV4VFJOeFdvUmRpWHVkbkljdW5TY1FYbzJFTHVydFk4RXlwVENJb3pfaXNBRGdRaHpqU3lkd0dmc09GNG5LekFEWWVzU0NMY2llRU9vVDJRcUFkVFNXdWRsUVNVR1JXRG83V9IBgAFBVV95cUxNdTJHbGtBZWJhYnI1b3l4TE5jNXhqWmFPeFgyeWVua1ZacXpoZjV5QjRfVE4tdmVXaUgtNE1CNGlkTXZ0VDNaTE1GRHJzbTZyendtYjFzbHZRNEc2TUYzNk5QRzhob1ZHMEhXM0gwR3FTb3BVQ1djcmZ2a3Z4NkdJUA?oc=5",
+      "src": "Miami Herald",
+      "domain": "miamiherald.com",
+      "time": "1 hr ago",
       "cat": "Tickets & Lineups",
       "hot": true,
-      "ts": 1796708883,
+      "ts": 1796763759,
+      "tier": 3,
+      "n": 9,
+      "also": [
+        "stupidDOPE",
+        "The Business Journals",
+        "Sports Business Journal",
+        "Joe's Daily",
+        "CBS News"
+      ]
+    },
+    {
+      "title": "Iron Maiden won’t record another album, retired drummer Nicko McBrain believes: “it’ll be more touring than going and doing another album”",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ05YeFZDWkRaejV5eHQ3QUZRVU9vRUpoZEJsdEhkVFZPYWwxQldlQ0F5SzBxOUJGTEJ1bFYxWmZ2THoyMnI1N1ZfMVk5LUNmcVZCWE0xVHhiY3Q5NE80bC1OdFlsWEtRc2IxQXRnbmQ2azhuVmhzUWo3c09hN0cyaVp3?oc=5",
+      "src": "Louder",
+      "domain": "loudersound.com",
+      "time": "1 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796763600,
       "tier": 2,
       "n": 3,
       "also": [
-        "Grateful Web",
+        "Wisevoter",
+        "BLABBERMOUTH.NET"
+      ]
+    },
+    {
+      "title": "Who Is Performing at the 2026 Rock & Roll Hall of Fame Induction Ceremony? See the Full Lineup",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WR1k4YWthUVRadk41S1RSaTRLR3BRZW15d08tSXVIZ1A0YWI0d0xiQkg1a0RibVJFcWRrSXA0WTFtMkEwNk8yRXFKMXI2TUZtWlUycTM1b1djLWRpd0xUVmhSR0lJQU5zd3BlUGpoQzVYY25VaUVVR2diZw?oc=5",
+      "src": "Yahoo News UK",
+      "domain": "uk.news.yahoo.com",
+      "time": "1 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796763600,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "WKOW"
+      ]
+    },
+    {
+      "title": "2 Chainz Receives Heartfelt Message and Flowers From Barack and Michelle Obama After Cybertruck Crash",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbnAteFJMc21KT1ZiUGNhenFGWG93Z0V2MEI4Z2ZPckNBTVY0X2VTc2R3cUFxQjlZY29PMlNmTFpPRzQtUDhmd3hiTjIyVGhrUVgwNFJhN1FIRU9ZQ1NLZXRrc1k3R0N0LUhFcGYwSEJSRkZrX2Q5Q2tHT29zZ2p0allHclpwdw?oc=5",
+      "src": "XXL Mag",
+      "domain": "xxlmag.com",
+      "time": "1 hr ago",
+      "cat": "Hip-Hop",
+      "hot": true,
+      "ts": 1796763419,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "Hip-Hop Wired"
+      ]
+    },
+    {
+      "title": "Sydney Festival: MO’JU Sings Bill Withers",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JMmVFVjBmV0RnS2dGVmY5bUl0ZnNHQzBIUHNqT080bHdINHdjRUIxNi1Gd0JGc0k1X2traWtRZjV0c09TYTFsZTlHNk9wTU9jSEJGRk9hWTlWS0k0T3JPclBiVzYxQW1oX1NDREVpbl9jbTNUdTRpMWtlaw?oc=5",
+      "src": "Limelight magazine",
+      "domain": "limelight-arts.com.au",
+      "time": "2 hr ago",
+      "cat": "Ibiza & Global",
+      "hot": false,
+      "ts": 1796762983,
+      "tier": 3,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Sydney Festival: Budjerah Sings Donny Hathway",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2ZDNHYybU9NWUVvRnJkYmtzZ3VQRHpxcDNIQ0hObHBxUXR6Y3N5cEV4QndmWmdrY19EWlBFMk5DWVJkeVRUeDVGV3JLenZzZUxwTDZzejVUdllUV3kxbXh6N05RTFRBVC1yQTlsc0hEZTFTTE9WQ0ZQeUc3QkN2WWlB?oc=5",
+      "src": "Limelight magazine",
+      "domain": "limelight-arts.com.au",
+      "time": "2 hr ago",
+      "cat": "Ibiza & Global",
+      "hot": false,
+      "ts": 1796762902,
+      "tier": 3,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "New Rock Festival Comes To Anne Arundel County",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFpjZ1k4S253V3BBMWlzTjZNSUtuZjBKUkg0SzRTbi1wZ3BlSVlOQThIZExqRW5SbnN6OUZxcTJHVGZZRDBleVRsakZfa1dnVzZ3Y1FEWWhFZEh1YlJOd3pTVTBVc3Q4dW93NW9HT1kzdEtiV2E0dlIwWld2N2cycUd0QzlHLWZIdmfSAZ8BQVVfeXFMTkx3Z1lsZnphaF9RYlo1YnNpQ0h3ZHRsTTFOTk84S1lQN3NNS0V3b1BHU0hzTWlfelJKYkJLdWhRQl9jS2ZjV19JcldCX3JjNEg2aUdiM2V6RVVLbzJJNU11Ny1pNGVRVERuaDNKRnhwTkJnLS16ZFNQSEFkYkxXeDNMQUlMT1dvUFBWVXN3RmNhSklGQnlBb3MwTTM0NHhn?oc=5",
+      "src": "Patch",
+      "domain": "patch.com",
+      "time": "2 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796762625,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Baltimore Sun",
+        "Capital Gazette"
+      ]
+    },
+    {
+      "title": "Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3VDTDI2aWhpaVcxckVJYlNxaFhXakE0SWlvM3JUREZkeWhHRFJXd3gxVnB0TENrMTVZd2xXUUgwUzFIbFo4b1gxM0RoVEdSU05UY2ZXNzFXemdBRExFTlhjVVlFbnZabUZTdjIxbkhEVE1nSVBfTG9Cdzl3V2JUZ2thcGFEeEs3X0cxSGVjUUY1czg?oc=5",
+      "src": "Stereogum",
+      "domain": "stereogum.com",
+      "time": "2 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796761800,
+      "tier": 1,
+      "n": 14,
+      "also": [
+        "Ultimate Classic Rock",
+        "Just Jared",
+        "Bergen Record",
+        "ABC30 Fresno",
+        "The Mercury News"
+      ]
+    },
+    {
+      "title": "Blood Incantation Drops New “Meticulous Soul Devourment” Video to Celebrate 10 Years of ‘Starspawn’",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdkNfN0ZNV1A3Z0pqdUMxaUo4cGpyT1FQc1dRUXkxZGpXcmVFNGJ5M1EtSGxFeWFwUGQ5RnloYVlqbjV4V0FVRXB0SWxULWJSc3lURFJtWjhxRktBNDZnXy1HUUsxSzBvZmFPR1JNTmR6STVmeXBhTHBLTUl1TUtSWlNpdTFBUDZwV1E?oc=5",
+      "src": "Metal Injection",
+      "domain": "metalinjection.net",
+      "time": "2 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796761254,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "Lambgoat",
+        "Theprp.com"
+      ]
+    },
+    {
+      "title": "Phish’s Page McConnell Announces New Solo Album Dirty Keys Feat. Iggy Pop On Two Tracks",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0h2SHJaT3k4U2FlT0pXNnRVV3laTVhlSklsNlM4dkVxeU1mVFhvUWJsQnI3VFJ4Rlc1eVVycUxUZGFiQnZhSzdJWU5mY0FFTTlBLU9NRExmQkxjOEZsdTNNT0ZzYTZlSTNPNVlqTjBTNVdZR2MtMG5Va2NUb2dMX2g2TS05bTJiZmp4MGx6THk3TjlzbUdyNVNXcDM5RVBILUZRZk03RWJCMDZQUG1LWVk0b0w2cWk1TXd4X3dR?oc=5",
+      "src": "Stereogum",
+      "domain": "stereogum.com",
+      "time": "2 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796760840,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "Live For Live Music"
+      ]
+    },
+    {
+      "title": "U2 Adds Stadium Dates To ‘The Greatest Show On Earth World Tour’",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDZPX3VPbkRlWnJ5MU5VU0tBaXpjSUtDUUZqd1Q0SDcxZC1EM1ZvSVlnNms3ZEd1STFMSno4VlhOd2VENFhHaVVhUFlYS2c1eHAwNUlMQjItelJrbUZtemYwVkZXWXJSeEZHbGNTWTZ0dHFXcDlVTHVobXZUR3FmT0dhZjdjYWdJVzF6eU93MWxpRS1YYzFBZHNLUHFwUHJIOGc?oc=5",
+      "src": "Pollstar News",
+      "domain": "news.pollstar.com",
+      "time": "2 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796760355,
+      "tier": 1,
+      "n": 10,
+      "also": [
+        "Daily Breeze",
+        "25YearsLaterSite.com",
+        "antiMusic",
+        "WWLP",
+        "WCVB"
+      ]
+    },
+    {
+      "title": "Molly Santana announces 2027 BLACK PUNK tour",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVprR3pFU1JrTFJNc0ExcjVLbW9JUTlhTUVYcXpxVFQwYWdWRGZmZnh4elR0VXB2UnViQVo4d0YwbGFoS1NhZUh5cjhjS0JqRVVHaFFYZmhuTDVIUFBJa3BaWkk1WDZSaWxvNXZ4aWttQ0VZSnZUaWlfbWo1bEwwejZXb3RwYWZQMFhteA?oc=5",
+      "src": "The Fader",
+      "domain": "thefader.com",
+      "time": "2 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796759952,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "BroadwayWorld",
+        "Hypebeast"
+      ]
+    },
+    {
+      "title": "Garth Brooks Adds 2 Nights at Lenovo Center in Raleigh to 2027 Arena Tour",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczFmMjh2TFhuTU9EOHNfQlVIVk1XdDVwa1RGeUlkbkctTXdLSGp3ZXFHS0VSSV9GaVhHX3Zwb3k2bkE1MmxfSGtSOVFSYU03N0gxTWxtYXgxTEIyTFVnNzNuWHJwVGR6dmE3SjhvZzNSTkVPZ01keWtTMGhOeDdZWjZ2dWVIV1pkX1FZbEZPYVFHTXNZSmNFQ0FDM1pSczRuVEd2UnN3?oc=5",
+      "src": "K104.7",
+      "domain": "k1047.com",
+      "time": "3 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796757924,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Backstage Country",
+        "Country Chord"
+      ]
+    },
+    {
+      "title": "WWE announces seven new dates for the Road to WrestleMania Tour 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObG5ZUDE1cmNxbmplY0VPeFpnR25HNDFXZXZ4cFNEYkVuemNLY3VNZFlKMW44eXYwbVRnSm9BLWJYTk9uQlRGbi0zZ1hjbGdPUmJmeWVlZXNkMUE3cjB2WTAyX1NuWVV6MG1kNUdLUkEtTklKQ0JHS0t3MXFiYTJkMXYzdE5ndmczZjRFLW5NTDdYVDExTm1Pc1Nkd1duZUNRR1pta3R0OVlEd9IBqgFBVV95cUxObG5ZUDE1cmNxbmplY0VPeFpnR25HNDFXZXZ4cFNEYkVuemNLY3VNZFlKMW44eXYwbVRnSm9BLWJYTk9uQlRGbi0zZ1hjbGdPUmJmeWVlZXNkMUE3cjB2WTAyX1NuWVV6MG1kNUdLUkEtTklKQ0JHS0t3MXFiYTJkMXYzdE5ndmczZjRFLW5NTDdYVDExTm1Pc1Nkd1duZUNRR1pta3R0OVlEdw?oc=5",
+      "src": "Wrestling-Online.com",
+      "domain": "wrestling-online.com",
+      "time": "3 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796757761,
+      "tier": 3,
+      "n": 7,
+      "also": [
+        "NDTV Sports",
+        "Wrestleview.com",
+        "Yahoo Sports",
+        "Sports Illustrated",
+        "PWMania"
+      ]
+    },
+    {
+      "title": "Carlos Santana to rock into the new year during Coast-to-Coast Countdown to 2027",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTY5ZnJHaTgtOWpKc04zaTJTTUZZa1FzTDBGSnZuU1dLMS13VTV4eHNXZFZfX3JqdXZ0b3NFZjhDMUMwQ3Vja251U3pET0dIU19HSHlkbW5kMi1PZHNvMGplZ2JzbzNBdVNsVF8zSXdWQWZDdDk3aVpHSmNTZlNjOVV1UVh3VWNvbTVjU3FZUkYxTTMxTzU2Sko0a3hya2pDMnd1ZWpLYmdtcUV5bnFlUTlBNG1obHhCU0ZCb0hJdw?oc=5",
+      "src": "KLAS 8 News Now",
+      "domain": "8newsnow.com",
+      "time": "3 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796757141,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "WANE 15",
+        "WKRG"
+      ]
+    },
+    {
+      "title": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1VfcWRIQnBXUlJwMmNvcXVMM05EN1JlVnVaaEM2V0h3OVV3b0M4WkhOQWhzMnViNkpvWTJWVmlsM2xzM0VsSGcxazNVMnIxMWNsUVJ3aWd2dlBqME9IUlBnZFRQY0xkNzdoSmtrYWRrNnpqT3FWOWZDSlotOHF6akhLeGN4NU1DdjducW5WcFVhd1I5aFViM1V6ZUQ2QzE5b1VUVHA0cW1TU2hNckIxNlRSbVdjTm8?oc=5",
+      "src": "K-Jewel 99.3 FM",
+      "domain": "kjwl.com",
+      "time": "3 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796756883,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "Billboard",
+        "se7en.ws",
+        "WXYZ Channel 7"
+      ]
+    },
+    {
+      "title": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRjNYOVlqUVd2ZU5zeDFvV21Cd2QzNVpfQWFJR2N5WGgwdHpyVHBsTV9QcU1MR0VzejF3eEZWZXdIOWh2MUd3VHdWdVVYNTJFZm80ZlBxb3FpWVpCQUttdzE3T3pHZXN0cFdVcTJrMWs4bkJkSW00QV9VYlhCdjlzd2I1THZHRjFnY2ZVQmFiVm5tcUV2elZB?oc=5",
+      "src": "Rolling Stone",
+      "domain": "rollingstone.com",
+      "time": "3 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796756530,
+      "tier": 1,
+      "n": 8,
+      "also": [
+        "Live Nation Newsroom",
+        "TicketNews",
+        "Glide Magazine",
+        "10tv.com",
+        "Times Union"
+      ]
+    },
+    {
+      "title": "Lynyrd Skynyrd & Foreigner Join Forces For ‘Double Trouble Double Vision’ Tour In 2027",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDhqTEVhdlFOUWVUVFQ0RDNTVHpKYWMwYkZVYnpocGtDOWpGM1hGNEFJSW54QXFVcFczSkRWRVB3eHQ3OXVHSTdsVEU3RG5YUV9FaGowbzBpWGhvXzhmaTRMOVNKSHUtSU0yN3dwY3hTQXpfSzRubk0yeGxqWHBldzJlMUdwNEU1Nlh4Tk9MM1ZGUzhWYllNYXV0VEZqRWhxMUZMNUZlRTNYM1VsSkE2djFLREZyNlBQTnY0WQ?oc=5",
+      "src": "Pollstar News",
+      "domain": "news.pollstar.com",
+      "time": "3 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796756091,
+      "tier": 1,
+      "n": 12,
+      "also": [
+        "Louder",
+        "Live Nation Newsroom",
+        "Yahoo",
+        "JamBase",
+        "Chaoszine"
+      ]
+    },
+    {
+      "title": "Social Distortion Announce Spring 2027 US Tour Dates",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnhTczBsOHdRb19qSk9hTDFHVGJwLVlwOXBUVDJUS2hSSnJObFUyQU9fdzRfT3hELTZ5TU51aXBYLUd4aHdWN2poZUpxeUVzemxRejNwczJldU1vMlplMy1peGxvam9USDVkbXB1cG15QkpPaG9IeXY3MmE2ZDY4d3h3?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "4 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796755718,
+      "tier": 1,
+      "n": 6,
+      "also": [
+        "DRGNews",
+        "Ultimate Classic Rock",
+        "BLABBERMOUTH.NET",
+        "The Music Universe",
+        "Kerrang!"
+      ]
+    },
+    {
+      "title": "Music Video Company Vevo Shutting Down in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NR2hzUzlGZTY4b1pnYmVMRnZmVlQxY3NDc3k2ZnFFdWtyRElvN0pVV0VvZURSMHYyd1JaREp0UlYzOHlfU2FCZDdPNS1lNU1uNU9ocVpYR3FJWVVyT0RvdS15dXhaOEk?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "4 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796755167,
+      "tier": 1,
+      "n": 4,
+      "also": [
+        "Rolling Out",
+        "Variety",
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Heart Announces New Batch of 2027 Tour Dates",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zclN3QVM0ZXpVNFc4NHRoVlRQaWhYRUZVSjFDaEtRLXZzZ0ZDZkVZTEFlSlZkemJXX1JkV0IyeDJGVDhfNVU0QXdJaDF5N1pqM0N0SFNmdDBTX0NaMmtqdFhqd3o?oc=5",
+      "src": "Ultimate Classic Rock",
+      "domain": "ultimateclassicrock.com",
+      "time": "4 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796754746,
+      "tier": 2,
+      "n": 6,
+      "also": [
+        "The Music Universe",
+        "DRGNews",
+        "WUPE",
+        "Sonic Perspectives",
+        "BLABBERMOUTH.NET"
+      ]
+    },
+    {
+      "title": "Riley Green Stops Vegas Show, Makes Rowdy Fan Solemnly Swear to Stop Pushing",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWVwcDBaZ2tVUkZFSWxFaG14cnpWRDduc2NZdUhjLV9ZX1NHQXVYeTFVQ0JiY2xoaEN4VkNfM1k3N3dRbDVvRjhWcWdnMWdRbWRhVnM0aXF4eG1tbUNiREhPekcwa05RZ3dJWEZ0a3BXd1AzN3UyX2VldEVvUHhaMXdzZ2pURS1rSlNFRUdscXpPZ281U0kwMFdMMHoyT3M?oc=5",
+      "src": "JournalArta",
+      "domain": "journalarta.com",
+      "time": "4 hr ago",
+      "cat": "Las Vegas",
+      "hot": true,
+      "ts": 1796754625,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Indie Boulevard Magazine",
         "Wisevoter"
       ]
     },
     {
-      "title": "Slayyyter 2027 Tour Dates, Tickets and Second MSG Show",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUlBYkc0WndDMUh0TnpxNllaZXpjU2pwT2FJYU9mVkxHY1RobEF1NmQtZml1TTZUWFRGVXc5VjNZbXJMSHhMTzlvMUcwV21wSXB5QTA4LTYyWUNPTHcwVnFsWWZKR3ZwWUJJbml0SzZSWVRjSzZIYVNVSmpXQ0x3NHAwZEtFbms?oc=5",
-      "src": "Gayety",
-      "domain": "gayety.com",
-      "time": "1 hr ago",
-      "cat": "Tickets & Lineups",
+      "title": "Scotland’s biggest music festival axed, TRNSMT organisers announce",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWxUUDdEOHdZaGFFWktxVmp2N1kxeVJxRlR4X0pVWFo1b0U0ajBYUnRibm5fZjd3bzFacG0wX0s1OVlvN0xjdTU0WUUzeVNzMGp2dGE2OTJEVHNaai1MXzdsR2pzZU5zWmI0bFhrNVVxZkg0c1Z3WDdTLXZnWVVQRWV6LTA5RDRDdjMyU0FUTU5KQ29ma2ZrOEhjcU00T3NwQWRXaDBoTk5XbXZ4c3pzeg?oc=5",
+      "src": "The Guardian",
+      "domain": "theguardian.com",
+      "time": "4 hr ago",
+      "cat": "Festivals",
       "hot": true,
-      "ts": 1796704557,
-      "tier": 3,
-      "n": 3,
+      "ts": 1796754000,
+      "tier": 1,
+      "n": 11,
       "also": [
-        "The Metalverse",
-        "CultureCues"
+        "The Irish News",
+        "AOL.co.uk",
+        "BBC",
+        "Secret Glasgow",
+        "Billboard"
       ]
     },
     {
-      "title": "Redax & KICK 2x4 All Night Long 360° Underground Warehouse Techno Rave w TBA",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOaTJjbEVUNUh5YjFUUjgxZDlOV2tScXc3TFNKNVVkQndkSnBabXpOVlM2WDlER180NGJTOTRyM3hLaTI3MkE?oc=5",
+      "title": "Amelie Lens, Richie Hawtin and More Announced for 2027 Movement Festival Lineup",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WdFB4cDc5UFQtTENUREJEc1ozSVBOcEdsX20tNzd4a0NjSmlTNmRrTmQ0VXNENXVGZjVvdGRXaTBYYXN2ZDdiQW1DdTJ5Z0RWQnFqWnJGNjlxNWZNZHNiaVBlTQ?oc=5",
+      "src": "EDM.com",
+      "domain": "edm.com",
+      "time": "4 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796753616,
+      "tier": 1,
+      "n": 3,
+      "also": [
+        "AOL.com",
+        "Yahoo"
+      ]
+    },
+    {
+      "title": "3 different ways to celebrate New Year’s Eve in Las Vegas",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanVKOXR0OFlpSHdTQ0l2SksxLXBpMFFENmM4Z0xIMXUtREp3ZDBWS0pyTGUtSzVVckZjY3EtdHl4djJ4VDRKM0cwSTlMd3IxSHRxUWprV0lkamE2UFBtcDR2alpuMWExbHlLazdJSVhnRGxZZEFta2tBVE83bFhfNVBqYWRQRDNYallpbWhBTFA2cXh6bUFuSjg3MzZNblIx0gGmAUFVX3lxTE1LRnFLdlpiemdOMUp6cElob3hKTmtUVTNQNGVqX2FWbjlUSXNMYmtQQmlUeUpuYkZzUE15TFYwdk5RWVVDM2ozQmUweGZxUkFmdWo5cjF1V0VpLVhqWmZKa1FuSm1odjlPU0pZTnNkc0ZQVWIyMTZWRFl3V2Zqem82UmMyT0t0VDRPU2FaZ1hnUEtIRzBuSDVMWjU0bGZNcm95cWY1QWc?oc=5",
+      "src": "KLAS 8 News Now",
+      "domain": "8newsnow.com",
+      "time": "4 hr ago",
+      "cat": "Las Vegas",
+      "hot": true,
+      "ts": 1796753525,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "WATE 6 On Your Side",
+        "FOX4KC.com"
+      ]
+    },
+    {
+      "title": "Scotland’s TRNSMT Festival ending after nearly a decade",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGNPV2FlM1diNlRVU1hqVm9CTDhhZjdIMHhObzQzZGt6cWs1TWd0Mkd1eTlOTkh4QWpReVd5aWttSDl1UFVBUlFrb3hUaWl3WHJibzJsc1FwcWtVQU1hdVZuVVBWR0NPaUNBdnpwaUE1MFdIYTZlamppenE1eDlBVVp2c1laMmRhRG10Ml9QOXE1OTVo?oc=5",
+      "src": "IQ Magazine",
+      "domain": "iqmagazine.com",
+      "time": "5 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796752348,
+      "tier": 1,
+      "n": 3,
+      "also": [
+        "The National Scot",
+        "Yahoo News UK"
+      ]
+    },
+    {
+      "title": "Creed announces 39-date tour with stop in Tampa in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX2l6MEVuSllPUjdvbHkzM3dRTWFEWGptWUdSZVE3WFZUeXNpSl9iY3BCc1BUckp6Z0tFZEhzeGl2b2ZabkplVW9XWEp5ekVBLUtWc25uX0t6eXVsUE5wNExoT0xDdzNHU0VwV0hFV3hLRzZzQ0x6cmtuT3pLUl92ajlKNTk4SHlMU3Y5TGxvM0tlSFhuWENuMnVwbjVGZjI0SnNvNUllenJBMFIzaGo5NEJydEs0SXBzMmc?oc=5",
+      "src": "wtsp.com",
+      "domain": "wtsp.com",
+      "time": "5 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796752320,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "AOL.com",
+        "Niagara Frontier Publications"
+      ]
+    },
+    {
+      "title": "Beck Announces 2027 Spring Tour",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kMlFkOXhZTjV6Nl9FN21Xem16WHZIQzM5aUZXZzByblBSeng0SHNwaEtMSmVEZ0g1WE5XQnNNOW10eVJKQmNUQXRxWEhpSW13MkZia2hjRW9pelE?oc=5",
+      "src": "Ultimate Classic Rock",
+      "domain": "ultimateclassicrock.com",
+      "time": "5 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796749398,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "Treble",
+        "chorus.fm"
+      ]
+    },
+    {
+      "title": "Movement Festival announces headliner, teases event's 2027 lineup",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzdzdC14SFB3ZWRqaTlwbVd3MTF2dDVZdUVRYWFnb0wyWEY2cEFmZFdXM0tmM3pULVpvQVBJaC0td085ZUktTkVRUEdHT2hibFNuTTRhel81V0ZUU1g0cXFwYW9mdmFBZFFDWU4wRTYxTmQyUmxZX3dUZlNtcnNRdGs4Z296Vld2OHNtZnhhSHhCUQ?oc=5",
+      "src": "AOL.com",
+      "domain": "aol.com",
+      "time": "5 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796749309,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Belleville News-Democrat",
+        "The Detroit News"
+      ]
+    },
+    {
+      "title": "Showboat Atlantic City Announces Luxury Beach Club and Pool at Garden Pier for Summer 2027",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazFCZEFHa2dSWW9BU3EteVJ3VVB0elNTaFRLbGVvaUY5U3ZsczFwaW9ERlJUQTFuaUVBODhwMXItVnN5OFJfcXpRbTRaWDQwLWEycDBpdjBuZ0wwMHpURUFsa3Z1UTh1UTB2RE1GMnROcU5YdzRrbXVqamJ4QWhKOElueVhQZEVCQjFYVzBNNF9NRXY0WHJ4LTJRNXBMN2NIT0V4ZXZkVmU4VHJINlY5X3pGSkgyNGd5cVNGbkVLMDFZLWpyUFZR?oc=5",
+      "src": "42 Freeway",
+      "domain": "42freeway.com",
+      "time": "5 hr ago",
+      "cat": "Nightlife & Clubs",
+      "hot": true,
+      "ts": 1796748898,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Wisevoter"
+      ]
+    },
+    {
+      "title": "Tiësto to Open Austin's New United Heritage Hall on February 26",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNay1DQTVNUW5wTFZnMy1Ob1ZwdmFBbW80YjN1VkdSV3A4SGFZak5Jc1I0TmZpb2s0UkZVNUFfcE0tN1YzUTBsTHB4SkNIc05WNUVxaW16S3I3TG41cE1nN3pFTE03cFhhczdEb0x6REwzVjQ2Y1BtbDN2aGc5Y1NxRWNqdnF3ZGxRNVZ2bHdwSVVGSXJiVHRZZzJQSHQ5UkNzSk1ybURLS0VXZw?oc=5",
+      "src": "Beatportal",
+      "domain": "beatportal.com",
+      "time": "6 hr ago",
+      "cat": "EDM & Dance",
+      "hot": true,
+      "ts": 1796748727,
+      "tier": 1,
+      "n": 4,
+      "also": [
+        "EDMTunes",
+        "EDM Identity",
+        "We Rave You"
+      ]
+    },
+    {
+      "title": "Creed 2027 Tour Dates & Tickets: All 39 Shows With Shinedown",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMYXJtQjd4X3owUEFvRTBxN1lUTFhUWUtvNHJyNHdxLTZ4NDl6bmpqVGhtZFNGV19pRlJ5cUF6S2FrNzgxU3pvWk01UEtRYXZ0QjQyS1A3SUh5dw?oc=5",
+      "src": "The Metalverse",
+      "domain": "themetalverse.net",
+      "time": "6 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796748477,
+      "tier": 3,
+      "n": 5,
+      "also": [
+        "Syracuse.com",
+        "Gayety",
+        "Nacionale",
+        "www.razonysaber.com"
+      ]
+    },
+    {
+      "title": "TRNSMT Festival announces that it \"will not return\"",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHhkb0h5SmJka3M2bUpXMmFZa0V6d29Fb0FRbTVPajJRREZIZ2F5Mno4U0ltbjBMTU4ydDJOa3dUNHNadjgtR3RpWU1wMTdsTXB3eUItUXhlYU1DZ2hDNGpmOXl5M0xpVHdRQkstUVBubHRBOGVVbVc0eU1hVlpicV9fVm15ZmEtaEtORk9nRUdRUQ?oc=5",
+      "src": "NME",
+      "domain": "nme.com",
+      "time": "6 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796748176,
+      "tier": 1,
+      "n": 4,
+      "also": [
+        "شبكة تواصل الإخبارية",
+        "Rock Sound",
+        "Nacionale"
+      ]
+    },
+    {
+      "title": "Mariah Carey to Sing National Anthem at Super Bowl 2027",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXBfWEpHaGlydHE2MWZWcDRyTm0tN29VRUFsMXhyRXFjS05jQnhKSEZESFYxZzFTMzdYQ3lOdjJBVHZJVURWbERZejEwVy1PRDNqZnh1RGdpZmZIRlVXNEUwUUJMY2tPUm1qeklIOXlDYU1VeVNRUVBmMFhqUWFhTTQ0a2Nma2ZFRjNWWQ?oc=5",
+      "src": "Pitchfork",
+      "domain": "pitchfork.com",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796748074,
+      "tier": 1,
+      "n": 12,
+      "also": [
+        "Revolt TV",
+        "AllHipHop",
+        "Paste Magazine",
+        "USA Today",
+        "FOX5 Vegas"
+      ]
+    },
+    {
+      "title": "Soul Chemistry: Erykah Badu & The Alchemist Work Their Magic At NPR’s ‘Tiny Desk’",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VeU5Rdmw4NHhBWnBJUTZtZXI5cWJWSkNwQWpnV3lZUWp2RXFkMmJPQ1F3aXhVVWlDbG82SmFrbDJuLVRXNUFxMzZTTU56bnYzd2NMM180cFZ3RFpqWnQ1STB2V194dDd4dU1uMFFkVHlTNFpzMWVR?oc=5",
+      "src": "Hip-Hop Wired",
+      "domain": "hiphopwired.com",
+      "time": "6 hr ago",
+      "cat": "Hip-Hop",
+      "hot": true,
+      "ts": 1796748006,
+      "tier": 2,
+      "n": 4,
+      "also": [
+        "Revolt TV",
+        "AllHipHop",
+        "HotNewHipHop"
+      ]
+    },
+    {
+      "title": "Gatta Morta (Melvins, Butthole Surfers) Announce Inaugural US Tour for Early 2027",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xR3BRcng3bjU0VnhzSWhSa0k2QXkzUllCd0pmbkZwckQ5djBYaTlaaXFMUVp1ai1GakVZQlV4d0Q5TmZzMjdabmJqZUVPUjYyOWc4YXBCRFRWUFl5N0NVdW12T0lTTmxy?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796747470,
+      "tier": 1,
+      "n": 4,
+      "also": [
+        "Metal Injection",
+        "BLABBERMOUTH.NET",
+        "Theprp.com"
+      ]
+    },
+    {
+      "title": "Starset Announces 2027 US Headline Tour With Set It Off + More",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkeV9aVVdtdEo5WjBKVnA2QUJzUFN3T3NLakVrdF9tMG1kWTlWbF9Gc3ptaEtrR0FVUHVHOHhJd2FGTkZyNDBlT3R1T1E2VzdCU2UwMmdUajZjaXdnUkJXdmFKcmp0UGNoSHZhUFFn?oc=5",
+      "src": "Metal Injection",
+      "domain": "metalinjection.net",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796746695,
+      "tier": 2,
+      "n": 4,
+      "also": [
+        "Live Nation Newsroom",
+        "Revolver Magazine",
+        "Rock Sound"
+      ]
+    },
+    {
+      "title": "Flyleaf With Lacy Sturm Announce Final US Leg of 20th Anniversary Tour",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEZrOTFpZERhRkVSOTVYRnlFczZmSmdScld1MVBoVGtfekx5Ny1GQnpUazl3WldXbGJQQy1scFhYZzZZYmlDbk5CVE9YSWRmMHdoN3RuVUxhMkxUYkxoM1Rtd3k4WHh2TTVsWnFlUlNtYlR3VHJHSHd4eENIYjQta1lpeHdhQXhYLTVF?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "6 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796746685,
+      "tier": 1,
+      "n": 7,
+      "also": [
+        "Live Nation Newsroom",
+        "The Mosh Network",
+        "Theprp.com",
+        "TicketNews",
+        "Revolver Magazine"
+      ]
+    },
+    {
+      "title": "The Best Albums of 2026",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93RmZuMVdETmNyc05BeURIWW82cmZXd1JrM2o2WmtMTlNabVFrWG9oWDlZQkI1N0Y3MjBiTEYwal9zMlBOU2s2UmhvRDhZR3NETE1SVjBn?oc=5",
+      "src": "Variety",
+      "domain": "variety.com",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796746680,
+      "tier": 1,
+      "n": 6,
+      "also": [
+        "Yardbarker",
+        "Pitchfork",
+        "Rolling Stone",
+        "Stereogum",
+        "The Fader"
+      ]
+    },
+    {
+      "title": "DJ Snake shares picture of himself with cow ahead of his Indian gigs",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcl9YTTc1R25wdE5RQS1PQ2poRjlfd29kOHNvMjJ4Y2xxaGFPdE5UcGdGakc0azdXdF9YeHU0c0VMVnlxblc4empzMXM1cW5URDM2QkF0b29rSFA5cDgtblc1SmhOeW0xUjQ5c0p6Q29pR3ZmcHJuU1MzN0R0TzZ5ZVBMRUl6dUFLS0dRLWRSLW8wUzROanpUV29UOA?oc=5",
+      "src": "Telangana Today",
+      "domain": "telanganatoday.com",
+      "time": "6 hr ago",
+      "cat": "EDM & Dance",
+      "hot": true,
+      "ts": 1796746429,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Lokmat Times",
+        "The Hawk"
+      ]
+    },
+    {
+      "title": "See Where Foreigner and Lynyrd Skynyrd Will Play on 16-City Encore Summer Tour",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WV0FiT2NidnltUzlIVnU2RWIzZ3RBSjcwZ2NDWjcwRVE4cU5abmoxQUtOVXZldjdmWkNYSUE2dFNMbFR2N2JPVTN1U2hSUGlHMG9mblFCdEZXWnNuekFUc0l0NEVwMGRTTFVLcTdURDM5Z1MxcWc?oc=5",
+      "src": "Ultimate Classic Rock",
+      "domain": "ultimateclassicrock.com",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796746165,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "KSEN AM 1150",
+        "Retro 102.5"
+      ]
+    },
+    {
+      "title": "Katt Williams Hits the Road in 2027 with ‘Katt Williams Live’ Arena Tour",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lQlR5TmlrOU4xS1dOTXlvazVDZTVteXRjX3ZmUGFPdkhvb1ZRWllDakxhc3l0OFlNRnFsZlY1Qkxjc1dORk5CNi1FMUFQVDZZTHVBTW5xOWxaZGtpZkY3WjF1X0pQa1dTanBuag?oc=5",
+      "src": "EURweb",
+      "domain": "eurweb.com",
+      "time": "6 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796745631,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "NewsBreak: Local News & Alerts",
+        "AL.com",
+        "Icon Vs. Icon"
+      ]
+    },
+    {
+      "title": "Ron Wood Announces First North American Solo Tour in 34 Years",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IUXBIUjlVQ0VRQkY1WGVBSkNDcnp1TXNiMWJiZFdBa295b204QUVvT21WMEJudWxDSTc4UWRlRWZoS3loTW1TcEw4cUhkalVGZ3BWNXlOS21VOHI1ZzFSelNZaDhQMkl2aElRLWhZeVoxY1VLSGJn?oc=5",
+      "src": "Rolling Stone Canada",
+      "domain": "ca.rollingstone.com",
+      "time": "7 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796745036,
+      "tier": 1,
+      "n": 11,
+      "also": [
+        "The Music Universe",
+        "Consequence of Sound",
+        "American Songwriter",
+        "Ultimate Classic Rock",
+        "Exclaim!"
+      ]
+    },
+    {
+      "title": "Fleetwood Mac Reunite In New Documentary Teaser",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVlPRzZ2anRaZXE0dVZVT2txYXBTZWloRXgxS1hKVEFmTU5CX1BJY2p2a1JMSE9wTXNUeG1ZT1QtalJ4cjhmOFJyXzJXOWsxUVNIY3dIZHFCS0E5QkV3Sl9WXzdQYTFrZEo2VEZuekRzUzdVQWE0VGRMaWk3TEhUb2xucnQ5YnhYY3c?oc=5",
+      "src": "Stereogum",
+      "domain": "stereogum.com",
+      "time": "7 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796743140,
+      "tier": 1,
+      "n": 7,
+      "also": [
+        "Happy Mag",
+        "Best Classic Bands",
+        "stupidDOPE",
+        "Louder",
+        "Yahoo"
+      ]
+    },
+    {
+      "title": "TRNSMT music festival scrapped after nine years at Glasgow Green",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbURhaExXR0NmQlA4a2tLMEdTMEc5MHRCQnBjbXBKVnQ4YThPaGFOWEVJWG5MNzYyWUdiX29zMmQ2RW1velJZM2JERDFWeGxwb3RwdWxUbnRLeXVCbHVnemtsZ1pRellxMnpNb1pFRmlFaFphb24wT3htMldPb2xSeWhMa1Ziem5xaHNydkJSYWZ4T3B4Um93MGhFZ090SXotRk1wZUNYUDNsUQ?oc=5",
+      "src": "The Times",
+      "domain": "thetimes.com",
+      "time": "7 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796743002,
+      "tier": 3,
+      "n": 5,
+      "also": [
+        "AOL.com",
+        "AOL.co.uk",
+        "Yahoo News New Zealand",
+        "The Independent"
+      ]
+    },
+    {
+      "title": "Enniskillen's Robert Baloucoune joins Sabrina Carpenter at star-studded Dior event",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUndfcV85ZVdTMGF1aWpFRWdadWVGOWZ2NnRDMXE5a3JmNXNBZGUzaWNLc1VJNkIwcVFWV2ZKVmhnMFgwa1BCaHVUMG5wakJhRUJhZl81V1RHOFBRTUM0dFNrU3VuUURsZF92MWxZTTFRWVU5RWF4elRoRlItdWtTbDR5WFhwb2tBRklZaDd4NlhLQ0RLY1NaLWhOcHhkbUx4TjFMRHUwc0xuSjE5OEdXX2xfZVQ?oc=5",
+      "src": "The Impartial Reporter",
+      "domain": "impartialreporter.com",
+      "time": "7 hr ago",
+      "cat": "Fashion & Swim",
+      "hot": true,
+      "ts": 1796741797,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Yahoo"
+      ]
+    },
+    {
+      "title": "Pink Floyd's The Dark Side of the Moon Is First Album to Spend 1,000 Weeks on Billboard 200",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTdUaTA5R2tyX2lhU25yZ0NCSmlRZlE4SGRfZkN1cDdSMk1nblVvbXNpR2k3eWRtYVZ0akw0dWM0TGZyWWRLZnZLLXZmM2JWNGhRdUh6RjU5RmNaQlpjR3Q3VEpFelhVMTlJc2RPRVo4UTRjVDVrOHZwa3FpMEQyZXpQRnhrMzY3VkdZXzhDY0NKOWNPeFJ5dW13?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "8 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796741348,
+      "tier": 1,
+      "n": 6,
+      "also": [
+        "Paste Magazine",
+        "Louder",
+        "Ultimate Classic Rock",
+        "Clash Magazine",
+        "Billboard"
+      ]
+    },
+    {
+      "title": "ATEEZ's Choi San to Address Luxury Fashion Show 'Discrimination' Controversy on Variety Show",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UFd2VjhCOGNRMmRMNWxRNWRMek5NblRyVlVrNXJRMzBKbWVvOVZtN1dvM0FiOUVEekJ5Rm4wS1VDbi02cUxGX2hmVFRFSTRUazA3X010LTNMLUx1ZlpOOQ?oc=5",
+      "src": "Kagit",
+      "domain": "kagit.kr",
+      "time": "8 hr ago",
+      "cat": "Fashion & Swim",
+      "hot": true,
+      "ts": 1796740207,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "KbizoOm",
+        "조선일보"
+      ]
+    },
+    {
+      "title": "How to secure Foo Fighters presale tickets for 2027 ‘Take Cover’ tour dates",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGVCenN1QXlYREIycXMzRWYwZHV4RkJUaUstakxTRXFRajd0a1lsYURpRl9KdDNpd3FRQWpTdzVnTms1bUs1bldIN0pDSGRCYnJWdnZQMU9zYzZGc2p1WXV1VHo3LWp3V1JFekNNUEExYUlSbE1hUmkxLTdUY05qMG9DdUtBYUh1SlZRanp5Ty1XWlYzcFVsUXpWM2JUQ0Z0WUJXNV95TS1sMVdqNFNyVGVFaExRcmNJNDVlQVRHdEFDTGh6UnVkOG130gHeAUFVX3lxTE1zbU5yTEhMd1hSamhrSldiakNYa1Y2bkpudGgta19nbnM0VDhScFBjTkVSbkU1bk5rUGFITDVuSXNXZEJRc2s3UWFxXzJmclJsX20ybE1CanFnWG84NnZkci0zdnI2QllPOUZ0ODdHQldfdDdiWTdkLXdiVWRmRWlNZzVqZFFDSHE1TFZTcUVydVZZZm1SUDBLcVlBQ0M1dmM2UU5JSEdMaHllN0M1QXJMQjRvWjhhcC1CZzdYT1VJVU5DRkg2M3FtSWtxcExQLVFBQl9xVmpFOGcyUnFydw?oc=5",
+      "src": "Syracuse.com",
+      "domain": "syracuse.com",
+      "time": "8 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796740200,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "The Metalverse",
+        "CelebrityAccess",
+        "en.koreaportal.com"
+      ]
+    },
+    {
+      "title": "Electric Forest 2027 lineup revealed. Here's who's performing in 2027",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWdVUWVKS1VSeEp1LVBZbWJWdWZ0UHBqTTFRSkt1ak45THVTY2ZfSFNjV3k3OUNyeFZRdVFuSzdLUDRveFYyN2pXU003elpYRWpMeGdBNWpIWUwtNzl2US0wYW5tNVRpQVFraVQ5N0VTZ3FNeGhuMHJpMWhwOXhQalA5QjBZcXF6Rk91N281bDE4MWkyZHFIR01mMHViTm9jRFlhRkVhano2SFI3X3VZeXdtSm1YRi04OXVOeg?oc=5",
+      "src": "Observer and Eccentric Newspapers",
+      "domain": "hometownlife.com",
+      "time": "8 hr ago",
+      "cat": "Tickets & Lineups",
+      "hot": true,
+      "ts": 1796739840,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Detroit Free Press",
+        "musicfestnews"
+      ]
+    },
+    {
+      "title": "Jon Pardi Announces 2027 ‘Gamblin’ Man Tour’ Dates",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zMDA3Z243N2h0ZGVfWkNDcnd3d2wzUmM2b0RqSGhIZVc1eXhFS1NvdWV0Z2dWUGlhYlI1UTlHdm92cW8wX0JMWXhyM1hsUjhDRkZ5U1A3SmxqR2JfR2QwazJCYlR2ZkFVQW5tTm9HLXQ3cUlWd1JR?oc=5",
+      "src": "uDiscoverMusic",
+      "domain": "udiscovermusic.com",
+      "time": "8 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796738145,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "All Country News",
+        "Country Chord"
+      ]
+    },
+    {
+      "title": "Abington, MA, Fight Club Could Have Become Replay of Station Nightclub Fire, Chief Says",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkFmZ3dtNkpqWWU4VWV0SkdKSG1DZENJczdtQnYwTDNSUHJxdF95UUwtNnhVWmUzZVFFUlppOXY2Y0hrY1FXLUQxQUVfVUtCTkRKUWJkVzR2Y2NhWUlPYW9jTU5RLTRqQXJZWE9fWEhIQ05GRXRjTHcxVDJyeDZ2RmVEQ1NzTV9xaTNIYkxIVUNQN0toc01sSFBqd0xpbmQzVkJKSDVWbF80NzlKeUViZU96T2ZadXhrbGFhSmNhZWF4VXNHUW1mTw?oc=5",
+      "src": "Firehouse.com",
+      "domain": "firehouse.com",
+      "time": "8 hr ago",
+      "cat": "Nightlife & Clubs",
+      "hot": true,
+      "ts": 1796738006,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Boston.com"
+      ]
+    },
+    {
+      "title": "Drake's Five-Minute Fortnite Concert Makes Virtual History!",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4TmgwVHplUjROSXpxV1ZuWmRSeHRKV1NUWGN5bVBJUGpwV2lfOEtxdkUtNHAyMDBXX2h1ZXppZWRHNXFlQ1kyOE9MZTFkRkpHYzhVdFdRc3dxVHVRaXF5Q2FrTDcxaVZHaWRRMWlZRk45RUxfeWZERA?oc=5",
+      "src": "107.5 Kool FM",
+      "domain": "1075koolfm.com",
+      "time": "9 hr ago",
+      "cat": "Hip-Hop",
+      "hot": true,
+      "ts": 1796737334,
+      "tier": 3,
+      "n": 3,
+      "also": [
+        "Modern Ghana",
+        "CBC"
+      ]
+    },
+    {
+      "title": "Ole Miss to play USC in Las Vegas Bowl on New Year’s Eve",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTFReTZiWEZWMFRaazdTdlphbldaN2xOc0xuMDM4ai1fT3QxWXNlZXdYRGJpbm0yNkRXN3BVSy01Q3RQNlJJS1k2clhiUmlYdHhFQTNudEJYbjBFbm5MYVlnMlhHZkdvQTYzSzNSS0ZXWmJQeEt5MEthUFlEaG51Z3ZqbUxRcjM4Q01tRXR3?oc=5",
+      "src": "Commercial Dispatch",
+      "domain": "cdispatch.com",
+      "time": "9 hr ago",
+      "cat": "Las Vegas",
+      "hot": true,
+      "ts": 1796735325,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "12newsnow.com",
+        "fox61.com",
+        "The Natchez Democrat"
+      ]
+    },
+    {
+      "title": "Ozzfest is returning to the UK after 17 years – with Limp Bizkit headlining",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0dBajh3RXFGZEJiUkgwcFZ2Z3FhWkdVNUkyMWlUa2ozMmR3N21SRXo3S3p0TmhhQWluV01qTHJXZW1ZQXI3a2xlRVJpZEdTYVh2U2xhaGZPdXV0cWZrWTRPeG9qSzRMMGhNc0U0Ri1OQ1VMNWl5UzRQODBNX2pwZl83cmZlR0tUWHBsQ21NTmJzZGp3MFE?oc=5",
+      "src": "Time Out Worldwide",
+      "domain": "timeout.com",
+      "time": "11 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796730252,
+      "tier": 1,
+      "n": 8,
+      "also": [
+        "London Evening Standard",
+        "RockShot Magazine",
+        "Paste Magazine",
+        "Billboard",
+        "Entertainment Focus"
+      ]
+    },
+    {
+      "title": "Elton John announces first UK show since Glastonbury set",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanZCblZTTEt1RXdSQnpDd2U1TnVGS1haU2RWckdFYmdTSjYtOWtTYkpaRzh0cnJEcFZPUmpGOW84aGg3b045djFmY2tZRGhTNWNza2VfMHIyUGxnQmVZU0NBcTUyeFo1M0NzTkdZU2lZMXFEMnlQT2k0NENvQ1pNLXR6bk4zZThfWGNoeWxmTQ?oc=5",
+      "src": "Retro Pop",
+      "domain": "retropopmagazine.com",
+      "time": "11 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796727270,
+      "tier": 3,
+      "n": 5,
+      "also": [
+        "www.thecoast.net.nz",
+        "Newswav",
+        "Contactmusic.com",
+        "Female First"
+      ]
+    },
+    {
+      "title": "Mavin Signs Maze x Mxtreme As First-Ever House Act, Expands DJ Roster",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ244dmFYQmlMZUhDTGVpUm5GR19Ya0otM0lxTDZPRk5XeV9ydlJWV2dhMWJKUzF2YVF3QWNtQ2JCeENLMGg2UGluNXhFSGNTeHdYU0p0aWJiQU1JMXB1UWh6dWt0NzVjbGVmWnlqY1RpdXo5cTloRnlwUkctSUtVUGpDOUNTU016ZjV6dnJrMUFFZ2hG?oc=5",
+      "src": "Arise News",
+      "domain": "arise.tv",
+      "time": "12 hr ago",
+      "cat": "EDM & Dance",
+      "hot": true,
+      "ts": 1796726744,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Olorisupergal"
+      ]
+    },
+    {
+      "title": "Fred again.. kicks off India tour with local B2B set & Sidhu Moose Wala tribute",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmF4aWJzZjI5MUhlQzBIcl9LaHhaSmE2cGdtajkyVFVWWEJhU2tTeUwwVVJOWlFrczkxMVhlRW9IVzlEa29aYlhDcFZHcTQyLV9yV3Q5TGxkVUhOODYtcDNsaGNZbl80UzZUX1ZXaWo3aXJIYXM2dkVWcFFqZjQwekp1VFZ0SGZhWjYtaVdhOUdubXEyajdySkhWb0FEWHpfb0ZNNkVaOEQ?oc=5",
+      "src": "Mixmag Asia",
+      "domain": "mixmag.asia",
+      "time": "12 hr ago",
+      "cat": "Techno & House",
+      "hot": true,
+      "ts": 1796724395,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "We Rave You"
+      ]
+    },
+    {
+      "title": "London Defies National Nightlife Decline as Central Late-Night Venues Grow by 3.5%",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGFmMFlvVEtvU1lfMUZwZFE1Vy10cllVUE1rN0p3VVlQemI2ZVM1WEZQVUJUd2lldzhrM1FmLTMzSDhEd3hwcFVncl9kSnBBc0hUOUM0cEpCYlRISjJqRkJValJsbmdaSDVCYjd5TjE1UW5aMkdwN2hkZFkyNzRUZjdUdEJIM0FBSm1uYy16YXhuelVYWXBBUkppMTU3NzhFbmx3UDkxOHY1TmtYaENJ?oc=5",
+      "src": "CLH News",
+      "domain": "catererlicensee.com",
+      "time": "13 hr ago",
+      "cat": "Nightlife & Clubs",
+      "hot": true,
+      "ts": 1796722139,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "MCA Insight"
+      ]
+    },
+    {
+      "title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSUcyczNBTWIyNHBVdnhOSzUxSXEySFVCMFFSTlhGaEpxSGtITDBMNEMtSUZ6TWVrQm1UWVUzVEt4WW5hallOamhoc3YxOEliUVhiTWloampjbzJ3T2dfZ2NyRFYyYlpyYlI4emVXal9nNWwzMUlMbHQ3WlU4bWVrVHVleEtmX3BmRjVxMnRSMGIzRGZGSG1NUg?oc=5",
+      "src": "Billboard",
+      "domain": "billboard.com",
+      "time": "14 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796717027,
+      "tier": 1,
+      "n": 4,
+      "also": [
+        "Backseat Mafia",
+        "theMusic",
+        "Rolling Stone Australia"
+      ]
+    },
+    {
+      "title": "Fashion Commission to Honor Saudi Talent at Mercedes-Benz Saudi Fashion Awards in Riyadh",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdkZhdHlfSlRMU2FobTRtdmVhZWdzNUJBVkQtRDFNRU9VU0k4b0xyWktrc2lYZHVxMVpXQjR3S0xkekE1UWQ5WGV0dGREUVhhNjJrMzVJUFBsNlpuTENsZkZEdWp1RWhxdjZoNDlxeHhRSloxWGxjN3c4UC1BZHMxY1FoQnhxVHpYNko0X2VYak5ROE9aeUludmkta0NPbVR4dmUwV3c3TmhhaERuNmNRV1FqN3h6aWI3aFY2ekdDQQ?oc=5",
+      "src": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "time": "15 hr ago",
+      "cat": "Fashion & Swim",
+      "hot": true,
+      "ts": 1796716049,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "شبكة تواصل الإخبارية",
+        "WE News English",
+        "وكالة الأنباء السعودية"
+      ]
+    },
+    {
+      "title": "Hush with AAT, Easttown & More w Luxor Live, Holandia",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2dUFaRC12QUlqSko2OURHYmpDa293YUp2U1RlT0IwdUNyYnNScGIybnlDU1RPSUk5SjZfOHY5VjVXd0NBdFE?oc=5",
       "src": "Resident Advisor",
       "domain": "pl.ra.co",
-      "time": "1 hr ago",
+      "time": "15 hr ago",
       "cat": "Techno & House",
       "hot": false,
-      "ts": 1796703978,
+      "ts": 1796713103,
       "tier": 1,
       "n": 1,
       "also": []
+    },
+    {
+      "title": "Meute - Techno with a tuba and a trumpet",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ2xrWVZSbWVEYzkzMnVnbFFLczE5N1dDTGQ2bmRUT0NZOXdPVXgwSmY1WW1IajBtdVZfUVgtSG5KcXVWTEZxV1hHalVjT2FUTmctY1RJS1Rub283QXpFb1pUTDk1QWxOMTMyUU90bnNWbjlDaUJ3Y1lQcGpXVnBuRA?oc=5",
+      "src": "DW.com",
+      "domain": "dw.com",
+      "time": "16 hr ago",
+      "cat": "Techno & House",
+      "hot": false,
+      "ts": 1796712545,
+      "tier": 3,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Michael Jackson's Iconic 'Thriller' Jacket Fetches Record $13.3 Million",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYlJ1em9OYnQ2bXdfR0NVWUlfWHMwYzN3bDU2Q2tsMzRRWWRpbGFxQTM0Ti1TVmZ3SXREbEplVC1QQTVDbVM3VHNFTjdaTHlBYjZBd1VPSDJFWnJaMWx3NUY1eElFcFR2Mi1yVWNBVnltaWQ4U1phS19DMlRFZS1kWHIyV2NWTjRWY041R2xfWlZmTmtFa293OS0zbnMxbS1SLUE?oc=5",
+      "src": "Tempo.co English",
+      "domain": "en.tempo.co",
+      "time": "16 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796711707,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "People.com"
+      ]
+    },
+    {
+      "title": "KISS 'End Of The Road' Farewell Tour Documentary Coming To Cinemas In USA, Mexico And Australia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTVzV0tncnBPUkIwelBUX0FJc3J2NWlyQ0xrZnRFbDBwTFZ1UEluQTlpeXZ6WlJLN253S3gySVlFYUcwOW5URF9tMXA1em9rbXdPMEdxVXcxU3NZN1ZhZ0JGc1BheHBuUEtNMHBuM285dmJOZHZEWDhrSVNMSS1sZElnN285OVJNTE9xbnRHaGtDQTk3SmZwRTFqd3REdjRIcUs2LU1vbGFSREVFYjlGd2VpeVVhb2J2LTFSY1hwSQ?oc=5",
+      "src": "BLABBERMOUTH.NET",
+      "domain": "blabbermouth.net",
+      "time": "16 hr ago",
+      "cat": "Retro & Culture",
+      "hot": true,
+      "ts": 1796710499,
+      "tier": 2,
+      "n": 4,
+      "also": [
+        "Chaoszine",
+        "ATV Today",
+        "89 A Rádio Rock"
+      ]
+    },
+    {
+      "title": "Slowly Slowly Plot 2027 Australian Tour",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lV0dzVFNkVmFCdjJkU3p5X3VLMG8zVnJyQ2V0Nzhsb3gyb082N3MxU2JlTEtzYmpLWWFFMjJCbDFoQzFtR1lzQXREWUhIYjFJWElFTFBIdlVXYXZwQXdadkdUYlJjRUlINVdKMjNSVTI0VE5YSzhWNHY4dw?oc=5",
+      "src": "The Note",
+      "domain": "thenote.com.au",
+      "time": "16 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796709874,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ]
+    },
+    {
+      "title": "Forrest Frank Releases New Album 'The Jesus Generation' + Announces New Stadium Tour",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX19JYXUzeUhVU192RjRFYURaQVg4UFhaSnBzQmNrUmtxU2l6cG1KdGhiU1FCdXdvYWJGeHJZZDhqTTBCNkhqV3N4VGlBdVhHUFBYYlVPZDdHQlRDdG05QnlNNTZGUEtuTlNRdDBySmxqOU93MDF6NkVUbjl5VmFRMjViS3huVlVDN1gwblVDZHdVYTR6U0xCOFVxRTFQMHVmelZfUVVyYWZGNW5SS3dnUDdiaEo3MDlOd0d1dg?oc=5",
+      "src": "GodTube.com",
+      "domain": "godtube.com",
+      "time": "16 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796709424,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Charisma Magazine Online"
+      ]
+    },
+    {
+      "title": "MIXMASTERS MIXMANIA SATURDAY",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPbDdEcGFiZjNENUNmeGxaZ2dIcWRhUTBxNllqVWRnUVgwZFdxVVZKbXQ1ZmJiODVLcWRodUlTVzRvajFCUHV2RV9mdllXY19SR0l6YkhGNlRKNG5EUHhfTUNRQlJ6S1FiSTh6NDVNOWd3Vzc0VXMwdnRn?oc=5",
+      "src": "Beatportal",
+      "domain": "beatportal.com",
+      "time": "17 hr ago",
+      "cat": "Techno & House",
+      "hot": false,
+      "ts": 1796708894,
+      "tier": 1,
+      "n": 1,
+      "also": []
+    },
+    {
+      "title": "Roscoe's House of Chicken 'N Waffles",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vS1RvdmMwOUphdmNDeWp2cDQzZm5TcTAwalU3ZU9rV2NOdTJpVXFnd1Z0Nm1KS2dDcnBkU3k1anFydDZUUmpRNmJldVFmRERya0hKWmczenUtYWVZcnozUTZva1J6QnRQOGtQNTFB?oc=5",
+      "src": "Hypebeast",
+      "domain": "hypebeast.com",
+      "time": "18 hr ago",
+      "cat": "Fashion & Swim",
+      "hot": true,
+      "ts": 1796704461,
+      "tier": 2,
+      "n": 2,
+      "also": [
+        "Secret Los Angeles"
+      ]
     },
     {
       "title": "Arjun Rampal surprises crowd with Pakistani hit ‘Alfaaz’ at London DJ set",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTmtvSVR2R1ZnZlh5SklDSW9tdGQ4Y0FBWTM4QmpZVlRubl9ndXRmMUpxOXNnMkJYZllBNUxOSVBjeF9qbnoxYmd2MU9GWWczVW5xc3Y0RlYxRlY1UVVLZ1hibHRWY3Z6N01SSldTd1FKZUEwTlpMSElsb1FBYi1Mcno0TUgxSUJCM3BfNUh4TWxXeVVY?oc=5",
       "src": "ARYnews.tv",
       "domain": "arynews.tv",
-      "time": "1 hr ago",
+      "time": "18 hr ago",
       "cat": "EDM & Dance",
       "hot": true,
       "ts": 1796702836,
@@ -76,40 +1307,22 @@
       ]
     },
     {
-      "title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXc4VVVFeU0wWDlUYlk3TzFXVlRQcVd6MmhVbklsR0xFWTFsd2FnN3ZmN19lWXkwZkk4X3Fxd1JRUGVqZ0ZTcERCaFdBSktTTXpKcEVMWmVsSlZXZXlqbDQyV0Y0SUhzQnd6eHMwc2Z0UFl0LTIwQXBKeXloSkhDX0ZjaUpjSDBCQ1Q0M3BQTV9GaWw4OWd0eEFSWE1ZSkt5V2xzSnpCSWRHQ3hUaWlaSVBUNmoyYnJJLTFtdmFuaWhWMEk?oc=5",
-      "src": "Billboard",
-      "domain": "billboard.com",
-      "time": "1 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796702555,
-      "tier": 1,
-      "n": 5,
-      "also": [
-        "Entertainment Weekly",
-        "AOL.com",
-        "Consequence of Sound",
-        "Variety"
-      ]
-    },
-    {
       "title": "Electric Forest Reveals 2027 Lineup With Martin Garrix, GRiZ, Pretty Lights and More",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0LXJxZUIyZFBKeGMyLWlINGFGbXVELVpwbEZlTzlQTlFOOXNZNEZvTVdwUkdqdVdscVVNRTl2R05CYlczV2xtc1hrNTZTZ1R0N0ZnNWRxQldZdnlUbEZtdg?oc=5",
       "src": "EDM.com",
       "domain": "edm.com",
-      "time": "2 hr ago",
+      "time": "18 hr ago",
       "cat": "Tickets & Lineups",
       "hot": true,
       "ts": 1796702040,
       "tier": 1,
-      "n": 7,
+      "n": 10,
       "also": [
-        "EDM House Network",
+        "Facebook",
+        "Hit Channel",
+        "We Rave You",
         "EDM Identity",
-        "Billboard",
-        "EDMTunes",
-        "El-Balad.com"
+        "Wisevoter"
       ]
     },
     {
@@ -117,29 +1330,46 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zc1BQYXZtbjM5Um5PQWpLRlUxRmp4ZElRYUU5RlFOejl6MVExSUxIUDJfVlJHVEkzOW55RXI4VmV0SkZJN1VKMUIwMUJsOUtJc19uR2cyc2NUZEtLREdVTkxTWkdnb1ZvU3JTMEkyN3RyZzFua3Qw?oc=5",
       "src": "TicketNews",
       "domain": "ticketnews.com",
-      "time": "2 hr ago",
+      "time": "19 hr ago",
       "cat": "Rock",
       "hot": true,
       "ts": 1796701190,
       "tier": 2,
       "n": 2,
       "also": [
-        "105.9 The X"
+        "Metal Insider"
       ]
     },
     {
-      "title": "Sophie Cunningham's Las Vegas night out takes an unexpected turn after she is spotted with NFL star",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObFhiVUdYdTk1cGdLSlVPdHFzMWZHM202RDFWQUpYaHpKcjB0QXhmUVNXRTBMTlY3d3I3dXljYV9iTHJTWGxjVnBOdi1YM243MGNxVGMzVjZvcU1yYU41T2steWttQVR4bjlUU0VsbEVuRXZ0VFdEeHJCcGVFbElUbUdvUEJ5eXpoa1JyWW5qa2VTcThMSHN0cWVHV2FsdGJVOUtMM24xek9odW1vdlNKeThIaFQxcnlILWFkYzVSZGFFRW5oUURBbUYtUldMdjdGWVVfZVRZMEFIS3VRV0VWU2wxT28yMmhuM1A5Mk1OcFd4N0gzekZ0TnBfZkxGcVI5WFM1M0U1Y0xWRm5yZjBFZVpSandxTlXSAZwCQVVfeXFMUGpqcEVfMWtDYUJpYW1WaFV1dWFkSXdOUU1FemkwaXNJdTNlaU9UQmp1MTJhd2t3ZDFsbk1xRlh1Qm9PeVRGVjVZSHVvQUJNeV9EcGRmNG5oamdDLVFra1c3dGtpbDlLREw4QmhhSW9DRU53a1JNWjFydjgyU3huN2FFWkFlRk5kemdpcWdaeG1MTTc0OVJzd0tHTlNQazlnblhVSGxQY1lCczNtaHFDSm82c1ZUNlJkZVN5eFFuS3FmTDl2aEQ5U1RXaVVKb0VCT2tzcF9YR1YwUjd5MkZTX1lZM3duOENXVWRDSUhDR0d4QWJvWG1PUk1tTks0TFFPdzBTRXJYUFo0T1JDR0R5VFZNMnBhdTJmaEE1ZHI?oc=5",
-      "src": "The Times of India",
-      "domain": "timesofindia.indiatimes.com",
-      "time": "2 hr ago",
-      "cat": "Las Vegas",
+      "title": "Kenny Chesney Adds Second Gillette Stadium Show to 2027 Tour",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1RhUzRRU0psT09iUlJac1g5OEdpZ3d5QzBnOW5iaXJTWHJfME9xSHhzSkQ5d0F5N1RfVG42YjZuMW8yWXFicTV5T1dranRGWURSd0lmTHFEaFdRcGJkcm1Cb2I5eE5kYmFYd2lPSzRFN3poZVpxam16X0swdjZnN2hmSEVBb1lOSjBYeVhNdjNBbUc1OXFhdWtaU1Q?oc=5",
+      "src": "TicketNews",
+      "domain": "ticketnews.com",
+      "time": "19 hr ago",
+      "cat": "Pop & Tours",
       "hot": true,
-      "ts": 1796700840,
-      "tier": 3,
+      "ts": 1796700842,
+      "tier": 2,
       "n": 2,
       "also": [
-        "Wisevoter"
+        "Boston 25 News"
+      ]
+    },
+    {
+      "title": "Limp Bizkit To Headline Revived Ozzfest Festival",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTNjS0N6Zy1GQUhqU1NpNl9IZjZVdm1OYk0yTzJOVW94cHUwNjU0OTQ5Mk5sUFFXa1l2M29yVjRaZjVWRFdtajFQYjlvMC1wWTVuRHpHaF9lTVRuVHBsY0lkaEpvaHlubGkyakswOWpqX1p2UUFScC0xYkgyaWc5cFF0QjBnYUVwWjExc3M0YlNieUFZNXpha3ltSG5pTWc?oc=5",
+      "src": "theMusic",
+      "domain": "themusic.com.au",
+      "time": "19 hr ago",
+      "cat": "Festivals",
+      "hot": true,
+      "ts": 1796700244,
+      "tier": 3,
+      "n": 4,
+      "also": [
+        "Punknews.org",
+        "rova",
+        "Milton Keynes Citizen"
       ]
     },
     {
@@ -147,35 +1377,39 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jamV4R21qcHQ1QnNZdHR2NHg2X0RkcVlHTzFDX3RjUlBldUhvVUhrMDJhaWlVVXdqSXhTcUZaTTk3azZNcXF5QXExaXRKTHk3MTZMaUYtckltMzJBX3ZpbXNwM0RfY0xNUU1aWA?oc=5",
       "src": "Rolling Stone Australia",
       "domain": "au.rollingstone.com",
-      "time": "2 hr ago",
+      "time": "19 hr ago",
       "cat": "Pop & Tours",
       "hot": true,
       "ts": 1796699238,
       "tier": 1,
-      "n": 2,
+      "n": 4,
       "also": [
-        "The Note"
+        "The AU Review",
+        "The Note",
+        "ABC News & Headlines – Australian Broadcasting Corporation"
       ]
     },
     {
-      "title": "ANCESTORZ x FUNKY AGAIN 12 hour Afro house special at XOYO - Sunday, Dec 27 2026 | Discotech",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1ZuLVZ3V1JYbzUwcFBSa25ueXdrVXVDYkpZQ3NGbTZRS2lNbURiQkJZNTFLRVdHTjRSeTkya2xwTnpmQlVnQWlEY1l4eVV6WU5KQnpjdURJcmhwTWJIZERUT0FyU2wxSzhnbE1oT0g5dHJzQTVtSm9vb1huWDhvU08tUlFNODcybUxQWFljLTRaY3lBYnBrcG5tWWh0aEVt?oc=5",
-      "src": "Discotech",
-      "domain": "app.discotech.me",
-      "time": "3 hr ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796697994,
-      "tier": 3,
-      "n": 1,
-      "also": []
+      "title": "Lauryn Hill & Wyclef Jean Give Little Haiti A Free Fugees Concert After Cancellation",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95YmhtY1dWOXJKQ3dpX29jSlZENDFoNlJINDFlTERwZWNnVnVuS3hFSmpCVV9PbEFKUmpoT0hIREtHdURhdGJn?oc=5",
+      "src": "AllHipHop",
+      "domain": "allhiphop.com",
+      "time": "20 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796696085,
+      "tier": 2,
+      "n": 2,
+      "also": [
+        "DancehallMag"
+      ]
     },
     {
       "title": "Nicky Rizz Releases 'After Hours' With Fetty Wap",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHNFQzFUdlVEV3RrelJ6bjZWU21LZzBMTm9XbXhWSVR6QXhYa3EzajdjUkh6Y3R0VnhIWWVXT3c2dVdKYzFKb0daMUZLT0FlWkJtV0FtWDIwTXpaQUw4Uzg4MTRNYUctaHVkMF96OEFsV0R1bUI2WEo5ZnlTSEQ5c0o4NA?oc=5",
       "src": "Wisevoter",
       "domain": "wisevoter.com",
-      "time": "3 hr ago",
+      "time": "20 hr ago",
       "cat": "Nightlife & Clubs",
       "hot": true,
       "ts": 1796696040,
@@ -186,28 +1420,11 @@
       ]
     },
     {
-      "title": "LAS VEGAS BOWL REACTION: Ole Miss vs. USC On New Year's Eve | LOOM Live",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbnZTTFUwVXl4aklZLVMyTVlsVHh1U2NkeHkycVl6el9LMndyRnlxM2dzcnRRNjRJcW9nemItVzJSSXFjUkFuLXl1Ui1BYTB3SzlVYWp4N1Utc0F4T1pKUGNJNl83R0xSbWRqcTZ6VHFjNlFHaGJxQndPMzVXVkIzUlR3bVhfSUdfWUpXQUV1MU1uRVVPUWhvaUFfcFdqam0xSi1JRnIyNnFMb0txOVBWUmhRbUtmSVlCc1FOUmg2RHNZX2NUVUkzdm9kSEFveFNMVVFaWVlKSWM3SGpPdERIWEctdXBMNkpqbU15TXNXM2Z6b3NydmJmWk9jZVZuSXg3aUw3alpkUUYwdzd3ZmtjT0F6SlVna2tpZmc?oc=5",
-      "src": "12newsnow.com",
-      "domain": "12newsnow.com",
-      "time": "4 hr ago",
-      "cat": "Las Vegas",
-      "hot": true,
-      "ts": 1796694378,
-      "tier": 3,
-      "n": 4,
-      "also": [
-        "fox61.com",
-        "The Natchez Democrat",
-        "The Sporting Tribune"
-      ]
-    },
-    {
       "title": "US Embassy Warns of MS-13 Threat to Guatemala City Nightlife",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnVsSWd2TkpIRzI3eFJwUG1hb0ZyS2VfM21LUWtSWXdBMGJiRi1vcjduWGZXRFBlQWhLUUlHeXNtVzRORGRpQmN2aXJWVWtnNzZWM1pROF9mLWFKRWhjNXp0c1ZWNERRSjMweVVEVkJHb0pYRVA5UUNMZnhobHpmMzBRSmswQjEwLTN0ZWthbHpQWkt1S1RVeVZ1Zm1lcVdIT0p6U3JGYUtjeG9a?oc=5",
       "src": "travelhost.com",
       "domain": "travelhost.com",
-      "time": "4 hr ago",
+      "time": "21 hr ago",
       "cat": "Nightlife & Clubs",
       "hot": true,
       "ts": 1796693580,
@@ -218,27 +1435,11 @@
       ]
     },
     {
-      "title": "When do Creed and Shinedown 2027 tour tickets go on sale? Presales start December 8, general sale December 12",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2ZBb1RibFc0Y2RfbWF6OHpwTHBjYWNndDFfWUxvd09WSEZzRkpnNjh4ZEhHVzdLYnZmTmZtOVoxc1NBd2NZRXpQdlNHS0d0d3VoMDA0UUJPSmxtdEc1Zlo5X0lyTVFYb1BxdU9qUmJKdUl3WkdIZlhJSlBvRjR0VzBnRENFdG54NXdrS014dEs4NzBGVUJ6aVExY3JjeWl5TFE?oc=5",
-      "src": "Nacionale",
-      "domain": "nacionale.com",
-      "time": "4 hr ago",
-      "cat": "Tickets & Lineups",
-      "hot": true,
-      "ts": 1796693278,
-      "tier": 3,
-      "n": 3,
-      "also": [
-        "www.razonysaber.com",
-        "KarloBag.eu"
-      ]
-    },
-    {
       "title": "Cardi B Teases New Album and Tour in 2027, Says No to Acting",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mNGN2d0xXZlQxbFJhWWRZQzRWQXpRYmVwNEl1NkxvV1IyQ01ZeG4yTnc5SFJ2MmZIWjB6VnBxeXFJV2F3TEc4YkFYdkVYVkl0RkJwU3BYNHRxc1BsNWh5MmkzTVl2UkxH?oc=5",
       "src": "XXL Mag",
       "domain": "xxlmag.com",
-      "time": "4 hr ago",
+      "time": "21 hr ago",
       "cat": "Hip-Hop",
       "hot": true,
       "ts": 1796693277,
@@ -252,11 +1453,30 @@
       ]
     },
     {
+      "title": "Crowded House Announce Ninth Studio Album ‘Far Beyond’",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUlDTkk4TnBwS3B6YzlLelAweHI1dU1peXFlMDFlNU4yMm1HRlBGbjlBOVFTVzU3OTNlRWpxODJOV0NkWVRZNExRVlFqYjZhNUsxeG1qcDZSNVcydEt2aUZGOU13NlVNWkFhcFBtdGVEV3N5R2xrYWcwR2RKN2lqbE53?oc=5",
+      "src": "Rolling Stone Australia",
+      "domain": "au.rollingstone.com",
+      "time": "21 hr ago",
+      "cat": "Pop & Tours",
+      "hot": true,
+      "ts": 1796693081,
+      "tier": 1,
+      "n": 9,
+      "also": [
+        "RockShot Magazine",
+        "Rockum",
+        "Rock and Roll Garage",
+        "theMusic",
+        "KarloBag.eu"
+      ]
+    },
+    {
       "title": "Brooks Nader, Taraji P. Henson, and More Bring Star Power to Art Basel Miami Beach",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzdnWXV0ZlFpNS1qTk55a0J5bTkwckhrcnQ5NEJfVEtOYkMxQlpsWGdzM2tqQmpFZWwzWjJwb1ZEdi00c01fQjVQN3ZQTEhGc0pIYVRTekxwSUU5NUhNOFdseVlKMlktcGtPOG84SFphNWo4UVh6RzBidU1La1kyZVh4cmxHcVdzT1cyR01vUUFRYkhKaWlR?oc=5",
       "src": "ELLE",
       "domain": "elle.com",
-      "time": "4 hr ago",
+      "time": "21 hr ago",
       "cat": "Retro & Culture",
       "hot": true,
       "ts": 1796692200,
@@ -267,24 +1487,42 @@
       ]
     },
     {
-      "title": "In the Astrakhan region will check the boiler room after complaints of cold · EIA",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckdQWmVSYUFrcmpNSlg2bUhlMHhhdEZwTjByelNXMkk0dXhxaTc1akZrTUZmQUpOX3prb2VSTzlBQS1vamxfdGdqVlVzSHdsZHdyMXJrRlVrVjBvTzNFM2l6S05GcGdVd1JnbUtraEpKS2hvaHVKVVlGVVViS0huSnNZQkFMcjV3TjNkeHJibTdxd05ybS1RVnpIZ001Vk1EYXc?oc=5",
-      "src": "eia.media",
-      "domain": "eia.media",
-      "time": "5 hr ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796690969,
-      "tier": 3,
-      "n": 1,
-      "also": []
+      "title": "Limp Bizkit stop gig to pay tribute to Australian fan 25 years after her death in a crowd crush",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlVBdldjaTZXalJiT19FNnQyZlByVWVEWUhwQWZDSGRQUUZtWlhwdWhiLVdjT2poZWsxSnVvQWZrVjNhUjQ2MDBQTFhZdGhXNHBjRkxQMGQ5RE5JbmZab0dtQzBnLTdzU3lnUVFnbmRMQ2RFZ082Q003cWRwd0pXVTZQaEJfQ3hINVg2NVpCaHpBLVdJamtRcXowY1RLdw?oc=5",
+      "src": "Louder",
+      "domain": "loudersound.com",
+      "time": "21 hr ago",
+      "cat": "Rock",
+      "hot": true,
+      "ts": 1796691862,
+      "tier": 2,
+      "n": 2,
+      "also": [
+        "Music-News.com"
+      ]
+    },
+    {
+      "title": "Bill Burr RETURNS to Las Vegas at Encore Theater - February 5-6",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWdSTk5yRFc5UllnTXItOXVtOTZrS1VyZmY2bTNjLUJsUV9SRm5jMEZyU0NST0o4dDQtRElqRXNwOHl5aERWeTlqUUZhTTBoNXE1M1hraHlUaVdyQUMxYTVSSXcxVnVzQ0RTSnJOb2VsNHM0cTc3YTZicklwcnBXNklnYTJQQ2VmYjdjMXQyNFEtMHBJUmRTN0NVa2w3Mk5N?oc=5",
+      "src": "FOX5 Vegas",
+      "domain": "fox5vegas.com",
+      "time": "22 hr ago",
+      "cat": "Las Vegas",
+      "hot": true,
+      "ts": 1796690692,
+      "tier": 2,
+      "n": 3,
+      "also": [
+        "Hoodline",
+        "BroadwayWorld"
+      ]
     },
     {
       "title": "Supermodel Cindy Crawford’s heartbreaking tribute to her son",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Pa29WdmwxM24wakRzNUhuU1MzMGdwOGlFVm1abWo4TFc5V19ZODBnUmJsM2dUM0VyMHdSMFZpdVlVa1NrNURYV3dXQ1RUUkJRcXJxLWJLYkw2TDVwSk530gFcQVVfeXFMUFZYNXg1TUk2bTVCQVdJQUM0TlBvV0EtUk0zNDRnaTRXTi0xX1ZMN1dTV1FyTUpQc3pSYUFWRVJ1Z3FTaEZ1bmNUUHJybHQ0a0xNNVNkR3NOWjlWMUY?oc=5",
       "src": "Modern Ghana",
       "domain": "modernghana.com",
-      "time": "5 hr ago",
+      "time": "22 hr ago",
       "cat": "Fashion & Swim",
       "hot": true,
       "ts": 1796690400,
@@ -299,7 +1537,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUNJbE0yZmpraE5BdDhXUVkxMkJiNmFxN0lCUGtQVGs2OXlHRHZObDNLbGlPREZ2eHE2TThrbE91bEJPcDdwNEJuN2h1ZlU3Q1NzNVBZS29KbXBZbENZRjNMeDRGWHpJbVU5S1d6cTlpb2lJS0prLUlGQ3FjZXRQWEg3M1hWa1hUUHhR?oc=5",
       "src": "Newsday",
       "domain": "newsday.com",
-      "time": "5 hr ago",
+      "time": "22 hr ago",
       "cat": "Festivals",
       "hot": true,
       "ts": 1796689825,
@@ -311,39 +1549,18 @@
       ]
     },
     {
-      "title": "WWE announces new dates for Road to WrestleMania tour",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcHE5dE1wLWszeU9RejJSejVJVnRfUF9CRlR5ZFNVN2hVaGd4cjdBV3NJR1dHR0NrYTJLaW93U2JLVWQwSnJ2R1l4Vno3Tk1UMUZSeTNtOVdKSlBqWG94WHd5OW50ekF4M2ZpU0RsMW9ZX2FlQnJUSzFuaTVMa09IM25PMjNxaGFkRWVoUkZHSmVMY2dObGpPMFJXOV8tWEk?oc=5",
-      "src": "Wrestleview.com",
-      "domain": "wrestleview.com",
-      "time": "5 hr ago",
-      "cat": "Pop & Tours",
+      "title": "Quavo – Trance | MP3 Download",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RUmhqc1NPYWlneG9pc2NCUlZ6WHppMXJNNGZXWkwweXRUVnA1TG91NFZfSDlHc0xQdEtrSGpJVTloUmVQQXRkRER4WGFaMVJ0VlRPMDZKa3Y?oc=5",
+      "src": "Voxtrendy",
+      "domain": "web.voxtrendy.net",
+      "time": "22 hr ago",
+      "cat": "Hip-Hop",
       "hot": true,
-      "ts": 1796688445,
+      "ts": 1796688000,
       "tier": 3,
-      "n": 9,
+      "n": 2,
       "also": [
-        "Yahoo Sports",
-        "Sports Illustrated",
-        "PWMania",
-        "Wrestling Attitude",
-        "WWE"
-      ]
-    },
-    {
-      "title": "Riley Green Pauses Vegas Show Over Fan Pushing",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnlvV29feWEyVGM3T3RWbkhxUFBGWGZqSElOdXI0YnM0d1RSelVKQ0JyVllIdXJ2TFQ2V0ItWmVOa3JReW1uMVhray1STlNtblZ4eEt4ci1OX1dZb3hwX1R3TVcxVG1mQlZKX3ZLaHptLW1RTUhfNGFWNVBOS1Z1SWNYb1RJNmdxWFotVktOV0xqQ082MWc?oc=5",
-      "src": "Wisevoter",
-      "domain": "wisevoter.com",
-      "time": "6 hr ago",
-      "cat": "Las Vegas",
-      "hot": true,
-      "ts": 1796687640,
-      "tier": 3,
-      "n": 4,
-      "also": [
-        "Fox News",
-        "The Sun",
-        "Whiskey Riff"
+        "TrendyHipHop"
       ]
     },
     {
@@ -351,7 +1568,7 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNcGd6UGdrQ2NqaHEwVUF0Rk1STXh3TGNfWTktM2ZuUTRhZTNLQU9uSFdSZU5ZRGM0RFNmWWozZHJ6MzBJZjI3NERLTUNqWFlHUkZlYkpEcmdueTVndmNLMWpPOA?oc=5",
       "src": "whitewall.art",
       "domain": "whitewall.art",
-      "time": "6 hr ago",
+      "time": "23 hr ago",
       "cat": "Retro & Culture",
       "hot": true,
       "ts": 1796687478,
@@ -368,15 +1585,14 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX29pSy03WDRlRGplX0hjNGt0X0J2ZXZncXpsNHpRY3dVLUl0YVhGWjRrMUUtS1NlRzVyZUx5dWdSeGNwelA3YUpIbWk4VUhnWGdaYnUtUi1IQlFjbk5XclJxZS1rNXRvenNDalB4UmtTc2dhb0dFazRuNTk5S0ZiNVdXblJQd9IBiwFBVV95cUxNQWJHWmw3cm9pZnBzanBRMmthNXplanVPTjhLQUlqc29xSV9ySlpreTFsRUZlSnYtaHF1NUxGTTZkVnl2RzdQSWR0VzVWejlvazBoR21iRWVBTFE1ejQ5dTJlMUxHVFBmaXdGV1c0WW85Z2hCUlcwT1JkLVBzV1lvNUJLZnhLbEpvN2tn?oc=5",
       "src": "KLAS 8 News Now",
       "domain": "8newsnow.com",
-      "time": "6 hr ago",
+      "time": "23 hr ago",
       "cat": "Las Vegas",
       "hot": true,
       "ts": 1796686407,
       "tier": 2,
-      "n": 3,
+      "n": 2,
       "also": [
-        "Rockum",
-        "AOL.com"
+        "Rockum"
       ]
     },
     {
@@ -384,44 +1600,14 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVms2aVlqM0d5Si1wX0p6bVFlWnQ5cGlGcy1GclFLOFZDX1FKdEF2U2l0NG5TZkxPaF9vOWxnV2hYZ3FoRVk3b010eEw5cWplaDZmcDV4YVVKSnM5cUVYUEgxSC0zU096dVNtcUZraHBvRDVNUXY3ZmdrVkNBLXR6c1RBODBjWWdGZnpJZ1MzTGtiUm9wRWs3R1FnOEQ1UGpZeG5qYXF4UzBPWmxU?oc=5",
       "src": "East Bay Times",
       "domain": "eastbaytimes.com",
-      "time": "6 hr ago",
+      "time": "23 hr ago",
       "cat": "Tickets & Lineups",
       "hot": true,
       "ts": 1796685795,
       "tier": 3,
       "n": 2,
       "also": [
-        "The Press Democrat"
-      ]
-    },
-    {
-      "title": "Gerald R. Ford Airport hosts 30th annual Holiday Music Festival",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR0t4ZjB0X25hZkVyMWxGX3VRdmpkQVNMbjZtLW5Ka3UyUFRxVjVXZXlXVVJjMTJybHlDOC11OVM3bTZCYi1ad0FibTJlREl5dHI3VU5IbzBOZERYdTJQMzVvbWw4elJ0THRPRERWcS1KdG9QYjBzMzczX29rLTM5dEVVaDdwaUVaVlZVSHV2WGR1SE40MFdvSTF6MFR3UGoyVnFuQkp4NUpZcEo0enpCRm01MDVRYndYRjRQTmlubnpBY0JrNDV6bkF4bk9nX0oyQ29ILWFiQXJMWnhRVXc?oc=5",
-      "src": "WZZM13.com",
-      "domain": "wzzm13.com",
-      "time": "6 hr ago",
-      "cat": "Festivals",
-      "hot": true,
-      "ts": 1796685780,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Hoodline"
-      ]
-    },
-    {
-      "title": "Bill Burr Returns to Las Vegas for Encore Theater Shows",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmZwTWtvTThrMG81ZWdJcmlYR21WWXJrbVZ3Y3pqMFlfSV9ZTk9sVUpLb1JQTnVoY0hUazJEbkd4VXNKWnhlSlNlYnBxV1hUSXM5MW1kOEdaeGpINWdvcXNOVGRSc1hobU9FMmk4anJxamliTVVOTVZSa3lZTjhETE9DRjU4Mm15dU5JQUdoY1R1bVRzbzlnRXd5UQ?oc=5",
-      "src": "Hoodline",
-      "domain": "hoodline.com",
-      "time": "6 hr ago",
-      "cat": "Las Vegas",
-      "hot": true,
-      "ts": 1796685011,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "BroadwayWorld"
+        "The Mercury News"
       ]
     },
     {
@@ -429,7 +1615,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRHdFRXpvU3VOTHUxRkk2VkdZeHJ1TkMtbGJ2TGZsN3g4Tm56QU1hMVBaWEJuMkkwc3ViQ21yVWpOSWxVSTdYbEFKbkIwRG1QRnNUWF96UzNqRERwZ0ozY3JiY1B3VWVudW1wemJ1dW1SbTB6alE1c1J1b25zV3F3S1BhOWRyN1E1?oc=5",
       "src": "Rave Jungle",
       "domain": "ravejungle.com",
-      "time": "7 hr ago",
+      "time": "23 hr ago",
       "cat": "EDM & Dance",
       "hot": true,
       "ts": 1796684508,
@@ -444,9 +1630,9 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CeVVReUZnX2M4SmI4cHdGcEFuRDZzR3R6NF82cHBMVHQwS1NrYTFCMGxfLXA4WlVOeEdCczd4QkNENWIxM2JVV0NlYmZ4dExqbDkzbFpVeV90bDd5SjhQcEZudzRNSlVmTDZWWQ?oc=5",
       "src": "Vogue",
       "domain": "vogue.com",
-      "time": "7 hr ago",
+      "time": "1 day ago",
       "cat": "Retro & Culture",
-      "hot": true,
+      "hot": false,
       "ts": 1796683864,
       "tier": 1,
       "n": 2,
@@ -455,19 +1641,143 @@
       ]
     },
     {
-      "title": "Flatland Cavalry Slates 2027 Tour Dates",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBna3paZGhyRHBKc3pqUm5jMi0tY2tFbV8wRGlKampVd1lqQnJ1RGRiYng4TTlPQmp0Tm5PSG56NFRDcDM3QzRvbjQ4VWd3MmFfTGhzWlFXYXE1NnItVjU2VVdVc216U0xsUEpraWZ4dk9zNkJmVkFlVS1n?oc=5",
-      "src": "MusicRow.com",
-      "domain": "musicrow.com",
-      "time": "8 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796679641,
+      "title": "Sports Are Ruining Las Vegas, Here’s Why",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CUjY1cXlDQVkyU1BTa0lwZVNWV3pKZ21JbW5rbGM3d1FDY3Z3OEZTWUItQVFUdFdMUUJtZGVrbi1kQXd6UXdQRTF6NEJMMnUydl83eUNOWFh1Y0FYQnJheEtHUDkzZ2M0UXN6cVpOLTdQOVUzcFNqNG9uaFJIQQ?oc=5",
+      "src": "Casino.org",
+      "domain": "casino.org",
+      "time": "1 day ago",
+      "cat": "Las Vegas",
+      "hot": false,
+      "ts": 1796682566,
       "tier": 3,
+      "n": 2,
+      "also": [
+        "Vital Vegas"
+      ]
+    },
+    {
+      "title": "Sampa The Great Reveals 2027 Australia/NZ Tour Dates",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlRGdDVidkFiNFRTcXFHQ2ZMRnEtM3FvX3lxZjFkLWtZMGJWNmdrN1hCLTFaOTRadklPM2tORmI2UUpUaEJYbnRuSU1HZzhNUF9lOU5wV2F6N3pyYktPd3VOeDZ1QkV5S3lfOVhtQkhEWG9BSG5iQTJrenF4b1NWSU15Yzg2OUdLR0NSVnpfelZvUQ?oc=5",
+      "src": "Rolling Stone Australia",
+      "domain": "au.rollingstone.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796682520,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "Scenestr"
+      ]
+    },
+    {
+      "title": "Happoradio announces spring 2027 tour to present its new album",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZHdmJWaE1RZENYZmF5Zl9kX2RBRWRXNnlySFRkcnNRRnlySXMzRG5ZRDRfcmRvWFlwUHFoWmQtVnJNU3BxUlR3MFYzYU1HQ3phTV9ESV9iMGM3ZG9XTFhJYzktLVEydmhYUk1mZXhJb0V2ZExLWUVJZEttaG44STV2ZDJGTnpzSkxTbGVYTS1XLWV3T2VidEJRemMwRVF2SUZ3SDVWcFJLT1B5b2VjbXJR?oc=5",
+      "src": "Foro3D",
+      "domain": "foro3d.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796682219,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "BroadwayWorld"
+      ]
+    },
+    {
+      "title": "Luis Miguel Reveals First Stops of His 2027 World Tour: Here Are the Dates",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSHp2dHZrNHZIZDN2dmctbUEyZ2lmQWRYd0h0RVlZSFpQN0dvT2VBMDdRcElaelZEOERLWXpOUDlMYi1tMlY0YV83OTFONWdraHhHdVZBcjFNaDBaZUZTRUpFVjhsd2ZZSXVBQ0hSX25xVTEyT3hZRlMydGhVc3MweVptTQ?oc=5",
+      "src": "Billboard",
+      "domain": "billboard.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796682006,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "Indie Boulevard Magazine"
+      ]
+    },
+    {
+      "title": "Cowboys Red River Houston shifts from nightclub to event venue 6 months after opening",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTRLcHczMGdDbUc5SWlpMGNVYWpSMzIydTdKY0h3SzJQY29Qd2s5ZnJac3JlaUZIVDZZMUZJVWs2X3pBRXhMeWFmT1Q1VVpYSFdaMjJxVWpNa2VuUkpmcWJpWWRqSVVhUWNWbmxEa0N0aTRmalBUUzVLY1RucFQ2LTF2UjJhQzdYdnJaMFBERzNISnVNVEcxV01kN0xVODl5LWJ1T0RQaWRsNWlSc01OTGl5QVB3SXZSOGsw?oc=5",
+      "src": "Houston Chronicle",
+      "domain": "houstonchronicle.com",
+      "time": "1 day ago",
+      "cat": "Nightlife & Clubs",
+      "hot": false,
+      "ts": 1796681702,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Yahoo"
+      ]
+    },
+    {
+      "title": "Senhit Releases New Single ‘Lucky’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80RGtLTmFib0NIRXhlaWxyb0hWY19LRzUtbHptVm9SQXhhWWlBVUdwTGJjb2R0YWlJMW41VEQyMzY5R1FDTjlYM2otQ0lUcTVqU3FCTUZYLWFIS181UkJhaVVsZTFabmhwaFUxaQ?oc=5",
+      "src": "EDM Joy",
+      "domain": "edmjoy.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796680336,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "EDM House Network"
+      ]
+    },
+    {
+      "title": "Ole Miss to face USC in the Las Vegas Bowl",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pel9PS0JmbDJVVWRDSlY3VmxVTnAtd0RsMGNsY3laZzdiOGRBMXZOZG9fXzhKNlUzX3hvMHZmMHgxVkx3Vk9xclJGSzY4alN6ZkFidVhjR3VPUHY1VlRfUnVMQkRrOWFPbUJmOFQ2OF9wUXlzNWhIWTZoYw?oc=5",
+      "src": "WNDU",
+      "domain": "wndu.com",
+      "time": "1 day ago",
+      "cat": "Las Vegas",
+      "hot": false,
+      "ts": 1796680206,
+      "tier": 3,
+      "n": 15,
+      "also": [
+        "WKYT",
+        "KBTX News 3",
+        "WTVA",
+        "WSFA",
+        "The Sporting Tribune"
+      ]
+    },
+    {
+      "title": "Officer recovering after being struck by car at Mantua Winter Festival",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1lqTjk3XzNFR2dNMWxHSmNqZ1FjUnNIOE5GLWZjVTRZcF9jVWc5eHllSE1RRVlsbFp2dkRGOTAzVDZobDhUTzk5SGhIUnhndGdrZWdHa3NHRGJDNHF0SGNldDkxZ19fT05qWS02Sll1MFZsT3diNlFrQ2d6bjRtZlRleTM4bGFpMDE5RHRvOWQ?oc=5",
+      "src": "Audacy",
+      "domain": "audacy.com",
+      "time": "1 day ago",
+      "cat": "Festivals",
+      "hot": false,
+      "ts": 1796680140,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Patch"
+      ]
+    },
+    {
+      "title": "Third Eye Blind and 311 Announce Co-Headlining Tour",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HU1I1SEhUZHg0d2FkZWYyV3dNbC1VcHRyVmZzaVBncVoxMHBlY2dtMkFZZ1gyRk43NWFiZW9FT2pHRlZVNXc3alNaNFJWZEx4aUZNMmhIbWFhQ0QyWXIwMG1wNXFBZ3ZXWlpXOGN4Zw?oc=5",
+      "src": "Ultimate Classic Rock",
+      "domain": "ultimateclassicrock.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796680072,
+      "tier": 2,
       "n": 3,
       "also": [
-        "All Country News",
-        "The Music Universe"
+        "Gephardt Daily News",
+        "Alternative Press Magazine"
       ]
     },
     {
@@ -475,9 +1785,9 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGk4UXIzT3dRektYZk1aVWVFTXR2REF5Ujg3TkQxZ2w3cVZnRkxjTV9ZZTNOdHItRE5pYlh0U2FjZlZtbkd2aHhGOXpDUzhXTGlVMGVybk5GSmZscHc4NUkwcXlicEpZSm1VWVU5bFhIMkxKS2tMck54Nmtna0RlZzdSZ3lEaDBhaFVINjlTeTU5VkJDLTNoQVpWX3JzQQ?oc=5",
       "src": "Hoodline",
       "domain": "hoodline.com",
-      "time": "8 hr ago",
+      "time": "1 day ago",
       "cat": "Festivals",
-      "hot": true,
+      "hot": false,
       "ts": 1796679263,
       "tier": 3,
       "n": 3,
@@ -487,102 +1797,100 @@
       ]
     },
     {
-      "title": "Jon Pardi Doubles Down on His Gamblin’ Man Tour With 13 New Dates",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLURRWW4tbGh1ZVZqNmlZLUQxZ2RUVVBDWUxIeTlGWlJES2V2SWhJN1hBSlp6ZnNPMS0xSm5nUTNadTkyUVBHcmdDQ0hjZzNvVFQxWjNmNXN2S2F5RDkxU0FUUzV2aEx2MjNDZTRNeUQ1UjU3Yy04TEdpZWZRb2lHazktQ2xCdi12MlhiQTBCM1BMQXBOa2ZRdzdLMkMyN3NuMkE?oc=5",
-      "src": "All Country News",
-      "domain": "allcountrynews.com",
-      "time": "8 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796678951,
-      "tier": 3,
-      "n": 3,
-      "also": [
-        "Country Chord",
-        "Whiskey Riff"
-      ]
-    },
-    {
       "title": "Michael McIntyre Announces Maconteur Arena Tour For Australia And New Zealand In 2027 And 2028",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uYmVMVk5rR3pnN0ZOV3lBbHpkQ0kzd3JwMzNyVVhEMHZYQXNHTVd4WWd1bU51TDVBMkItUGVlM2JfWU13czJXZTFpVktMWE5TMW0wOGwyb1lSaUJFVGRFeHNFM0p0c0dnekczRU0zWW8zOFJDX25KbzJR?oc=5",
       "src": "Noise11",
       "domain": "noise11.com",
-      "time": "8 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796678600,
       "tier": 3,
-      "n": 4,
+      "n": 3,
       "also": [
         "1029 Hot Tomato",
-        "Vox Rebelle",
         "On Your Markus"
       ]
     },
     {
-      "title": "Elton John announces first UK show with band since 2023 Glastonbury headline set",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbW5VdUpaVlozQVVnYkFTcG9tbFBmc3lwdDdLenN1UGRyV2R4eEhBeUpUMm1zU3psV0c4QXpHQTV1TFNJZTJDbldtS2xzVzVtbi1rZWRrYUo4aDdUMzVPV0FxOXFEWHV0SzctWWdqWGYzMlczOWZxYUpyUVYzdTgtNVpHNzZCekdHN1VXWEs3bm91djJNenh3U1h3cWxGTGJPNWlYS0I0TURmTU5vZV92RnpIcTM?oc=5",
-      "src": "www.thecoast.net.nz",
-      "domain": "thecoast.net.nz",
-      "time": "9 hr ago",
-      "cat": "Festivals",
-      "hot": true,
-      "ts": 1796677344,
-      "tier": 3,
-      "n": 3,
+      "title": "More Than 19M Players Experienced Drake's Fortnite Concert",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGg0TDVZNjlKSDlkOEVGc0NmWHczWTNzN3ZCZnRrMm1fZldnVXVTSUtLaGZQbnk4Qzg4aVh6ekM1d2t2Nm56clZQNmpORXowT293V25Gbm9DSmVwY2RqbTRSLVV4ZjNRelRXUUE4S3ZMM1NlLWhrRTdLVkJzZ0xmalgwZTRCQnFsd0I4?oc=5",
+      "src": "Digital Music News",
+      "domain": "digitalmusicnews.com",
+      "time": "1 day ago",
+      "cat": "Hip-Hop",
+      "hot": false,
+      "ts": 1796678437,
+      "tier": 2,
+      "n": 9,
       "also": [
-        "Contactmusic.com",
-        "Female First"
+        "V 101.9 Charlotte",
+        "DancehallMag",
+        "CelebrityAccess",
+        "Power 106",
+        "InterSpace Music Distribution"
       ]
     },
     {
-      "title": "Riyadh To Host Mercedes-Benz Saudi Fashion Awards On December 11",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uc29KeWhmRHBEV2ZLemxiQzUwTUlCUmZjYW40bm9iN2htMVg5SnJsa005S0hGcVBkQk1QWHl4MXRwZC1WQ0V1d0EzMl9HcC1mZVVGUEdaWFlTUUh1TGdVb0x1aEE1MFdQS1g2YjIzdw?oc=5",
-      "src": "WE News English",
-      "domain": "wenewsenglish.com",
-      "time": "9 hr ago",
-      "cat": "Fashion & Swim",
-      "hot": true,
-      "ts": 1796675263,
-      "tier": 3,
-      "n": 2,
+      "title": "Creed reveal 39 city North American summer tour plans",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBaWpUNjRtb2FjTUxEWXBiMW5jamx0WHJ5SFdCVnlqNXpycDlUNVltMlduUERzU1BHQTVhUmlvNDFfdXZzQ1pUcy0xMWhKY19YUTIwVnpHa0Nxdkp5eDhaZUlld0NkNUlyN0NhSXJ1SGdZbHBVQm8yTWduTDZGRkE?oc=5",
+      "src": "Louder",
+      "domain": "loudersound.com",
+      "time": "1 day ago",
+      "cat": "Pop & Tours",
+      "hot": false,
+      "ts": 1796677200,
+      "tier": 2,
+      "n": 4,
       "also": [
-        "وكالة الأنباء السعودية"
-      ]
-    },
-    {
-      "title": "Jack White Announces Spring 2027 North American Headline Run",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXFpS2lyc1prVi1DMUNVQ3JrU0todFFLWkRwWTNIM0JTTVJVS0Vuc1o2d044SUNYNFE5MFV4WmR0aWl6NXk4MWNLNWt5WTQxbUxiSzlZUmREYWN4c0JwQjJMUjkyYjJOMFFmX0FBd0hHWjNHVFpCVnZPYkZ6bzRyNHhpNnkyOVhXUFpvUGEzNTlTTEtUOWVuVlVTTjFpazg?oc=5",
-      "src": "Pollstar News",
-      "domain": "news.pollstar.com",
-      "time": "9 hr ago",
-      "cat": "Rock",
-      "hot": true,
-      "ts": 1796675215,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "JamBase",
+        "Chaoszine",
+        "Far Out Magazine",
         "Exclaim!"
       ]
     },
     {
-      "title": "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0p6Y2xjc1RrUy1IM2YtMXp2WDFSVlpGNmpjYzFLaVpPRFhRUTNUNEtEeV9lRlNsS2ZpNVBiNENTUjd1TkRFWEYzVVdBdVdNeDdJNnFBbjdBcExzQnlqQUIxMkxtSVdibTdoZ25tRkRzazlhNVRVendlTDBwTDA2ZkphblBaRDdXMjBkSFczc1lfRXNvRWpCM3pYY2dpTUk?oc=5",
-      "src": "Consequence of Sound",
-      "domain": "consequence.net",
-      "time": "9 hr ago",
+      "title": "'Glee' Reboot Starts Filming Spring 2027, Ryan Murphy Wants Olivia Rodrigo",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkgxVm1VVEdWRU5Sc092bU1td0NpeGNTUExtYjlVSGJDSEdQZWlKVE1SSS1uMUNNWmtvYXJWUkpMQVNwMHg0b01ic3p1SmNoZElrNEk2TVdZZ3V5Skh3SlVWY2pHX1lybXlVUXo5N1dTeGM0RVA5SUEyX3lwOVVydkNiaFNfWFBtSlNIanhJb1VqbzdGWGV0TXJFT1FSVXRxd0FTa1FMbw?oc=5",
+      "src": "Variety",
+      "domain": "variety.com",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796675069,
+      "hot": false,
+      "ts": 1796676240,
       "tier": 1,
-      "n": 13,
+      "n": 2,
       "also": [
-        "Northern Transmissions",
-        "antiMusic",
-        "Exclaim!",
-        "Metal Insider",
-        "25YearsLaterSite.com"
+        "Paste Magazine"
+      ]
+    },
+    {
+      "title": "Linkin Park’s ‘The Emptiness Machine’ Hits 1 Billion Plays",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFFfcFBCYkVoRHVlR2hrUWx6YzVtWjdMVElYM1hRc1ctSkR3WU1fZGtiVFA3MklSWEI5QlBxLTNjRWxGMDRKMElsZW5sMFU5WEhQWlJsOXFsb2JKaHV4Wm9BMEw3ZFFRTlhheXBKYWotc01SOU1jdVRMZGRFSGdPeWlaYnhhbUlTcTVwMg?oc=5",
+      "src": "95.9 The RAT",
+      "domain": "wrat.com",
+      "time": "1 day ago",
+      "cat": "Rock",
+      "hot": false,
+      "ts": 1796675341,
+      "tier": 3,
+      "n": 2,
+      "also": [
+        "Boston's ROCK 92.9"
+      ]
+    },
+    {
+      "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0M4Z2NNdHRwRm5VYVVTRUJxNHl5VnV4aXJJbWpUU2E4RWxpTHBQTU5hTXBmM2EtSVFZQldkSEVhM3U1TTlULU9nNEpJMEVIWnFKNXpXS3Y1VU53dE4zZkRMcEVRMFVneVM0T1Jic3lpdzlsRzRib2NLdmNCMC1nVTI2NzZqclo5eWNzWUpTLTl0Z09rM0ZGTWsySUh0ZTEtNXVvcC0wQUw4c2F4RUFLWDU4WXdGNGFRcENvVnpvYWRhT2c?oc=5",
+      "src": "Pitchfork",
+      "domain": "pitchfork.com",
+      "time": "1 day ago",
+      "cat": "EDM & Dance",
+      "hot": false,
+      "ts": 1796673380,
+      "tier": 1,
+      "n": 2,
+      "also": [
+        "Paste Magazine"
       ]
     },
     {
@@ -590,9 +1898,9 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzIxTVV5d05DT25Zajk2Uk9kMzFVdXE3QVlLT1A3QUE0c3pyNk42VVMzNm5nM2JVWG4tTG5ITm56QXdKY2xBYXZUUWhLdUFsLTNFTlh1eTZ2eXlBZmlSbmxhMmpPMU9yNGRmSGRJX0JOT0xmUnY4VVlpejYwV1ZWNWpjdHl5ZHZydWprbDBpTEJndjdaTkNXQW4yU0k2QmRxU1E2VW9Da3dMVGotVWM4b2poTG44MUljOFVzbA?oc=5",
       "src": "Exclaim!",
       "domain": "exclaim.ca",
-      "time": "10 hr ago",
+      "time": "1 day ago",
       "cat": "Retro & Culture",
-      "hot": true,
+      "hot": false,
       "ts": 1796673068,
       "tier": 2,
       "n": 3,
@@ -602,86 +1910,83 @@
       ]
     },
     {
-      "title": "Drake Breaks Fortnite Concert Record With More Than 19 Million Players",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkxfLVljbmVfM3NIdUV6LVlJWWd1YWk3QWFneUI4d3Y4ZWlneHUtTVBfZ18wbzdsX2JGV3d3b0tFdHZQV184eGtfVEVsbVRjQ00zREx2R2NnV1NtYmZjMHllVVV3ZTFhOVlBX1VZbzJfcjlzSVFhbFVBTENZMHBRTmlOTjJSajZ6OWVJ?oc=5",
-      "src": "Rolling Stone Canada",
-      "domain": "ca.rollingstone.com",
-      "time": "10 hr ago",
-      "cat": "Hip-Hop",
-      "hot": true,
-      "ts": 1796670613,
-      "tier": 1,
-      "n": 29,
+      "title": "Miu Miu, Simkhai, and the Best Parties and Events From Miami Art Week and Art Basel",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQS1tTGdseFVkSi01eUlkSFVSWjNaWGtwREd5VzctdlhPZnRhZTAxczdVeXRrVUtuR3BrX2RpMmRIQ0VpajN3Q2xmQmtIZ0w1VHktOXotVXQyUDAtSVo2OTQ1N2dHbTlkWFJ1NzdTMWxObkx3WEFRTVBUSEI4aHV6OUI3ckwwaXBqQkE?oc=5",
+      "src": "Daily Front Row",
+      "domain": "fashionweekdaily.com",
+      "time": "1 day ago",
+      "cat": "Retro & Culture",
+      "hot": false,
+      "ts": 1796671203,
+      "tier": 3,
+      "n": 2,
       "also": [
-        "Bubbleblabber",
-        "arabcanadanews.ca",
-        "Digital Music News",
-        "Pollstar News",
-        "VICE"
+        "Modern Luxury"
       ]
     },
     {
       "title": "Snoh Aalegra Announces Two-Night Arena Tour Supporting 'Legendary Love'",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1NOMFg2alVrOTI1cTR3bzItUTFBZFZfb2RIdXc0S016eEl1OVhvdVFTNmZMdmIzZ1NETnVCeVhYNG1UZU9QN19oUXRyZF9NVlVwSUtPV3laQnU3cmJSN2d1cGg3aWprVGJSbHd2RGl3TzZEc1ZORlF4em1pcGNhNDBxMm1sS09LN09oaWdfWk9pU3ZTdVMzbVlpNXRMLUs5emptYllnejI?oc=5",
-      "src": "Complex",
-      "domain": "complex.com",
-      "time": "11 hr ago",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWc3OERGci1tcmRoenBQYW9CV1VhWWZxZkVoTGZvS3QySURIRzdGNXlvRXFKVkRGeV94ZUY0NWQ2LUMzT3pUZlh5c3VMeF9tSE9TT3JkWl95Q0RlamNrZDJMLS1uTlhCd05ZVzdfbEtHN0NsUXhtOHpLaHpPSVFyYmJFTk5PUnRFbXBMcUpyS0NRY1FHUFdDaklLb3VnanYyUElhMGkxWTB0WWFXLU5DSFRIRXZRZ09ucDVFbFphNGhpTTdDcXc?oc=5",
+      "src": "NewsBreak: Local News & Alerts",
+      "domain": "newsbreak.com",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796670013,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "Live Nation Newsroom",
-        "NewsBreak: Local News & Alerts"
-      ]
-    },
-    {
-      "title": "Cowboys Red River Houston shifts from nightclub to event venue 6 months after opening",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb19Ea0djQmdMUlZOZUU2THo4dTVDYWR4OEREaWpFN2dUZHlBRWN1Vk5VTUNSSUJURGd1OHBWQTdpaWpWNTBGbUNMVnlFaVItOVdaR3RfejFlZ2ZVYjVJY29jallKWHVlMkRMMWEyamJJM3dDM1VFSDVQbV9GOFR1dkJlaFpaa2M5RjRV?oc=5",
-      "src": "Yahoo",
-      "domain": "yahoo.com",
-      "time": "11 hr ago",
-      "cat": "Nightlife & Clubs",
-      "hot": true,
-      "ts": 1796669898,
+      "hot": false,
+      "ts": 1796670857,
       "tier": 3,
       "n": 2,
       "also": [
-        "Houston Chronicle"
+        "Complex"
       ]
     },
     {
-      "title": "Creed coming to Western Pa. on 2027 tour with Shinedown and Return to Dust",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mRHEtY1I0dEVkY19rX181RkQyUDZtd1NvUmpXRkNhT01VczRFUklPNDBsa01zaGZuYXhVakRKVHM3TGtIaDI0Z19Zdk01aHN0bW9tN3lJMnlFWk9uSks3Vm9Idlo3RnQwcWlJWXZ1Ylo0MHd4WS1CU05Wbw?oc=5",
-      "src": "WTAE",
-      "domain": "wtae.com",
-      "time": "11 hr ago",
+      "title": "Drake Breaks Fortnite Concert Record With More Than 19 Million Players",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkxfLVljbmVfM3NIdUV6LVlJWWd1YWk3QWFneUI4d3Y4ZWlneHUtTVBfZ18wbzdsX2JGV3d3b0tFdHZQV184eGtfVEVsbVRjQ00zREx2R2NnV1NtYmZjMHllVVV3ZTFhOVlBX1VZbzJfcjlzSVFhbFVBTENZMHBRTmlOTjJSajZ6OWVJ?oc=5",
+      "src": "Rolling Stone Canada",
+      "domain": "ca.rollingstone.com",
+      "time": "1 day ago",
+      "cat": "Hip-Hop",
+      "hot": false,
+      "ts": 1796670613,
+      "tier": 1,
+      "n": 28,
+      "also": [
+        "RTTNews",
+        "arabcanadanews.ca",
+        "Pollstar News",
+        "VICE",
+        "The Hip Hop Democrat"
+      ]
+    },
+    {
+      "title": "WWE Announces Seven New Dates for Road to WrestleMania 43 Tour",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa085b0xFc3pPTEtkblExWllIZmNOSmNtdmU2cE93X3Fvb2VCSUJfczc3VS1vdkFhSWJIM043VmtfeXN1RlVtWkxSa2dCd2ZhZklmcXVxX3V2VTMyQWQ2NmpXTWlqZFV1RUNsdEQyRTlfZXlMOHhZSHQ4RG9FRDl2Q3luZ3Zqd0o4UWU1bTlmUlIybTFo?oc=5",
+      "src": "411MANIA",
+      "domain": "411mania.com",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796668020,
+      "hot": false,
+      "ts": 1796668379,
       "tier": 3,
       "n": 3,
       "also": [
-        "Theprp.com",
-        "Times Union"
+        "Gerweck.net",
+        "Rajah.com"
       ]
     },
     {
-      "title": "CREED announces concert date in Denver on upcoming tour",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0pFd2xCc0VmV21YanpEelFGa2U5NzFtdGdqMko3T2J0Z2ZaMUdjOXpOUWc0TUZnd1ZURHkybThrOUVabW1WZHd5WDd6RUFGVV9TdWxLX0xqVmVTU21nNXhRNWl5TVhpMW54U0ozODEtNTZZRENRUHhWSHh2anBKTFFybzJadw?oc=5",
-      "src": "AOL.com",
-      "domain": "aol.com",
-      "time": "11 hr ago",
+      "title": "CIRCA SURVIVE add three stops to upcoming Spring 2027 U.S. tour",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5BclZxVEdZZENKYkJqS1R4eG5yOVNmR0FSSkFKRy1MS2lvaXAxa080NzBuODRkeTdZSGhiWDJTdnVkTGtTUEtpaEpFQmt3UVUtTHdHR21jaUZGZlJ4cVBKZFRhMHdiRkVjYmVKeE9NZUlselJQUVM0T2ZPeGc4YjBNSHVFcDdNa1JNZWNmNmdfSXZtVnBxUXpR?oc=5",
+      "src": "Lambgoat",
+      "domain": "lambgoat.com",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796667648,
+      "hot": false,
+      "ts": 1796668320,
       "tier": 3,
-      "n": 4,
+      "n": 2,
       "also": [
-        "10TV",
-        "WNEP",
-        "KDVR"
+        "Theprp.com"
       ]
     },
     {
@@ -689,18 +1994,35 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LWV9JZ3p4QWx6ZUg5bHFtMW8xODhObVJDaGlUZlMxTGdBQnJiOTdLczh6dGc3NllZeEFfcmhXMFp3RHRJY2RiaG9qWWx4X1MwZUVTUEp1RWlVbnc2dHc5NEVMNk01Wm9waElpSA?oc=5",
       "src": "Pitchfork",
       "domain": "pitchfork.com",
-      "time": "11 hr ago",
+      "time": "1 day ago",
       "cat": "Rock",
-      "hot": true,
+      "hot": false,
       "ts": 1796666862,
       "tier": 1,
-      "n": 7,
+      "n": 4,
       "also": [
-        "DRGNews",
+        "iHeart",
         "Paste Magazine",
-        "Northern Transmissions",
-        "Ultimate Classic Rock",
-        "Far Out Magazine"
+        "Ultimate Classic Rock"
+      ]
+    },
+    {
+      "title": "Jack White Announces 2027 North American Tour Dates",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aelc5Z3ZYTm82djFqZXlHX3Z2OVVHRmY1N1FKTkpobk85TVMzdk5qTGlPdF9lMUpsT2o4OU45TnNwZVp6T1hzSGh0ZzZUOUhsazFWM2dBQmtycEFTc2xzSEFMRFRKUVNiS2d5Z29tSXotYlFwM05vYVBES1loRzQ?oc=5",
+      "src": "Consequence of Sound",
+      "domain": "consequence.net",
+      "time": "1 day ago",
+      "cat": "Rock",
+      "hot": false,
+      "ts": 1796666709,
+      "tier": 1,
+      "n": 9,
+      "also": [
+        "OregonLive.com",
+        "NewsBreak: Local News & Alerts",
+        "JamBase",
+        "Far Out Magazine",
+        "Exclaim!"
       ]
     },
     {
@@ -708,37 +2030,18 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaVAwSEdDQ1lfYXJXYjZUTE9fT0JBNjZCWkw3SmxCQTg2SjNEZ1FiU01NNG81bGI5S1pkbzhKSC1OZWI4anF6dWMyX3Z3WUFhWDd1dXBqMkhFOFpRMkdscGpkS29XcUR3Zy05ZmI5QTZDMUFwY2RWNmxQRVR6UnBVRjE3RVU4eFNYbFlVNQ?oc=5",
       "src": "Pollstar News",
       "domain": "news.pollstar.com",
-      "time": "12 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796665496,
       "tier": 1,
-      "n": 8,
+      "n": 9,
       "also": [
-        "San Gabriel Valley Tribune",
-        "Long Beach Press-Telegram",
-        "Daily Bulletin",
+        "Syracuse.com",
+        "Live Nation Newsroom",
         "Los Angeles Daily News",
-        "Orange County Register"
-      ]
-    },
-    {
-      "title": "Chicago and Styx Announce Summer 2027 US Tour",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YUUJaR0J2TjY4N3NBTTVRX0hSRFlydHhZS25STHU0XzZxcjlzRG9DNVdjMWRaNmRjM3hzSUxRSzZBMEFTNUp2N2xCdUJocGdoUnRFLXRSZEMtZ0hVQU9XR2RReE5XZ1Y3ME1GajhNNFJvWHM?oc=5",
-      "src": "Consequence of Sound",
-      "domain": "consequence.net",
-      "time": "12 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796664702,
-      "tier": 1,
-      "n": 6,
-      "also": [
-        "Rockum",
-        "Rock Cellar Magazine",
-        "DRGNews",
-        "JamBase",
-        "Ultimate Classic Rock"
+        "Theprp.com",
+        "313 Presents"
       ]
     },
     {
@@ -746,49 +2049,33 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcWw4dkpSeGVidUZvY2NsS1hEejJfOWdtRkZ1aGQzVkFaMjJrY2VCbVNhQWhlZ2xkcFNwN1E4bkI3VE5xR3VWbGZXUFd3MmJtNnZfN3FiSlpOakVNcGxRa3c2dURpLXdHSFFZWGdpcU9pUlJmS2h0bm83VGpBZmY4REdZYnlxb1F1bGRJ?oc=5",
       "src": "Complex",
       "domain": "complex.com",
-      "time": "12 hr ago",
+      "time": "1 day ago",
       "cat": "Hip-Hop",
-      "hot": true,
+      "hot": false,
       "ts": 1796664676,
       "tier": 1,
-      "n": 4,
+      "n": 6,
       "also": [
-        "The Irish News",
+        "The Eastern Herald",
+        "Pkrevenue.com",
+        "North Wales Pioneer",
         "AllHipHop",
         "USA Today"
       ]
     },
     {
-      "title": "Greta Lee On Dior's Pre-Fall Show And Her First Time In Dublin: 'I Jumped In The Irish Sea'",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82dDctUF8tUG9vT2RkejdDN21FMzZyRWw2V25jMTFrbzM3Q3RRS29kMS1LX2tDRjJuY2l0Z1ZfZExBZDVMODBNWU5RcWQ0V0twOTE2YXhzdVVlYTBHdG0wVkVDeXI2QVVORVFTUGlVVW94c1hEMkE?oc=5",
-      "src": "ELLE",
-      "domain": "elle.com",
-      "time": "12 hr ago",
+      "title": "Zendaya Suits Up in Slinky Louis Vuitton Armor for the Paris Dune Photo Call",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNjhJVFBUNlNjT2c4SFZSSWJQQ3AyS3FEdWRRZ0hDV1VHYlNQLWxZWFRBMmJUeGxzMkYwNk9uMVJyYmxFODEyMG10T2kxQllDYkowWjUyZHJ3UTdQMU9fdEM5WEdmeFRWWXJBWFVqTWtNOGVURVFtdWFia3FQcW9qVWdWLWhHRUtPR3c?oc=5",
+      "src": "Vogue",
+      "domain": "vogue.com",
+      "time": "1 day ago",
       "cat": "Fashion & Swim",
-      "hot": true,
-      "ts": 1796664149,
+      "hot": false,
+      "ts": 1796663560,
       "tier": 1,
       "n": 2,
       "also": [
-        "Numéro Magazine"
-      ]
-    },
-    {
-      "title": "Rock band Creed coming to St. Louis area as part of 2027 tour",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3VpUGxkUFZUaFl4WWFsNmpYWXExaWhGU1NJSUV4VWtXMU9YdGxVV2psUWZMQUVOMWtjdWs3UGo5REttNmhvZHIyTnozcTRXMjhfSkVyVUR3Y1NCbEd0SGVhVUZMTzFRZGlxYUVuYjZoRjFWZ3Fudlc4S0tVTDBkVU5PU0R1NHB5SlBXVk1wcjZQd3NkUzBjWGlJck5HcThaTDBSR3Z3ME9iNGh0cmpyS29oUmJMdFk?oc=5",
-      "src": "KSDK",
-      "domain": "ksdk.com",
-      "time": "12 hr ago",
-      "cat": "Rock",
-      "hot": true,
-      "ts": 1796664102,
-      "tier": 3,
-      "n": 5,
-      "also": [
-        "WBTV",
-        "Toronto Star",
-        "CityNews Toronto",
-        "WTHR"
+        "Red Carpet Fashion Awards"
       ]
     },
     {
@@ -796,9 +2083,9 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMjd6RXhhVDBFU2NzQy12TFVQRFhBcTVrY3dNc2RzeEphcEt2akJzR2V3TnpFX1BmUG01eFVhOU1wQVhhSUs4YmFHeDh2QVAyVDE1dXB4V29QM18zUGNfZEZqSlo2VnV2UURnS0tCRXBaYURPY2NEa0tydXhuRXhhMXVuUVV5TUM5Y0xj?oc=5",
       "src": "DJ Mag",
       "domain": "djmag.com",
-      "time": "12 hr ago",
+      "time": "1 day ago",
       "cat": "Ibiza & Global",
-      "hot": true,
+      "hot": false,
       "ts": 1796663040,
       "tier": 1,
       "n": 3,
@@ -812,9 +2099,9 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96eEpIT3Nydk9ydUNDWVlDOVM3MUdkTEdPeDdzS0JaVUxxVGxGMUNTeklfQlNhUGtWTlhmSkVBa1c2TF9jMHBxT3NBeW1QOGljX3dxNjBiekJjRzEtSGNITjVBZWw5RkVkUHp6dDMtRjBpUndyQmdz?oc=5",
       "src": "Pokde.Net",
       "domain": "pokde.net",
-      "time": "13 hr ago",
+      "time": "1 day ago",
       "cat": "Festivals",
-      "hot": true,
+      "hot": false,
       "ts": 1796662670,
       "tier": 3,
       "n": 3,
@@ -824,48 +2111,13 @@
       ]
     },
     {
-      "title": "Crowded House Announce New Album Far Beyond, Map Out 2027 Tour",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUIzTzZ3NnJrWEkzTDhNNVBqbnN5bWplVGV2UTdTZzlMYmg3bUIxbHdaQ19RejNVVlR3R0J4eWhlTU1vMkkzUWRTd2F2UHFUWDJ6TlFWVXpUU3A0VGRJTG1IOGFWNGJWVUE1VlVraXFXSll6d1dOMUltTU9udnFKZzRwSQ?oc=5",
-      "src": "Consequence of Sound",
-      "domain": "consequence.net",
-      "time": "13 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796662434,
-      "tier": 1,
-      "n": 10,
-      "also": [
-        "Rock and Roll Garage",
-        "theMusic",
-        "KarloBag.eu",
-        "DRGNews",
-        "Far Out Magazine"
-      ]
-    },
-    {
-      "title": "Creed confirm summer 2027 North American tour with Shinedown",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmV2ZDd6SlVyaks4cFhxQ0ctX1JvRExiSG5GWlRoYlQzZm90dHhrNUFCMVZWS194Ui1uM1hBYlktYTBVWDM5M1pmVUNXNDBBZTQ2Qk1aeU9jWDZPUVRCM21yU09uQnpjMnB1UElMQlpHbmNUb1Q0VkxSbE9GMEVfSVAwRUZRTkFGZGtEQmtDSVdHRWd3?oc=5",
-      "src": "Far Out Magazine",
-      "domain": "faroutmagazine.co.uk",
-      "time": "13 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796661914,
-      "tier": 2,
-      "n": 3,
-      "also": [
-        "Chaoszine",
-        "Exclaim!"
-      ]
-    },
-    {
       "title": "Canadian Metal Supergroup Meridian Veil Detail Debut Album 'Forgotten Sun,' Share New Single \"The Last Garden\"",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnBLcUs4YWlXYjVBWWZ6VHNZOHRPbHJnZ1VhdEFSQUZENjROZ0taVUZRWHV1VW1mcEp6eXVQdi10em5LM3NnZE5iaWt1SmN4YVZRUGVhWGNxMTU4UFRILTR1dFR5WUpVaFl1WXBxV1phQVFmckt3blRmbXZBbG5BMTJTTXRSVHY3RzJfQndIU2k2bDRaY0MtT0cwQmxGSFpCVmFIa3RESGI?oc=5",
       "src": "Exclaim!",
       "domain": "exclaim.ca",
-      "time": "13 hr ago",
+      "time": "1 day ago",
       "cat": "Rock",
-      "hot": true,
+      "hot": false,
       "ts": 1796659992,
       "tier": 2,
       "n": 3,
@@ -875,131 +2127,41 @@
       ]
     },
     {
-      "title": "Ozzy Osbourne’s Ozzfest Sets 2027 U.K. Return With Limp Bizkit as Headliner",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaW5waVZnRVZZSm5BRHpzYkM0Qm9mZ09mZ1ZwMmdGelRMWEN3UTZyWGxub0cyeF9SQjVfaU9yN3FtdEVMNkVvaFNSd2N0N3BIOFdfT1hzVmNqOW1meTdUWTE2cXhKalQtVzEwQnNlcGJjVkktYkZPSXFMTldGSmVPcjJXSjdnalN4bVdSbnMxbkgyaUtNY1g0?oc=5",
-      "src": "Billboard",
-      "domain": "billboard.com",
-      "time": "13 hr ago",
-      "cat": "Festivals",
-      "hot": true,
-      "ts": 1796659726,
-      "tier": 1,
-      "n": 9,
-      "also": [
-        "theMusic",
-        "rova",
-        "Paste Magazine",
-        "Revolver Magazine",
-        "Far Out Magazine"
-      ]
-    },
-    {
-      "title": "Knifeplay Announce 2027 North American Tour, Unveil New Song “Joy”: Stream",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWNMUHlNMWVoeWJYNkFwWTFMSUZLZjJPOUI0U0poNjVPZEcwZ1RTd3dsaFpTX3ZTLW9SR29pRWU3SnNRS3Z6aW81Z0tUV0VQcHlXWi0xczBrNmFqOS1nS0pqRjlLUFU5dnE1RmdUOUV6bWswWF84R3ZkZEFsdUxKdFh0RGM2eTZOSUVIcHlYUWg?oc=5",
-      "src": "Consequence of Sound",
-      "domain": "consequence.net",
-      "time": "14 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796658976,
-      "tier": 1,
-      "n": 14,
-      "also": [
-        "Music Industry Weekly",
-        "Rockum",
-        "JubileeCast",
-        "Live Nation Newsroom",
-        "TicketNews"
-      ]
-    },
-    {
-      "title": "Ole Miss to face USC in the Las Vegas Bowl",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3Q0c2OWlSSUpPNlA4bDAzRVI3dG5VQjIyTW02c1lKU0ZaYUVkMWFRd3owb20zMlN2dTRVMjlPSXpGWDBramNST0V5SVpNQm96TTM4WEhON3FTcUFKeE9Jb0FGazc4dGpiUlZlWlZDaElBSFlvZ3B6SDZzYw?oc=5",
-      "src": "WKYT",
-      "domain": "wkyt.com",
-      "time": "14 hr ago",
-      "cat": "Las Vegas",
-      "hot": true,
-      "ts": 1796658971,
-      "tier": 3,
-      "n": 15,
-      "also": [
-        "KBTX News 3",
-        "WSFA",
-        "KLTV.com",
-        "WSMV",
-        "NewsChannel 10"
-      ]
-    },
-    {
-      "title": "Katt Williams Announces 2027 North American Arena Tour",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FR0djRHN6S2dBME9zbjdsNTVhRjlDZjVqcDhpdTFkMlBWcW5LV1pvamsxUFNZUHg2RTB4YjZoOXA2cmk1WS1jZ3Mwb1lNMFNFSDl5QnZRQ3pvaUJaazhmRFFXY1Z4VXExYnJTYkFrS1dpVnc?oc=5",
-      "src": "TicketNews",
-      "domain": "ticketnews.com",
-      "time": "14 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796658496,
-      "tier": 2,
-      "n": 4,
-      "also": [
-        "NewsBreak: Local News & Alerts",
-        "AL.com",
-        "Icon Vs. Icon"
-      ]
-    },
-    {
-      "title": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV1BVY3FzSXZoSHZ2SjNZLU1LbDdrVFFPS1lIWnpueURqUThtUXZERnlsV1o5cW90ZzlWRG1kV2FFbGRrR20zQWlhc0F2VHowcEhBZjAtNDVMYWY3ejZpQVVzemI1Vy1JUDktRTdndUlsNHdMOEdfTHpRU2U1ZUwxMnNWRl9qUklDR2QyX0hOcVpaeGFRekllZk96aTVkXzU5UGVoMFBfTzBjSl9SUDVmaQ?oc=5",
-      "src": "Rolling Stone",
-      "domain": "rollingstone.com",
-      "time": "14 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796658487,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "Bol News",
-        "Tri-City Herald"
-      ]
-    },
-    {
       "title": "First 2027 Ozzfest Lineup Revealed – Limp Bizkit to Headline",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pUlcyYkhrbTNCVUhBWWtpdlBSUFllTjRabzJsMzg1OXdUcS1zcWNiU1psUktoVTlFOF9CNk1CdVdvQ2piYUMxTm8xSFhhaWVBNlNpRXJoc2NfRUdhMkkyNU5zVWVPRE8yT1ZRQkV6eXcxS0k?oc=5",
       "src": "Loudwire",
       "domain": "loudwire.com",
-      "time": "14 hr ago",
+      "time": "1 day ago",
       "cat": "Tickets & Lineups",
-      "hot": true,
+      "hot": false,
       "ts": 1796658444,
       "tier": 1,
-      "n": 9,
+      "n": 12,
       "also": [
+        "The Metalverse",
+        "Headliner Magazine",
         "Guitar World",
         "89 A Rádio Rock",
-        "Metal Addicts",
-        "Metal Planet Music",
-        "Clash Magazine"
+        "Metal Addicts"
       ]
     },
     {
-      "title": "Shudder To Think Announce First New Album In 30 Years Yes Machine",
+      "title": "Shudder To Think Announce Reunion Album 'Yes Machine'",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWo5NHNPWUVqQjYtR3luTGpsOVRaa3ZlaUZ6MTNfaUx1X3hJblI0a2hCekxlR2kzVmFGU09FalIwVWdVUXZVS1FWTE45dkMzUkdyNVZrejFwMnFORnVLLUc5bW9MS1hhRkV1dHNUcFB1b3V4cXZIZGVUekxyNlpHNDh4ZGp6aTAtUGJZWnV1ZTFEZjVTSXh0dnhmNDlnWG5IblE4?oc=5",
       "src": "Stereogum",
       "domain": "stereogum.com",
-      "time": "14 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796657940,
       "tier": 1,
-      "n": 6,
+      "n": 7,
       "also": [
+        "BrooklynVegan",
         "EARMILK",
+        "The Line of Best Fit",
         "BLABBERMOUTH.NET",
-        "Louder",
-        "Kerrang!",
-        "Consequence of Sound"
+        "Kerrang!"
       ]
     },
     {
@@ -1007,9 +2169,9 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm5YYUpTQUJmemZoQVNyYjFTOTdLRXFvaTJ6RXM0TG9YQ2ZFYm5GV205eUoyQjR2ZklvNDhST2Y4M2gtc0dWSlN4cFl4UEIzOHNSU1hoQ0lYZkJOMkUtWm1QVW1iQ2FuX1BNNFlLNzVJcC1pQXRXY1hHampMc2ZqemxndTNob0I0NlkyZy1GNlFxd29ncjhsT2ZlTDJNX1BobXZpT2FueUU1Qk53aTlLcEI0Q0E1c3VpMEU4N3hQUGZRNWFoc0VtSF9qb3dWWFN0?oc=5",
       "src": "Zoom TV",
       "domain": "zoomtventertainment.com",
-      "time": "14 hr ago",
+      "time": "1 day ago",
       "cat": "Ibiza & Global",
-      "hot": true,
+      "hot": false,
       "ts": 1796657569,
       "tier": 3,
       "n": 3,
@@ -1023,9 +2185,9 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUFV3Wi1LYklkOGJEdkN5LThvV2FGcHhzeXE3YURNUlVLbEMwbXhzeUZvMHo4Z1lmX0RnSFlNOXducE1DY3VrM1BFZ1JlVTVRa0NodDZ2NnphSHROZ05OZGx1akN5ZnJxazRZYm5IVDdQREVLckdvZTAwVER0YUtkQ2JVcw?oc=5",
       "src": "InMusic Blog",
       "domain": "inmusicblog.com",
-      "time": "14 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796657121,
       "tier": 3,
       "n": 4,
@@ -1036,90 +2198,69 @@
       ]
     },
     {
-      "title": "Jewel Announces ‘An Evening With Jewel’ 2027 Solo Acoustic Tour",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZExDWnVrb3UtT0ZkcFdyV2Q0S0dyREh0QkdCTmZxMldieERpaXp4cGdJc0NxaVM5c1QyNXY1TzM3ZmtJU2ZUVWxnX1JrSmxRQVExdmJqX2MyZUZVdDJvM2R6WjMyeDZMcnkzSGtycllHZmhIVDBib3hTWFc3Y01wQmdmY2JHcEY1aVlCOE9JdHloNm13MHFyOHE5VE1XQlNM?oc=5",
-      "src": "Pollstar News",
-      "domain": "news.pollstar.com",
-      "time": "14 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796656966,
-      "tier": 1,
-      "n": 4,
-      "also": [
-        "KarloBag.eu",
-        "TicketNews",
-        "Consequence of Sound"
-      ]
-    },
-    {
-      "title": "Ozzfest announces all-star line-up for 2027 UK return, with Limp Bizkit headlining",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYmdZQ1prZFJPQ1hRZnJhQXQzQU1jOWJBcHIyLWxtQUs0djBQYk9fVjFuRlJfa0IyY1ZWNmVKeWRCOC1hSS1PWkJmOHE4WVpqZ0EyNE5OSld3enJnNmFfdkJKcS0zUW44bEJydEdJQnIyQ1ZqclVkSExqWlFxeFcyWmVBbF9lelVsbGRtNmdsdmFBanNNb0NiLUVHV0U2WE5tLU9pemZTMENIZjhFSzZoRGUybi0xemFfVGdOOEpOWDRfbVFJUFR2U1A2QWRmSS11TEdMNUwxS0swRFdhS1poUUp3WnUxek1pdW5JQzNBU2xIWWZnZ0Y2cUVB?oc=5",
-      "src": "Kerrang!",
-      "domain": "kerrang.com",
-      "time": "14 hr ago",
-      "cat": "Tickets & Lineups",
-      "hot": true,
-      "ts": 1796656574,
-      "tier": 1,
-      "n": 4,
-      "also": [
-        "RockShot Magazine",
-        "Official Charts",
-        "Birmingham Live"
-      ]
-    },
-    {
-      "title": "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YmI1dDVTY0twMUppbXFlREIxV1h0YjVxS295bzczWTYtQ0xVMi05dGVXZ2J2ZmZVZ1VRVnZtNGkyUmFSTnZVa2RSdlkxeVpzNF96RUFRREFXc182Q3pUc01INFUxTGd3M1I4SmdsbGRTQ2p4ck03Zl9MMWk?oc=5",
-      "src": "Consequence of Sound",
-      "domain": "consequence.net",
-      "time": "14 hr ago",
-      "cat": "Pop & Tours",
-      "hot": true,
-      "ts": 1796656253,
-      "tier": 1,
-      "n": 12,
-      "also": [
-        "Rockum",
-        "Live Nation Newsroom",
-        "Rock Cellar Magazine",
-        "Ultimate Classic Rock",
-        "i95 ROCK"
-      ]
-    },
-    {
       "title": "Creed Book 2027 North American Headline Tour With Shinedown + More",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9udWd6aDliLTNiQWc5ZWFKbVZzNnNFNjlWa1Vtdk4xN0RSenh0ZV8wLVVNcldqZ3JlX2o4aXlBSzY4V2ZCeUlUNFdmOW9wRng5NldMUFZTUVZZcHBMY0FNUEFBZw?oc=5",
       "src": "Loudwire",
       "domain": "loudwire.com",
-      "time": "14 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796655871,
       "tier": 1,
-      "n": 7,
+      "n": 6,
       "also": [
-        "Niagara Frontier Publications",
-        "Rock Cellar Magazine",
+        "arabcanadanews.ca",
+        "Toronto Star",
+        "CityNews Toronto",
         "Revolver Magazine",
-        "NBC Boston",
-        "Metal Addicts"
+        "BLABBERMOUTH.NET"
       ]
     },
     {
-      "title": "Watch James Hype's 1000-track DJ set World Record attempt",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjRuSENWSTUxdVNER2I1OTl1SlcyblR1SUFscXZNNnlmQlRxaEpGQndIclVTd1pjc01ZUk9aUHFKY0plVjhFSWw2MHY1XzRLc1NfcGJKdmVVLWNtTHpNR0lwdk1zbWt6OUFOS1h6X2cxaFY5ODBoOVpyNTlZZTRvVXV4Z1ZOQQ?oc=5",
-      "src": "DJ Mag",
-      "domain": "djmag.com",
-      "time": "15 hr ago",
-      "cat": "EDM & Dance",
-      "hot": true,
-      "ts": 1796654820,
+      "title": "The 32 Best Rap Albums of 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fdlRBMV9TRHN4ZHpObGlLdlpjWUZsS21TSm5ieEhOSWVZQ3pncXBYVHBrM045amZ2MlEwdm5hS1VfelZNbjlfRkxzSDVBRFI4QzFFbkxFanVnM0RmMkhOX01ZTm1mVVZVekNB?oc=5",
+      "src": "Pitchfork",
+      "domain": "pitchfork.com",
+      "time": "1 day ago",
+      "cat": "Hip-Hop",
+      "hot": false,
+      "ts": 1796655600,
+      "tier": 1,
+      "n": 3,
+      "also": [
+        "Paste Magazine",
+        "The Guardian"
+      ]
+    },
+    {
+      "title": "Gina Prince-Bythewood’s ‘Children of Blood and Bone’ to Make World Premiere in Lagos, Nigeria (EXCLUSIVE)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmVEUXVhVmpqcUlnbmNVbGFzYWVqZ2tTTGtaMllIU0NPVVVwbzlNSjRmeHlsN0g0SkduUXRTRlVmcUt4bnViaTFkRjA2VklOWVJVTG12ZENfRUJhREtqZHh1WS05cDdsOWNlSmU2TTdPM1gwdjZFaTlLSzdhdzQwZDd2NzFIQ05vY1daUV9UdTc1bWk1WElFdU1vbmlXNmJjZVpnWFp6a0RYTlk5?oc=5",
+      "src": "Variety",
+      "domain": "variety.com",
+      "time": "1 day ago",
+      "cat": "Ibiza & Global",
+      "hot": false,
+      "ts": 1796653800,
       "tier": 1,
       "n": 2,
       "also": [
-        "EDM Identity"
+        "People.com"
+      ]
+    },
+    {
+      "title": "Elton John to Headline Spotify’s Next ‘Billions Club’ Live Concert in London",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT05BVEdac1lTZXBFeWY5WUJDVW9WcV8xdFdsb3ZNbU1LNzhiMUpOcHItN2tZOUhodlZmam93aHJuRjRjT3llOGt1aWl5V25ORUVrWmJGWm1YM2ZvLXJCTGxidU1lZlNMSFd5aXpjVHAxOVJsZm9uS09mcWhqMG9kRkhJSWtlUENwYXlLby1vaHFQNTVyVlpHUEctY0pNUm9LYk1kSmEyeTMwN1k?oc=5",
+      "src": "Billboard",
+      "domain": "billboard.com",
+      "time": "1 day ago",
+      "cat": "Nightlife & Clubs",
+      "hot": false,
+      "ts": 1796648444,
+      "tier": 1,
+      "n": 3,
+      "also": [
+        "KarloBag.eu",
+        "Music Week"
       ]
     },
     {
@@ -1127,1045 +2268,36 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkNBTTRFZWNCTExJV2Vnc0QtTF9fUlNNVkJTZ3N6RHVkOFU1bjc5Mm9WSlBLTWVFR1BhRzZkUlA4ZTRhTWp6ZWRTVDhhR1VnanNrd2U3b0ptQV9sQW84RU41WXM3eWJySmhaZWQxaDdsQk9GeEExalpUQzB5WVNqcGxaSU9pcm56VmVRMy1zYVRmQWoyc1Zfaw?oc=5",
       "src": "BLABBERMOUTH.NET",
       "domain": "blabbermouth.net",
-      "time": "17 hr ago",
+      "time": "1 day ago",
       "cat": "Pop & Tours",
-      "hot": true,
+      "hot": false,
       "ts": 1796645652,
       "tier": 2,
-      "n": 6,
+      "n": 5,
       "also": [
         "Rockum",
         "antiMusic",
         "NextMosh",
-        "Chaoszine",
         "KarloBag.eu"
       ]
     },
     {
-      "title": "BLACKPINK’s Lisa Attends BTS’ Bangkok Concert Clicking Adorable Pictures Backstage | Filmfare.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMS1oX2IwYnprTFl0SDluYk13U1FESXpSS3Y2VTJxcnczTTQ4elFtVHhtOXo5UU9SLVFuM3phUzJaeXhBU1NzbkoyTWZMa1kzNGt4WlprX252Z19TZDd0Vi0tNmxjakU4Y0xyTlhvcHhmYW82cmVJS3Y5Q2NyUFZTblI3TC16dld5NUJQWWphaUlicDJ2ZmxwNzl6LUowTmxoUjYwcmk4bnAwenF0OUtCSVhVTXM1emtfUUdDSHhyNmZpS0R2eE800gHGAUFVX3lxTE9qNnRGLUZmWGdSeGZ5Qi1DUW43TjduTFZKLTBSNFJDUk9uQWpNci1PbjFhODJhX1J0TFZqUjZneDRLQXkxRlctNndDVlBqQnd0alBaZnBMeDdSQTlGbFFvUHhCWUJYNTVrTS1fS3RPM3Zla0VmSlQyT1RwcjBEMHNXQjhNUmtMOGFxZFd2dlN4WE9RVElLRnBUTzFoVEczcHVTbW1IUGw5dFV4S1Znc0dHQlpHa2dKZWFtdFdvQ3duN3NUNDNfUQ?oc=5",
-      "src": "Filmfare",
-      "domain": "filmfare.com",
-      "time": "21 hr ago",
-      "cat": "Ibiza & Global",
-      "hot": true,
-      "ts": 1796632096,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Wisevoter"
-      ]
-    },
-    {
-      "title": "Drake’s ‘Fortnite’ Debut Is Now the Biggest Virtual Concert in History",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdTNCZks5a2RXcEUycjJ2NmtVZlRoQU5XV2lrY3M4cEdpazhJY19hMzdULTN4NU9vTWo2c2VkLURSbmY3QWIxNlNiWFpFcjUtcmw2VzBfZjRvalhoMzBTNk9waTQzckc4WjJPeTFpMDJEOG9EcEZqUXZTcHhvOGxjekl2T05DQWp2cVRIQ295X3JNVzVNbmpic21mclU4MjhqUWRRQ05n?oc=5",
-      "src": "Rolling Stone Philippines",
-      "domain": "rollingstonephilippines.com",
-      "time": "22 hr ago",
-      "cat": "Hip-Hop",
-      "hot": true,
-      "ts": 1796627110,
-      "tier": 1,
-      "n": 5,
-      "also": [
-        "Modern Ghana",
-        "GameDev.net",
-        "GamesIndustry.biz",
-        "That Grape Juice"
-      ]
-    },
-    {
-      "title": "Bass festival at Rawhide, near Chandler, Feb. 26-27",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRy15Y1hZeXhMX3EyYlVROEVFUl95Y3BrLWk5WjBWZHhLUklXbGdQRlJXV3FYSlA1SEltZmxTZ1g3UVAtSnRHd0U1U0h3czBVM2pFVE9qTlpGek5SbG0zdVp6b055NXFneE5XNHVYbGxEQWRZRWlwbDNHQUZZbmJ1X3VTc1Jua212T2pjYVg4ZVR0TGNFR0NOVFEzUms1UklNQ3U4YW9JV0FpS2s?oc=5",
-      "src": "yourvalley.net",
-      "domain": "yourvalley.net",
-      "time": "23 hr ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796626680,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Las Vegas shoppers react as Kroger works to keep prices low",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGh6Y09UVVp1MVRQbEt5cmp4S0lqcVhzemZOUEdqTGJrS2RsS3RTOTJ0Q0JuODdneE41UnF2eXhnM2tSaGpDSno5bF9fLThjbXZMQ09vVmY5T3RxSzBhdXA4eUhpLWhjcXJ6SE1YUkZLYW95WW5OQ1NodlJ2b212dk5JMjJrSVo0V054ZHloQ3lWdDdMa3ExTXdwQzlEbTM2bzBr0gGoAUFVX3lxTFB3Y29qTElEUjUwdExUVUJOUDBMZEItLUphZm12QkdCS0RhYm9HYm1hYlpidHRFUW14RkpKYUxSc19iU21lZFBHMXFRTkdnUUxqNlE1bjc5YmxWOTBwdGJBVWVEY2h1OVgwUVd5WUFUZ09FVVRnSGI2V1ZWMHhsZjBFeDlBMVdoZzFyRHVfdEt2QWdwVDBuanFUbmI4OG9nd3Rja2tMN3Y5Nw?oc=5",
-      "src": "KLAS 8 News Now",
-      "domain": "8newsnow.com",
-      "time": "23 hr ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796626271,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Group brings Afrobeat music and yoga to Yale nightlife in launch event",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWhDanFYZ212UHNRT29wNlZOdXE0OTBtczJCWWo1UHg0aWJfVU1zcnprdEVfam9zYlN2YWZod2d5eFRVTHFjRDIxVE50MjBkZG1UbVE5T1FQN2RJd1JNZWlYaWU2T3N5LWotZ0ZvNGE1NEI4V1N5RklBS3prV1VHNHhtQ1lvb2s1R2NUa3J5QzVCZU5WMzk4MHZ4MktwWi10aUQyd2dzMlI?oc=5",
-      "src": "Yale Daily News",
-      "domain": "yaledailynews.com",
-      "time": "23 hr ago",
-      "cat": "Nightlife & Clubs",
-      "hot": false,
-      "ts": 1796626069,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "TK Nightclub Tokyo Countdown Party",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ielZYeHJzZ1hWTWZ3Wjl6aWg3MEFUTVFGTlZQSFJTOEozeEIwaVRYeU1KMlJzTkNqQVk3eXQ3cUhBTjh6LVhXVTJlOFI5Z01WblVtTU54Zm04QzJRaG5yeWhQaGRmWUpwWTNGVjQ5NDU2bGZsc1M4ek4ycjI?oc=5",
-      "src": "Tokyo Weekender",
-      "domain": "tokyoweekender.com",
-      "time": "23 hr ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796626048,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Techno-bild (*3) (2024) by Thilo Jenssen - For Sale",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNzV3V1JhNmZSN0pvWjNMSUJxd3djbmtONzI5eXN0RVVYc3NHQlBWbDR6WktRRm5xT2tNbXRFS2RfbExIeWliem5yaFk4UlNFTmg3LU9PX0xfZEF5RFhLZ1F2X0NKdklTMkNoa2xadw?oc=5",
-      "src": "Artsy",
-      "domain": "artsy.net",
-      "time": "23 hr ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796625634,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Cara Brindisi — Dec 18, 2026 · Worcester, MA",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZElTaXdIMmgxdEI0TjJIclJSRFAxTTd1X1JoMUtBLXhyZ1dhaWsyNDRzMl9uQVBnX2RobTRBTVhUeFZCekdfTkw3OGN3MmNBYVlRRUxXM0FMR3E2WThhNVNOekw4NjJjbHM4QTljUFdNZTdfSXc5OGFBMzdGeThkb3o5VjdHR2VraXVuRG0tMEltQTByTTNXZXRZYWRpQQ?oc=5",
-      "src": "Music Festival Wizard",
-      "domain": "musicfestivalwizard.com",
-      "time": "23 hr ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796625552,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Indian Whisky Industry Shifts Towards Premiumisation as Single Malt Sales Rise 22%",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlV0SnlHOFI5dkhRZEdvcHpBMzZKN2dvQ25xbmtEclRocHdjNW90TkVnMnhyQTB6Q3VkU0EwYUpXUU1jVXVzeXVsSnR4b2pKUlVxbjJya2JIanRpVUt0M0ZsdjNDZm1UWDJ2cC02dGNPbjdsaUhvR2d3RC1rVGhmZlcxNFRTYlU0U28wTnBHcElqYkNCSWpoblpDY3hpRlhLWDRMTks5Q05XczQ?oc=5",
-      "src": "Aabkari Times",
-      "domain": "aabkaritimes.com",
-      "time": "23 hr ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796625536,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "La La Land in Concert is coming to Manila in 2027",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXJGc3liQkRpWWtJYzZ5UDFGX3pNTWRoUEw1SkpkVFkxcmpGNVA0TTB1dkZaLU81SzN4S1kxNGRCemNUTlMtT09xSUVVZjRCcTF0VWdYejNVOENSdE56d25acUROWmowV3lWcjRhVjA5X1hyMEhVNFFCd2thWk41cjVaNkJCckdqaUZwRHNxaXFjZ0h2NFFxVm13bVdRLWpUQ2s0RlRnaw?oc=5",
-      "src": "GMA Network",
-      "domain": "gmanetwork.com",
-      "time": "23 hr ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796625297,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Heidi Klum’s Sons Henry and Johan Join Their Supermodel Mom at UNICEF Gala in Rare Red Carpet Appearance: ‘Special Night with My Boys for an Incredible Cause’",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHpZSTBUTjN2azRPNUY2Tk53Ni03QmZQZnlWQ0tFVTRsTzd0U1ZYTUgxX19LWFlsenR6OHdUakNKZXBpMWRpMDhLYTFwSDFGRHpMUnBpNm5rbWtrdERHU2lHZ0k5OWJvdlNaQi1WTzBvTmFEamVhbVkzVXA4djk4X20xdlFSckdqWldpNEZzSkFOX1B6SnI5Rm0ycVQxdw?oc=5",
-      "src": "Yahoo",
-      "domain": "yahoo.com",
-      "time": "23 hr ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796625180,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Ibiza removes the ruins of Cala d’en Serra from its coastline: “As if they had never existed”",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVZtdTdxaFBZUFc1MDJaaUlDVnpkRFBkZTVTcHdVUkg3SnVQRFdqV2RHTmRyUnIxWVh5WEhsNmlxY2NiWTdhRV9OMXc1NlpRZ2dKdnFwb2N6UE50blZyeHNLU3JfY0xIT0lPYkxXNVkxNUUwaXFDZWlKaGJYMnNMT1Z0UmJxNjJqVFEzV0RETFQ5a216aThvSHhTNVhLMVFNNHFvSzY0ZGtkLUd4ZEVPQWNrcTdpckJIeWNCWHM1MFRBRENUZlg0?oc=5",
-      "src": "Forbes España",
-      "domain": "forbes.es",
-      "time": "23 hr ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796625000,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Festival Drug Checking in 2026: NSW Funding to The Loop's First Permanent London Site",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVGR5VXNOQ096OW9PRHVBX19wVG1vLThXclEzV2lTUHZxbmhRTl9FYWhoNTlZU0RMdVJYT19vNmxVZFNUOWRyWGttQTNCYktrbWx2N2dGX2Q0NXVYa2VWamY0QUFQRXE0eURzU3l0bFJ4bjdnQ05LeElwbWo5dlFwc0dmYw?oc=5",
-      "src": "Music and Gigs",
-      "domain": "musicandgigs.com",
-      "time": "23 hr ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796624981,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Christmas concert at the MAEF",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRF92UDNMZ1J3SEdKMDJKNGk4N29nRjdZNS1GbGMwQnJnVHFsX2NFUFNZbTB5Q0dCaW1CQkdnUFNrdDhSTFVuSndVQVdpSDVVMlJRZ1Zjd2FjVTFod1FIZmFVcnZwT0swSG9hTWhlWlBJSWpJT1BoWk03VnVsRV92cndOaVdjdml6SmtIcDlJNDNDYXA4WDdVTw?oc=5",
-      "src": "Welcometoibiza.com",
-      "domain": "welcometoibiza.com",
-      "time": "23 hr ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796624769,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Matt Nathanson — Apr 14, 2027 · Saint Louis, MO",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0huN2RHaHprWHo3SUM4LVM0UURtWWZkVlBUbVgwbmFNY3A2R3FqdDhGcTZKQnZ0ak5aY0FSaHBZd21iNGNBQUNJQXJ4TGN0dzJCYmZ0RS1DZnNRVlpwc2lXVUNjZXQxVW96QWZ6dnJFNVhjdEo1eEVSbU1BVDVCUldPMmFwcF9QQ2hkUFl3N0tzSHhPSWlPc080bXJRdHJqVEdz?oc=5",
-      "src": "Music Festival Wizard",
-      "domain": "musicfestivalwizard.com",
-      "time": "23 hr ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796624646,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Drake’s Fortnite Concert Has Parents Asking Questions as Kids Chase Free Skins and Rewards, While One Says: ‘I Literally Can’t Wait, Bro’",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVpEMHFuN05XMy1tY2syZURyT2t1Ym9ENm9WUm03ZDlUQ2ROSUZHY1U3U3VZMkpuVnljdU5ianItNEg1NnphNFZJdk5rNDJDZl9rQnVwdllNWUc4bUhvcEhKNzJ5a3d3WEVlY2tMNXdXd205RnlBX0c4cXBiMjNSeVZPVi1PaVowNmx3YVM4T215cU5DbFE?oc=5",
-      "src": "Yahoo Tech",
-      "domain": "tech.yahoo.com",
-      "time": "23 hr ago",
-      "cat": "Hip-Hop",
-      "hot": false,
-      "ts": 1796624602,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "18th National Regional Music Festival wraps up in Kerman",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkwtbWplNnkxWXpMVk0zWTQ4YjVINUVzZDItU3ZGeHhoVmtrZW9iOTJEWG0za0dCTWtrNjBubmh6Mml1LVEyMy1tX0J5MFpiTDZxMFg2TUVPMjFfYmdiTmp4VGlxbmhxa2QtZVdHTHBlU2djNlltbTJsbF85ejhtTHduemRvWlZReG5jU2VOS294QkU?oc=5",
-      "src": "نورنیوز",
-      "domain": "nournews.ir",
-      "time": "23 hr ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796624579,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Soft Life, Heartbreak, Gratitude: 9 new releases taking stock across Afropop, R&B, gospel",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXBxQjFzdVVPRFY0cmQwdmllTTN0b1VyaUhvTjdCenhNSGhBdHpJZE1Cd0o5eXFJQTlrXzUzQlFFbFBOUVlhbXYyYnVyX3pNdTZyWnVBenl3MzNRbXFjcmI4M0N2TmZ1OWhDZ015RnVOcmF5WVZqRlliZmRMeHFLclZ2dVIycGFQd3dUa2gtYXc4SFJtY0hZaHJsazBIdjIzQXpQcmhDRDZSRkZ4SnRV?oc=5",
-      "src": "The Lagos Review",
-      "domain": "thelagosreview.ng",
-      "time": "23 hr ago",
-      "cat": "Nightlife & Clubs",
-      "hot": false,
-      "ts": 1796624455,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Men of the Desert Fashion Show Raises $300,000",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkZXMjlESFpWeWFGczhEam8wVEg1QTdWeFoybS1ZQlkyVkpqbWlJSlJKMHJ6enZBZktDdW1pQTBwNzlKMU9qc2ZqWTk1SXF4UVB4R0pOLWU2b0taZ0NCVE9IeUs1NVhWLVp2dGttTVZBa3JPY3JaX3B4bTE1VHUxbXNMampfdk5tSzhKdkJSb18zLV9ndWxfMGhObldjX0lqSnd0OQ?oc=5",
-      "src": "Wisevoter",
-      "domain": "wisevoter.com",
-      "time": "23 hr ago",
-      "cat": "Fashion & Swim",
-      "hot": true,
-      "ts": 1796624340,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "NBC Palm Springs"
-      ]
-    },
-    {
-      "title": "Skindred at Rock for People 2027: a new act joins the Hradec Králové festival lineup alongside major names",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWs5LTBZcG1VeHA4UVl3MC0zcUIwbTZaTzVaZk9OaXBfYUZHZmJUdWZrRWhKWmlEaWxxcXhKcWhuaE5UVXdVbElERWpxQWd4RHVHZkI2c3J5Ui1hcEFFSlhZV2hiRGk3Q1dHamF1dFVDamQwMUxPRXNheW9GOGJUZTlhbkhrNnkxNUtNX21lRHdadUduX2U4M0E4cDVBQjFaVlgwTDlfMnRqUWppN25KNmlJUkY1LU0?oc=5",
-      "src": "KarloBag.eu",
-      "domain": "karlobag.eu",
-      "time": "23 hr ago",
-      "cat": "Tickets & Lineups",
-      "hot": false,
-      "ts": 1796624101,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Bon Jovi Built Songs to Last. Now Jon Is Bringing Them Back to Australia",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmRKUVQ0ZlFMWXFMLWZnSDJ1YzhRTXk3X1pVWVA1Q25hNkQ0NTc1Q2RRQnBOcDJlbUJzVnp2eXg0SjdMNUFaLUFwOVV3WFZfd2pvajFfZjN2THUzUWJYZElMMGt5RGhuVHhKd29hWmN6STdxaWlwLXAzeHUwRFVxckdwOGdENUQwd216SENIQnhjZjZXeGh1bG0xZUh5Q3h3di1XVkZ0dEFhMUNZUFN5NlhFQ3dKWUhPd3JsNzBJb2ZBMFJLMFdj?oc=5",
-      "src": "Rolling Stone Australia",
-      "domain": "au.rollingstone.com",
-      "time": "23 hr ago",
-      "cat": "Rock",
-      "hot": false,
-      "ts": 1796623582,
-      "tier": 1,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Runway returns after decade – with eight-year-old stars",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQN094WU15aUVlRGl2OS1rTnZTa0Q5SXNmRFVaNXY3d3FkVXAzaGtKT1lzaG9kbTEwdlZ2QVFIMzV6emN4X2gwRHFxdF9sRFl4eFh1MWF3OWx0emRnbU44cTVMZF90Qm9famlrQ1p4V2dFMzNSa1ZGQzhHaEFwQWJfMWgxUGs0U0x4aE4zaDJ1SE15YThWX2JDUEk3ZktTS1o3TU5OX0xiZXhJUkRmX3lqQVpreHRiQ0RUZ3JnamJMQmx3WGtRYXR2YTREWUN6ektXMDcxZy00UHJNNUpZSmdmUExwZS1vM29WODJMRGVaQ3dvaXFZeUFkSmZKS0VadjVER2NLNTVDU01RdkwzSXFF?oc=5",
-      "src": "The Cairns Post",
-      "domain": "cairnspost.com.au",
-      "time": "23 hr ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796623364,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "BARRY MANILOW ANNOUNCES NEW MAY AND JUNE 2027 DATES FOR HIS LEGENDARY LAS VEGAS RESIDENCY",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdThvR3c3a0JRbkpzcERsa05zQ3p0cE8tN2ZCeHRPb3BPMDFJZjRzQVJ0YkoySVRWcFNiWUM1ZUJwelZrNlJXdzk4QXl3SmQ3aUNybjFIQW9mdF80ZWRWYTNkNTNUNFZJWnc1SmJ4SUk3dHhCUi1yYlUyOG9xYXEyUTZGOWR2NGFyeVFFd2dRYnY1UFRGRGVzNUc5VU1LWm9RbmtWS0xrN21jN1c5MEhqTlhacXVONDA2b3BPMW1QY2VYZw?oc=5",
-      "src": "Breaking Travel News",
-      "domain": "breakingtravelnews.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796622975,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Lee Seung-chul Concludes Seoul Concert to 30,000 Fans",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGNrV2w0RV9vLTVjbjE3bjI5VDQyaG85WHJoVklsTDFMVzc4SHQyTjhqNVM2bWF3c1lLZDdqWkNDenJGOW5CWEYyTlByZlRIeEN5S0thOE5sQWpDdE14QlN0Y2gwSkEtMlZtTjR1ZHdhZmQ4b1VWM2lKNTMtMmp1Vm05QXdpa2NvNXNyck5R?oc=5",
-      "src": "조선일보",
-      "domain": "chosun.com",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796622930,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Classic Rock Tracks Of The Week: December 7, 2026",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2dlOVdvTndBdjVBQTZXTjdWR2syQ3JnODVOTGpybTFxVnEycFZmWkREU19XU2hZTVlCdzctUnJqMkVOZHlpemJhMWJXVjl5VjBEWjRJWHZhMzNleGtBUVB0SkNRSzRwV19WTGpHN2djcWxpQnFqY2ZJLWppZm5CQ1p5NTgwWjJCLWFmUU0zWnFSNGFDQVRKSUZDdEU?oc=5",
-      "src": "Louder",
-      "domain": "loudersound.com",
-      "time": "1 day ago",
-      "cat": "Rock",
-      "hot": false,
-      "ts": 1796622900,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Special Look: Iris Law Celebrates Miami Art Week At Star-Studded NYLON and e.l.f. Cosmetics Party",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX1VieHVxLWpGTGhRS0RZTlhFNmg1UVRPRndtMjFoakw3T3NnOENTLWVNd05hUEZMWGUzeTlHRWpjT3VnQnB4YjBEb2cxZzhRSW8xbE1HbzJCNUh2WnVhQmNaQmVFRkpta0R0Umh6UkdQZHotWk8yQ2lONWhKU0FqSkxYWGJOa0RYaWpDcDR4dHR5NWt2SGdNY2ViRGczSWZtRGF5Tm96Y1Fwa19BWnM0VFJucW0tRkE3dVgtbzhZQUEyLU9CeWZkQUZDd0tCQVpwc1F1dnZXcEJpeFnSAdsBQVVfeXFMTV9VYnh1cS1qRkxoUUtEWU5YRTZoNVFUT0Z3bTIxaGpMN09zZzhDUy1lTXdOYVBGTFhlM3k5R0VqY091Z0JweGIwRG9nMWc4UUlvMWxNR28yQjVIdlp1YUJjWkJlRUZKbWtEdFJoelJHUGR6LVpPMkNpTjVoSlNBakpMWFhiTmtEWGlqQ3A0eHR0eTVrdkhnTWNlYkRnM0lmbURheU5vemNRcGtfQVpzNFRSbnFtLUZBN3VYLW84WUFBMi1PQnlmZEFGQ3dLQkFacHNRdXZ2V3BCaXhZ?oc=5",
-      "src": "Headline Planet",
-      "domain": "headlineplanet.com",
-      "time": "1 day ago",
-      "cat": "Nightlife & Clubs",
-      "hot": false,
-      "ts": 1796622688,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Tyla Brings A*POP World Tour to Boston's MGM Music Hall at Fenway",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2d5MWU4aXR6d3pQYUJtTU1pZnNTcDNWTDRqeXdrZmE0WVNTMlhKcmVuYW02SHZHbGRwTmw0X00zOExxMlNacVdzZGp1YUprSGp5S2xKbFFjSDdKc3dyRkRmYVVCQ011MkppVzV5LXRTTjZueU80QmgzOU5Qam5LTTFsa18wUDFLeVE?oc=5",
-      "src": "The Concert Chronicles",
-      "domain": "theconcertchronicles.com",
+      "title": "Paul Simon Announces A Quiet Celebration Tour – His Final Tour of Aus & NZ",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGlKWXhVRV9Sc3F5cW9NODFrV3RCV3hvRmNrNlQ1UFltMnBFSzVrYXFqam9MSG1uYlJtRTI0RFdjenkxRHFOLUJhSldGcEJ6VkZ0NVp6bkxvYV9NNk9HMXZ4UGdpSHRXenp2UExEaTlUUTRQbjNHdWNPeWR0ck05RkJjUGNzbXZ6UHRVbUFac2QwQ1VNeUNCSl82ODIwQmx0SGFaUjJGcU11dGZOaUVVR1dXSzlod0p5MXNYNzY3bU9fQQ?oc=5",
+      "src": "Red Raven News",
+      "domain": "redraven.news",
       "time": "1 day ago",
       "cat": "Pop & Tours",
       "hot": false,
-      "ts": 1796622636,
+      "ts": 1796642886,
       "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "2021 Giant Trance Carbon",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSkpKalBKYUJJYWlkZ011WnlHZFZSeWRhT2FRVTZIeWowekpaU1VDMjBCdVVpX2lzVTVXZXhhZFlrejgxUlNxY3NLNkw0SEJJcXlUNlVDUXlLN3c2WExudmQxbE5kanRGY3F0aWhQNzJvYjZzbHlCS2R3ZjR2TC1zZEJjbU5aRGlfTlVHRmxWWnV5NFZzSW5j?oc=5",
-      "src": "Bike Hub",
-      "domain": "bikehub.co.za",
-      "time": "1 day ago",
-      "cat": "EDM & Dance",
-      "hot": false,
-      "ts": 1796622411,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Find Marketing Jobs in Fashion and Beauty | BoF Careers",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05MGNQOWZLcVBCWlVVRjdROE5VXzU2cVB6aERQbW9HUVFYNm1neDlSMmlmYmc3YmI0bElqUEliQmQ4NFJzeGR1Yy13Q1pLMUxqbGJROWozYkZSMlNPM3YzN25sZVU2blVq?oc=5",
-      "src": "The Business of Fashion",
-      "domain": "businessoffashion.com",
-      "time": "1 day ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796622382,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Album Review: Hoodoo Gurus & The Melbourne Symphony Orchestra - 'Silk Purse'",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTF2WGxjRFdXUjh0YnFfMG1BYkVveTQ4MThlSDdBWmlvRnR6RC1GT3R3Wk1uNWFUaS1DbjFOckNfMjJpX21xMlFzck5WVUZRb1l0RnZyYU5uX2R1ODZGVklDakp4NW5rQV9mY0NtSjNNbkFwc0NOakpGblh4VjZEaGxkYTlKVC1zdFd2TlpWdDJ5UGFzd21WVHJqLWJoMmlYS1hReXZuTlBvZHhmOFE?oc=5",
-      "src": "theMusic",
-      "domain": "themusic.com.au",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796622321,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "December 13, 2026: Las Vegas vs Los Angeles C: First Half Spread Pro Football Prediction Market",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNel83UDl5RW5RMmpOb0lIM2h3LTNFNEU5WUJ2MC1OVU5qc0tHSjgtTFZYX0lmY3VYX0hHb2w1TjZ3ODl4bHlqeHFLY1JlYkZfUjZwekwxSzZNQ2dBSFpMRklfQnpZOFNHUktxcWRLSHFVTWNLS2tzUFU5bE9Yb3pDb2ExYXdPbDhHYXp1dmNZbTVUNzJlaTFhdkk1VzNqWFlqdE41Q3dZcw?oc=5",
-      "src": "Robinhood",
-      "domain": "robinhood.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796622312,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Coachella to Swear In New Mayor and Two City Council Members Wednesday",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUMzaFdIeGE5aXlwcUttVk9CSF9aYkF0SEFvS2MyT0xQNVN1TUVranNPSVFmSUVBUkluUnczc1ZPYzRhTEp6b3Q1dnNSLXJiYWlUMjVXeEFzVGtCWHNmaFhWbW10YVZ3Z2dPU0k1ZzdGRVFUZWJpanI2ZUhuTU5RbzV0aTJnNU5idVhwLXZFR01DNlhmNFZYZTVCVEpLSDVEZFktUG5WU1dMMGhaVlhhcEdKaGhDSmZyb01yZlRhT3EtMzNGdDJKdl9NMXY?oc=5",
-      "src": "NBC Palm Springs",
-      "domain": "nbcpalmsprings.com",
-      "time": "1 day ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796622300,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Samsung Singapore Brings Galaxy-Powered Experiences to ‘BTS WORLD TOUR ‘ARIRANG’ IN SINGAPORE’",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUZDY0FUeGF3SDgtZWd6U2JkY3dFaEJQbUVfYllJbWhGcFpaN2xlT0VJYnZ1VDdFazdZak52UDkzd29BVE8zaVczZWlzNzAtblFiRzRUZVZkNXc5UExJM1ZWRkxnQUg5UzhqclBQZ0RLVm5CZkcycjdMZUtSRUwyOXVjb1dPbzQ0YllVa09MUGtjYmxvMmVFQ1YtRkJGelozZVBZZFRvRl9Wc2xjeFY0X19vNVkxdjNPV1E?oc=5",
-      "src": "samsung.com",
-      "domain": "news.samsung.com",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796622246,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Ram Pothineni Reveals Title, First Glimpse of Directorial Debut With Riteish Deshmukh, Jackie Shroff (EXCLUSIVE)",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTm12SWdvelBxWkc0eEh6MzdBUW9zbW1BOFNmNUZWVnNzQ21aZU05WVlCMkpaaDFHUUx0RHVqb1VTRzRiMDVVNzdUenVuR01ZQmQwQk40SnpNRFUwNE81UXhZM2lYUjB1WFZqcHg1N0poOE9IOUZ6Z1hvbzU5ZDFIdDlMclZGWl9NRk9oM3FOWWtPWXktYzhzUGR1dTNETFU?oc=5",
-      "src": "Variety",
-      "domain": "variety.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796621820,
-      "tier": 1,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "International Day of Persons with Disabilities | Ibiza Plans 2026",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdHZoTnRzTHlIWEVnM1dUWWNFVmhYT3NaQUhUNE9Wc1ozTjZyQmZmdUJiZFJ2WUNnTERRQ1pmRlF4MVR3MlNpSjNQZUNKb19LaTNlejlPTXRITlg1Si1kZ2p0MzZhXzdXWGpZYUlmek9GRDBhUmtHUWdUeHhhb1k0MlBDVkZBdmlGbXdnQ2xwUEVhUTRTckkzZHlGQlViR3pWREZTMVhlVldYaDd6WnFfVmYxREhzSWludldxSlZOcEpPQktvQjM2Sw?oc=5",
-      "src": "Welcometoibiza.com",
-      "domain": "welcometoibiza.com",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796621715,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Ole Miss vs. USC Football Las Vegas Bowl Tickets, Venue, Start Time – Dec. 31",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDNLamZ6SUpYeXRaMWN4VUNzS093TFo1aUp1YmFJSlR2c0MydVJtMnhCU25vM1o0Q2lIczVwT0dMYXo1ZHlYTlJDdFU0MGRfYkVqTWlYM3pRT281OXY4OVphUVRkbEZ6Z21NSnN6UldPQWlnNFozUFg3QUZLYVhXYWdZSVVPYUwtaDgxc19JLUlOZ0NSZ202aS02bWFqZDBmTFV4LVRmSXZHZWVJM2lUbFlZcU5VUHNqX0NrbmZhYw?oc=5",
-      "src": "Bleacher Nation",
-      "domain": "bleachernation.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796621501,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "From Zero to $250 Million: Linkin Park’s Comeback Tour Was the Biggest of the Band’s Career",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemdjV3lSVkJzRVFGWDJ4b0pidWVxckpVYnBMa0VqaExnRGQ3cFNibFpfTXB6bUpqN2puRTNxN0RNdlZtZWpISVRaSy1wRktlRDhFVEFXeC1PWmFzRno3RmtuS0ZEd3kwTDBGTDI3WjI1aEVtaTgydDdZWnAydVZ1b19UMHRyY3I4NWFONEd3aw?oc=5",
-      "src": "Billboard",
-      "domain": "billboard.com",
-      "time": "1 day ago",
-      "cat": "Rock",
-      "hot": false,
-      "ts": 1796621376,
-      "tier": 1,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Gospel, drum and bass and Minecraft theme songs: Who listened to what in 2026?",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUy1SNUJKRWR5cW1oU1pPXzEteDR6T1BqYTUtQ1VNYmJJdzAwQ1ItaHhPS3JmTldkOE5KdC02U3FYWlRfcHdiaE9kaXl5NkFMYU5NbkZEUzdZOXJvVGlHNEEwdUZOSU1yV19HMGUzZHpCT0N2TEx4M3A5RVFvZlR6X2VrSEdOLThzMkVMSmVjc2JOSEVMNUwzOFRrLUJVVTF5MmYyZElUTGdJcC1uQWFYdGhYa3NndDVKNXIxVGJIZEZHOWViYXhSSGw4bHM5NDQ5WEs5S2R5Q2dhTGlO?oc=5",
-      "src": "NZ Herald",
-      "domain": "nzherald.co.nz",
-      "time": "1 day ago",
-      "cat": "EDM & Dance",
-      "hot": false,
-      "ts": 1796621270,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "New Music: Nico Lahs Shines on Mistress 19",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kVHVkbGF2RGwzbGNtSWgzR1dvbXRfWjlDSTVrU19nbGNaaXJKUmk1QmprOFpIZFVReWxSOFFJTG1Jek1vU2J2allRVW9nQzAzOFdXdW5fdDQwM3d2YmdaeFJiaWVfSG1IdWFOQ0xrUnpGaE5vaXF0bkxR?oc=5",
-      "src": "5 Magazine",
-      "domain": "5mag.net",
-      "time": "1 day ago",
-      "cat": "Nightlife & Clubs",
-      "hot": false,
-      "ts": 1796621119,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Lee Seung-chul Sells Out Three KSPO Dome Shows on 40th Anniversary Tour",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FYm9ER2xpS1JDcGhvcHM1NjZwQ2wwYlhfX1dieDRNc3AtcUhKYWhodm9HVlVQSTNCeW5NZ2VpMHZKb3VaYmY3djZiMHVyaTZfSmc3cA?oc=5",
-      "src": "매일경제",
-      "domain": "mk.co.kr",
-      "time": "1 day ago",
-      "cat": "Tickets & Lineups",
-      "hot": false,
-      "ts": 1796621067,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Two Passengers Removed from Vueling Flight from Ibiza to Barcelona After Mid-Airplane Disturbance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmYwTUN1Ym1sZzlDWTJzTURSdUJLVl9GdTZra2dQMk0ycFJTNHhuLVk5eE9ocnVJaHZUdmcweXFJWmdSRWhWSjd3V0s1RGVfZXpHNnhnWjJkQVM3SE5DT0tuakNpa2lhdldQWEhFUmhwWWJ1bERpckJ4bExoRzBDekYyMW9zU2l3RFpUbVVMOENvZUttb0lwc2FYcDE5QdIBngFBVV95cUxPTmYwTUN1Ym1sZzlDWTJzTURSdUJLVl9GdTZra2dQMk0ycFJTNHhuLVk5eE9ocnVJaHZUdmcweXFJWmdSRWhWSjd3V0s1RGVfZXpHNnhnWjJkQVM3SE5DT0tuakNpa2lhdldQWEhFUmhwWWJ1bERpckJ4bExoRzBDekYyMW9zU2l3RFpUbVVMOENvZUttb0lwc2FYcDE5QQ?oc=5",
-      "src": "Ibiza Daily News",
-      "domain": "diariodeibiza.com",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796620831,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Bebe Rexha Is Bringing the ‘Dirty Blonde’ Tour to Australia",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUt6bUIyeFpPUFFOQi10NVRpNVlNTjhfZFg1aGRzSG4zM3JaWVpPb2pXdXpFMEFjZGZHcW5feHhJUG1XbFFVbVctMERrLWNlRl9oUEZ4Ump3MGdocnBERkxSeGFnZzBJM1Q5Rk5nVmVyTFBteDVFQWNVUU9ETTdCdlVORG5ERFJja0FWZFg2dHVzQWRodkNNNi1ud2tBMVU?oc=5",
-      "src": "Rolling Stone Australia",
-      "domain": "au.rollingstone.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796620613,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "Stereoboard.com",
-        "scenestr"
-      ]
-    },
-    {
-      "title": "60-Year-Old Wall Street Firm Throws Art Basel’s ‘Most Exclusive’ Party, and You Can’t Get In",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY010ckU1cHlLX3BDNFZvTXBraFJaaF83cGJ3b2RtVlFMazQyY2xUUHRJU003TXFTUnN2eUVfWUFJMjlNcThrLUFJektWLUlkVG1mNmkyRl9xOUNHRGRFZFFBX0lYZU9fZmNfTlhVQzh6YU80WGEwSk9mSk9GV1Rzb0VDNzNUODh3a2daMFkxUVpjdmpFN1V2UjhfSjFzZmNjUHhhZDJCdk5mcGtZRUpSczNNVzA?oc=5",
-      "src": "intouchweekly.com",
-      "domain": "intouchweekly.com",
-      "time": "1 day ago",
-      "cat": "Retro & Culture",
-      "hot": false,
-      "ts": 1796620350,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "DJ Anderson do Paraíso at Venice Biennale Musica",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHVkX3BpX2R6eVowdkYwQWtLZS1PNTVKZDl0NEJKYXdjQ01TREVfQmloMkNHSW5tQkYyY29kQUlQTTFIcy02SFJmMzZyUXh4U2k1V0pGRjU0ZkxQRHNjb1MtSUhob0dxLWpUbF9NcElnRG9ZLXVENUFxQ2Q2RWMzTVcxTDd3SzhTSFI3aC1EeHFKQzZQb0tYNjRmekotTGRP?oc=5",
-      "src": "Office Magazine",
-      "domain": "officemagazine.net",
-      "time": "1 day ago",
-      "cat": "EDM & Dance",
-      "hot": false,
-      "ts": 1796619771,
-      "tier": 3,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Review: 2026 Good Things Festival @ Flemington Racecourse (Melbourne)",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeE1yNk1seXk3eER6M25obHhsTmltWUpGQmgtRV9uQU9paWhTM3ZHbFV4LWJVZS1YWDlxZ2JhRkdqNDhxbU5KLVF2Qk9CVVdrdVRuSTltdy1BUVJ1c1pIS3lucHdxSWs3V05wZ2tTX3Q2LU5lRGFJSW9kUEtCcWY3djg5VXhnM29DUVZjNi12Yy1oZDM3b3pUSzJEcmRsekZWUlNvMkRn?oc=5",
-      "src": "Scenestr",
-      "domain": "scenestr.com.au",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796617856,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Sheldon Ang Media"
-      ]
-    },
-    {
-      "title": "Why Mike Love considered The Mamas and the Papas among The Beach Boys’ closest musical peers: “That’s a fucking great song”",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVBjSjYyWHBCc19hUWlWZjk0anBET0pxRHdpUFNLdG0yaUkxWGFRalFqU1lKWFM3X2RsVjFITW5rUDBGMk1pdlFUWHQ1QmhGd3gyMng3bml5Ti1BR29UU0ZZMlZMazVJU3VVRnZGUWMxdTBRQ20xOExzeGdEVUdwcGJ5WUZzM2c1Zy1lZ0RJbGU5MGVCa0hXRnV1RUdZajJrb0pQa1Vnb2VCRTN3M093TXN1SmZFbWlFei1yTTdn?oc=5",
-      "src": "Far Out Magazine",
-      "domain": "faroutmagazine.co.uk",
-      "time": "1 day ago",
-      "cat": "Retro & Culture",
-      "hot": false,
-      "ts": 1796616000,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Race to Las Vegas: College Football Playoff schedule",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVNDcVJjUi1PcS1VVS1JQ0U4OFRpdzNCVlAzLUgyNE5ZMjRUYjhZRklQRGFZNTIxTW9UVVY5LTRuZWFvY2E1TFB2UlVzNkVXN0djU2RzclJOLWlySENYZl9yZHl4LU52TGVkdkZPUGpDOHY0ZmlDUXNFS0xZVldpdWVYaTZRbTNaTW9JZ0xsOVUzMUlkUjlr?oc=5",
-      "src": "Las Vegas Sun",
-      "domain": "lasvegassun.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796614620,
-      "tier": 2,
-      "n": 2,
-      "also": [
-        "ktnv.com"
-      ]
-    },
-    {
-      "title": "Skyline Festival 2027 Reveals Huge Underground Lineup",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT21PZUw2VktiWjJLTFQ0NWFwTDVmS2NoOElnYjRBdmZxOVkxMEg1RVV5NUdtb1FnbHZsZFBVZWxNTUV5TVh4dTQ4LUhWcGxzTFJjMWROemVSNl9JMTNyYThjZlJzWUFMZXBvM1YxVDdaUTJhTDJZSm50bjNmT2F4MkRNOGVITGVwekE?oc=5",
-      "src": "EDM House Network",
-      "domain": "edmhousenetwork.com",
-      "time": "1 day ago",
-      "cat": "Tickets & Lineups",
-      "hot": false,
-      "ts": 1796611239,
-      "tier": 2,
-      "n": 1,
-      "also": []
-    },
-    {
-      "title": "Fashion Nova's Art Basel Party With Travis Scott and Gunna",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEFpdUlEYUllQ2lWejNDWWFoVzhBNWl2MVdHTHFYNEViZU1jcFZPVXBmRzVHUnliaU96bGZ4eXdPUjZXSkRvVEJ3SGt5c01naTZrdndabnYwa3RPTENVYnZheE1CYVhTUTliUkRrak1zQTNwdXhWVnF2Z1JzWjk2a1p6NnhVVjJmdW8zU2hVM0VOdDRCR2ZDRDFQRkxqbGs?oc=5",
-      "src": "Men's Journal",
-      "domain": "mensjournal.com",
-      "time": "1 day ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796608800,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Yahoo"
-      ]
-    },
-    {
-      "title": "T.I. Marks 25 Years With Black-Tie Concert At School-Owned Arena",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUhSeXRrMTRrV2E1Vkx4bDRUY2FyTm9QSUFjemRhbHJxTng3aTlOTHZFYkt0emhONWlyR1NjaENfbjJpal85cnkzdFJJU2tOZy1HTDlMSENYWEd5bFZYMURmLURtQnhwSEhIUDVGY2M3U1BTdjJvbkFXWXQyU3pnTW0xbDlwNDlEM1ExeVo2MWxKUEVnaXc?oc=5",
-      "src": "AllHipHop",
-      "domain": "allhiphop.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796603983,
-      "tier": 2,
-      "n": 3,
-      "also": [
-        "WMIX",
-        "Big Country News |"
-      ]
-    },
-    {
-      "title": "Tinashe reacts to Grammy nominations for first time",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5seTlwaXh0LVA2MDBvOUJidFVCNGpqNzFrbVRHM05yQWxhbTl1QkZNQTRCR1UxOURKemdvSG1qX0xWTHRPcWFiOGU3cVZZNWtuTVpjVUNnTnFNclhNYlhn?oc=5",
-      "src": "Geo News",
-      "domain": "geo.tv",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796603940,
-      "tier": 3,
-      "n": 3,
-      "also": [
-        "Wisevoter",
-        "Us Weekly"
-      ]
-    },
-    {
-      "title": "Ibiza 2-0 Gimnàstic de Tarragona: Ibiza fifth with 24 points",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXpLODgwVHdiLW1rUVRQR3U5WTY4enMwbkNxSFMyd1BLQVk4YkI5dTY5RzZUQkNHSjFuRWhHX01Ka01EQm16NTNWZGZQMFB3YmxvakY4cEozaEl5eUp4Yzg5VTBZSjlMM1RXOF9IVk54cVp5UHFQUTNlUTUwNzNjMlNkMERKQUdoTlNIdkhVTkhOck9lOUc1eFNpQ1VzMHlxMldadQ?oc=5",
-      "src": "Tu Futbolero",
-      "domain": "tufutbolero.com",
-      "time": "1 day ago",
-      "cat": "Ibiza & Global",
-      "hot": false,
-      "ts": 1796602321,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "BeSoccer Livescore"
-      ]
-    },
-    {
-      "title": "Ole Miss will close its 2026 season on New Year’s Eve in Las Vegas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlVnMjBzb1YxeE1aS211YjkzdVlEQm5QZXNLVE92Z0ZTblJ5VHZ3MUtXZGZhLVV1MFYzOUFIMHB4eDE3cnlPTlNoT2t6WkN1ejlaWUp4Ry1XV254Y3QwT2JUQlg2NkNUeFZGakQxSG1HLXhfN294bnlTLVNxdWVnVS1ZSTFYUWJwRTROY1JjR195dEF2XzFzdm82Y2kzZU9uUFlMbE1XV05IbzhSMFptbWxoSQ?oc=5",
-      "src": "WLBT",
-      "domain": "wlbt.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796600149,
-      "tier": 3,
-      "n": 7,
-      "also": [
-        "AZ Family",
-        "WECT",
-        "Action News 5",
-        "WTOK",
-        "fox10tv.com"
-      ]
-    },
-    {
-      "title": "A Love Letter to Ireland: The Fall 2027 Dior Fashion Show",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTZrbmNJVUNTaFVDNHBfeXlsR2FmblF1aFdIVjFZV0hwR0c4R1R0NEs4Y1kxcEhvYW9Vd0g0NnhzMkl6WnBhSE05S2VkaVhGUGVac28yZ0c4UC1ScWJ2bXR0VGktNXU5RC1JVUc1VC1vcHZuMGdjdjRUWHg5bENrakUtZW81ejI5VkVObXdpTjYwTEItcUxyczFR?oc=5",
-      "src": "Her Campus",
-      "domain": "hercampus.com",
-      "time": "1 day ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796599200,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "The Impression"
-      ]
-    },
-    {
-      "title": "U.S. embassy warns of possible MS-13 attacks on Guatemala City nightlife",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzNYSGdvdkpOaTR1dUtLZ05Ka2hWSmNaUnBRZ2lrUVR4TUpfdzJmZjFhcmlrQmdUQ2lWQ0llb2RhNFRWM0xRNzItVDJsZ3hUazQxbzNDTnlKX3NCTmFrSzdCOEwwbzJqbllhcU9GTEZDMzBRM21HYnNQWFY4TDZGNVBWYVZFcEFUNU1Gd0NpcWNjQl9hYVpuYlVlb1lSUmw1Z19sS2xOaTlHb3cz?oc=5",
-      "src": "Just The News",
-      "domain": "justthenews.com",
-      "time": "1 day ago",
-      "cat": "Nightlife & Clubs",
-      "hot": false,
-      "ts": 1796592254,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "سانا"
-      ]
-    },
-    {
-      "title": "Olivia Rodrigo Channels Sarah Jessica Parker in This Familiar Y2K Set",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnhBcTV2WXh1THhzU1FCT3hfdERTbDczeDVueU5BeVlXUWdKUzVIVHBQb3FTR0FqSjd3OXVlOUgtVzNMd3pTdXk3Q05LUnVhUFlCdzFVTDUxZU1XMzA0cHdpMXhPeld6N2NQSHZjYjJpeGpXZlZ4QnQ5RFAwYmN0dGo2V05vRmlfLTYxOGpuV0Rud2t6NDRaZ1hTSjZGQzBLeUpTQnBCSF9aWjRrd0ZHSGdFcnJ1UzRDNnV1WFFPQUQ0RzV5azdkcGttbC14ODE2b211UVlfTGRGdw?oc=5",
-      "src": "Harper's BAZAAR",
-      "domain": "harpersbazaar.com",
-      "time": "1 day ago",
-      "cat": "Retro & Culture",
-      "hot": false,
-      "ts": 1796592120,
-      "tier": 1,
-      "n": 5,
-      "also": [
-        "شبكة تواصل الإخبارية",
-        "People.com",
-        "W Magazine",
-        "theFashionSpot"
-      ]
-    },
-    {
-      "title": "Paul Simon Announces Final Tour of Australia and New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1paM01ad3N0eDFWMnFHRW54bjBPX3JjMW1CLVhKemd2SllFUV9DNVVCdUtsLWJBZlFxRkRwSTkzWk53Y0dlVWg3Q0NXcXc0OWZXSDhMNDlLY0JuRjhYRW12LU9pTlNTUUNZVnpSenVra2xPdUtwTHJoS1RHdHUxTXhlczVqX2JrUnVMSk5fOXdZNXhrSmNWSXY2b3hRSUZGMHI4?oc=5",
-      "src": "Rolling Stone Australia",
-      "domain": "au.rollingstone.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796588311,
-      "tier": 1,
-      "n": 9,
-      "also": [
-        "Red Raven News",
-        "RNZ",
-        "Sheldon Ang Media",
-        "Happy Mag",
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ]
-    },
-    {
-      "title": "Las Vegas Bowl gets USC vs Ole Miss for New Year’s Eve",
-      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQd2E4ZlFtYWJQT3UtUjMzSkRWdkZnajBjUV9CRFNpR2ZWRlA2dzZtSmZUMUZZSF9TTGcyeUpnb2JMYXpCQ3lHQ21wMi1yYjB5eEt5MVJpYVhQX0tLYk42STRheUdvNDBULXVha0ZmS25iSmlzX196bWp4bVlkSHc2RGc5QV9zSHFjdHhVMmg0R2hKR3pJT05oSUhRdW13Zng3M2xHWE5KU3VITE1YVjVRWGRKcjJzQmhsNVZzd283Z0wyRVVfaVZrVjFEaVhoS0p1dHVNS0Z0OFNzT3ZWcUpWRFBTc1pTdU81aEp2UF92T3F5d3cwVS1Yd0tKbjM0eU5PVEwzanVwUVJUWk0tYVl6SFdfeXJ2cnJpb1JnSGMyV05iTVdvc2ZCdUUzQnZlUVpBdkJURjdKTmpHRjhUWEt0OWlXajFmT0JwS0RTRHNVS1Jwa1l2OXpLMGxwSzBhcEM4R2ZjdVJmaFJ4MzFVeWJtLW1GTGUwT1lWSnVMcTFxaG5iT2c5VS1HR0tDZko?oc=5",
-      "src": "Las Vegas Review-Journal",
-      "domain": "reviewjournal.com",
-      "time": "1 day ago",
-      "cat": "Las Vegas",
-      "hot": false,
-      "ts": 1796587921,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "KTNV Las Vegas",
-        "Las Vegas Sun"
-      ]
-    },
-    {
-      "title": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJ0ZHNyajJIdk0tbGhFX2RJX3RnU210WEp3ak13cnVZX1hVbEZqZDQyZ2FLV25FbG1jS3gyQVpnZmpxbTdaOFRkQzZlZ1hEaVkzWWVDM0pPc0pWNnRHbEdvRkVLYVQzZXhUME9fVzlUMFIwd25EX2g1Vkc3MEFBcFNjLXRYWXZ4NlludmplbWhzVmUtQWR4WEdNWVBTMlk0Z1Q3UlgwYnBuUUJCUnpDXw?oc=5",
-      "src": "Billboard",
-      "domain": "billboard.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796587391,
-      "tier": 1,
-      "n": 2,
-      "also": [
-        "The Source Magazine"
-      ]
-    },
-    {
-      "title": "Jade Reveals When She Learned Kylie Jenner Was Walking in the VS Fashion Show to ‘Angel of My Dreams’",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHNVckdWbFA2SlhfbTNwYW5kSWhYZnNZd3ppZVM3SkxyZ1N1bXpSM3E3Ml8yc3J3QlA2azY4V0FKYW85UWxRMEFvaG16MTcwMW1tdzdjQnliTTJkQ0RMeEEzc2x6NlV0RDVyekh2QU5aSjVpXzJCbHEta0ZsVnppeFl6WFRmdnBXYmRod0hvb1dZd3hUYVpXSER5aFVaRmgxb3Z6WlJFekd4VTlvZnc?oc=5",
-      "src": "Us Weekly",
-      "domain": "usmagazine.com",
-      "time": "1 day ago",
-      "cat": "Fashion & Swim",
-      "hot": false,
-      "ts": 1796585881,
-      "tier": 3,
-      "n": 3,
-      "also": [
-        "Yahoo",
-        "AOL.co.uk"
-      ]
-    },
-    {
-      "title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalNSRldUeXMtbDR3c0RicU1sUnRlTVBZSTJjU2xpcS1MTWxDNFFYWnZxMnNpWWl1RmpEZDROUDk5NU5IUENyNUxVY1hSeFlObTI1bW5ySGQzYWh5S1EzQTRsN29ja21uU0Q4SE5LNkRVZERhbEJ4THlORjEtVnd0cmpfWjZCb1Y3dE1WV1hfck1EYVpv?oc=5",
-      "src": "Pitchfork",
-      "domain": "pitchfork.com",
-      "time": "1 day ago",
-      "cat": "Festivals",
-      "hot": false,
-      "ts": 1796581053,
-      "tier": 1,
-      "n": 2,
-      "also": [
-        "Music Industry Weekly"
-      ]
-    },
-    {
-      "title": "Drake's Fortnite Out of Time Concert Sets a Record",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnJIaWZJVUZGZm5mSzNLVWFLdWN0T1c1NnhDMjV6NzJLV2hFeGlYUlk5Q2hxWFJkYWkzNURTb204YWIyUWtIb0pzNmEyUVNObVNGOGhBaC01SVdqa1U5RUhTeXVNODlsU05CNXlkREFaY2gzMnRjai02c2ZWczFfSW1nRFpJSWI4dXVFaG5SRHBzNXlrUzlOdkNTcFpmbnhXVUhxVnE3bDB3emhZMkwtZ3A4ajVGNkk?oc=5",
-      "src": "KarloBag.eu",
-      "domain": "karlobag.eu",
-      "time": "1 day ago",
-      "cat": "Hip-Hop",
-      "hot": false,
-      "ts": 1796580913,
-      "tier": 3,
-      "n": 7,
-      "also": [
-        "Around Prague",
-        "Mezha",
-        "DancehallMag",
-        "gHacks",
-        "IndulgExpress"
-      ]
-    },
-    {
-      "title": "Macklemore announces 2027 Australia and New Zealand tour supporting humanitarian aid",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTI0bEhYYV84X2JyY1dVQm5RZW5hQjUwN1N2WDg5UV9sVWo3RzB3N3B2ZzQzczg2SDRiMlE1SU1UREpJenNLNkcxNWlwNVlGVTRndmRSZXhpaGtIRGpYS2k4NzF3dVpwbjBaWG56ejVvR3B6MVNhX3EwNmcxTXA5SDQ1QzlLRng4dVZKVzZ5ZnJ2U0Vzdk9KYlRrSXE4Vnp3Wk83ZGp0X1pubEhXSFNJUkJGSXlsUFJQa0wtUUZR?oc=5",
-      "src": "The Express Tribune",
-      "domain": "tribune.com.pk",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796580576,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Music Feeds"
-      ]
-    },
-    {
-      "title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGk5SGx2dmJGSE5sZ2lVWEUzSGo3bk40bU9hSTBCVVdqMzA2UlpfYnB2UWNsY19XeFlqZGNwaG9zUFhBQVBfdmViNXU5TWhCLWNxY0Y5QzdGQXFKRXJyTWR3eXctR3NBMmJ6dVFoQmt3am40TlAtZVktalVxU2ZmRlFPQy1tM1k1blg5SUhNVmhyMExLUHZCSzhHaExsbEtYdFhjamV3?oc=5",
-      "src": "Billboard",
-      "domain": "billboard.com",
-      "time": "1 day ago",
-      "cat": "Hip-Hop",
-      "hot": false,
-      "ts": 1796578654,
-      "tier": 1,
-      "n": 5,
-      "also": [
-        "Happy Mag",
-        "NDTV Sports",
-        "Türkiye Today",
-        "NeoTeo"
-      ]
-    },
-    {
-      "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with “Respect”",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTlNkemxxN3kwX0liamN5Y0RNZ1BvaWdaQXNIMUwxQks0dFJNOTZvRzZuX3J5S0cxRlF2NFVCeWlyWjl6QUFUNXFCLXFpVjRwN2R1RjFKbUJQclg2YnVFWnA4Ujd2YzVLdFhoaDBLQjRiRkNBV2dHUVNHWGREdktOMXVOYUptMnI3ZnE4cWpsZm5rOENyZWZrNm1qNGJhNGlFWjJlVG5UUWZzOF9fY3pmeEliVjJuTWNHQnlCd3RuNm9GQ01LR2Y5Nll2V29UU2lHdUlJY2xB0gHbAUFVX3lxTE1meXBXVEtTOVFycnBDOGtsXzJnakRkcndRUms0bkU1Tkd4NmdObGFSa1BscE1KV0dFMm1KUXdvdkR4S0pZV1VxN2F6Um5yb1BvNkVSd2NlY3d6T3hzdDRwYl9xUHp4cl93Sjh0ZzhveU91NHhvWFV2akhNeUNKOTJQVkVSb2FZVnd1WU5YWjNBcHNtenRBd3QzVUZ6RFN3cnpyUFRDWF9pa3pGVkptc3EzejZHQlhXT0lUOVMwZThkNmhZa3pVRGZTdmtUU3hxcTZXbGJmRWpDOHJxTQ?oc=5",
-      "src": "KLAS 8 News Now",
-      "domain": "8newsnow.com",
-      "time": "1 day ago",
-      "cat": "Pop & Tours",
-      "hot": false,
-      "ts": 1796577784,
-      "tier": 2,
-      "n": 2,
-      "also": [
-        "AllHipHop"
-      ]
-    },
-    {
-      "title": "Ice Nine Kills’ Spencer Charnas Reflects on Opening for Metallica During ‘M72′ World Tour",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHRsV0tSUDhoZFFkaS1DQTU2bl9IeG5MVlNsU3FxMWJXQ0tUS0RsbDhnd252bkxJX1VDZjlLLWZULUlUX1VyWHV0Mk8tY201TkY0Y3AzQ003WnctNXhrTlZub3ZBRll2bW9XZnVOUWUwY21WTExrdE9rZVdydjQ4RG9PNA?oc=5",
-      "src": "Loudwire",
-      "domain": "loudwire.com",
-      "time": "1 day ago",
-      "cat": "Rock",
-      "hot": false,
-      "ts": 1796577750,
-      "tier": 1,
-      "n": 3,
-      "also": [
-        "Metalhead Zone",
-        "KarloBag.eu"
-      ]
-    },
-    {
-      "title": "Watch Don Toliver Make His Saturday Night Live Debut",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVkpTRzhXYnljUHhUb2Nsazc1NjVsWkZqVmhlNGxfVE9JOFNLMEpGM3VZNEItTUwxQi1OemhiYVhRZTdxbDllVEFwaWZYWGJwRmVkRGxjZXlJaUF3OEFCb2pOSmx0TXZBb1VGRXVZUXhWN1ZWeEY5WE01N0JCQWRDRUlsRWN2R01Y?oc=5",
-      "src": "Pitchfork",
-      "domain": "pitchfork.com",
-      "time": "1 day ago",
-      "cat": "Hip-Hop",
-      "hot": false,
-      "ts": 1796575770,
-      "tier": 1,
       "n": 6,
       "also": [
-        "Hip-Hop Wired",
-        "Yahoo",
-        "NME",
-        "KarloBag.eu",
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Westerlo - Cercle Brugge KSV",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVdMbmlWUGlkaHJGcjNRT2FTenRaR2lma3pJd0RTazN5eXFESnVpOV9uOU56ck9lMnJGVXFlTlBLNFZnYWxqajVzS1ktN25xdXl6czNPNHFLc2JXUHlRa2twSjJsOXZWWG10amRlXzUtd0JCZHRCWjkyWHlYUndLNzZGUV93cWkxWDBz?oc=5",
-      "src": "Flashscore.com",
-      "domain": "flashscore.com",
-      "time": "1 day ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796567416,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Flashscore.co.za"
-      ]
-    },
-    {
-      "title": "Techno Digital to invest ₹300 crore for 30 MW capacity expansion in Chennai",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajRFT1ZYMWlCSWtQU2JJTk9wcjNJdTFTeVZaS1BIemlIel9yUUpnVXJUU2VIZXFBQm16OFhnU0VCTm9jREN4TmViYXJFTWFzZjhCdHh1UzNfMWtlS29ua3hyS2drLS01NVc1TFR5SWN3Y1hXVTItUkpkSklVUGNodXRwQ3Fvcm8yQTFBSC0xMlFIV213QUdHbkhuVEp3ekNFSWs2cE15djlscENpajE2b2V5TUJKWGJGSE8xTkN1VDdNM1lFMjRTd05Haw?oc=5",
-      "src": "TradingView",
-      "domain": "tradingview.com",
-      "time": "1 day ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796565657,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "BusinessLine"
-      ]
-    },
-    {
-      "title": "How Burna Boy, Davido, Wizkid and Other Nigerian Afrobeats Stars Took Over the Global Music Scene in 2026",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWElZcFlPMEF2VUZpWjB3WGZHWjY5VWFBN3UzLWdDbmQ5MnB3Q2Ixbm9LS21RRXJIX21GUGtmbDBjblBRbWpmaDJnRnpSM1pUTWRyVVZCYlVjQ3MtS0NXb1BvWUJTSzIwU202LVdMTFJhVlZ5cFF2VEJkREM3bWE1Y3htM19GM0UtZnltb294ZWRCZ0szbzNEZUk0bkRtX2trWVRaVEEtWVhZek9NdVRLQzZmcGNEMEx2ajJSTjhkUVhzTjlmVEhIT1RWNkFQMUY3?oc=5",
-      "src": "Opinion Nigeria",
-      "domain": "opinionnigeria.com",
-      "time": "1 day ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796555140,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "Vanguard News"
-      ]
-    },
-    {
-      "title": "Fred Again Honours Sidhu Moose Wala In India, Teases Unreleased Track Featuring His Vocals | WATCH",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRGpHeDFGazVrZFFJYVVYaFVSY2VybkU1Z2xVSjVKRDZJbWYtcjBPRUNVU19jRmFMOXdWRnZ6M05KRFl4cDRLQVlhUWc5NVJqQnhLcmJrazR5UUVIWUR0b21IY3hEdFFVb1JFMEV5UzlEc2hQLVpQTVZYSmlfSFdjTF9xRGl1NXVpaUJnRmhNdExXVU5qRWwycXJXOVZrQ0hNRk9kdlpHMzMwUzNLcmRJQkp0Q2g0QTJZOGhWdUlIeGxuVktRcDV5T0Y5dEk1T0lBVnI4bk1GeUVqR1dVUzU3X0M3QmFERlppSTdMX1E4NNIB7wFBVV95cUxNRGpHeDFGazVrZFFJYVVYaFVSY2VybkU1Z2xVSjVKRDZJbWYtcjBPRUNVU19jRmFMOXdWRnZ6M05KRFl4cDRLQVlhUWc5NVJqQnhLcmJrazR5UUVIWUR0b21IY3hEdFFVb1JFMEV5UzlEc2hQLVpQTVZYSmlfSFdjTF9xRGl1NXVpaUJnRmhNdExXVU5qRWwycXJXOVZrQ0hNRk9kdlpHMzMwUzNLcmRJQkp0Q2g0QTJZOGhWdUlIeGxuVktRcDV5T0Y5dEk1T0lBVnI4bk1GeUVqR1dVUzU3X0M3QmFERlppSTdMX1E4NA?oc=5",
-      "src": "ABP Live English",
-      "domain": "news.abplive.com",
-      "time": "1 day ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796553520,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "India Today"
-      ]
-    },
-    {
-      "title": "British DJ Fred Again pays tribute to Sidhu Moose Wala at Gurugram concert, video goes viral",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXJEQ1RBamF2SXVwSE45dURRM1ktREhVeVhuY1RaY1A0TmcwWElLa0stTGdjNjhQbUNqNldTWFZSMWhMbTFHc1ZUUjhERzA3UlRyeFVKdnU5TUpxN0ZGNVJVNzRzRnRjeUsxQ2UzU0w5YnY5S2RFX3ZrYzg3UXZPaGJEX1lKRWhOeWpPUkJRczhRM2ZJU2JTekZkRDZrQVpTZ0FTYUFueU9hSEFmZFMtdGtFTjdQRjdfVEZRQldONGlpTU5TTTcwcHpON05hZF9sblHSAdcBQVVfeXFMTXpsa3VpZGV4LUhWSTMwTFNvdHRkc3dPU1JMZGx0cnBwOC1OQTNkUGc0WFhicFZOdGtPYWFfdW1YenFKNjJ3UkZ4eDZ5MGZHd0FXOTJEcnJBNXpYY1lnc3FJcEdHUUhiNW5NVU1NenFwV3RoWFllVk9tZzYtUmQ0ZVVSMmxsVUw4OXhVeEcxUnJCZmF6REZWaUxLMy1FZ1ByM0ZZMXprVndtTWFFR1VUQ2R1dlVoaDF5a2ZqQW5VVGJ3NjVBRTJjdzQ1Zzd4SXJEMmloRDBjb0E?oc=5",
-      "src": "India.com",
-      "domain": "india.com",
-      "time": "1 day ago",
-      "cat": "Techno & House",
-      "hot": false,
-      "ts": 1796552149,
-      "tier": 3,
-      "n": 2,
-      "also": [
-        "mirchi.in"
+        "RNZ",
+        "Sheldon Ang Media",
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "Music Feeds",
+        "The AU Review"
       ]
     }
   ]
