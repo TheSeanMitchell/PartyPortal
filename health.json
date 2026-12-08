@@ -1,55 +1,53 @@
 {
  "version": "3.5.0",
- "built_utc": "2026-12-08T05:17:32Z",
- "build_seconds": 91.6,
+ "built_utc": "2026-12-08T05:24:08Z",
+ "build_seconds": 29.3,
  "feeds": {
   "total": 253,
-  "returned_items": 243,
+  "returned_items": 244,
   "empty": 9,
-  "failed": 1,
-  "failed_names": [
-   "The Nocturnal Times"
-  ]
+  "failed": 0,
+  "failed_names": []
  },
  "news": {
   "items": 140,
   "multi_outlet": 97,
-  "hot": 70,
+  "hot": 69,
   "tabs": {
    "Las Vegas": 14,
    "Tickets & Lineups": 10,
    "Fashion & Swim": 9,
    "Ibiza & Global": 12,
-   "Festivals": 12,
+   "Festivals": 13,
    "Hip-Hop": 8,
    "Rock": 9,
    "Retro & Culture": 7,
-   "Techno & House": 10,
+   "Techno & House": 9,
    "EDM & Dance": 6,
-   "Nightlife & Clubs": 7,
-   "Pop & Tours": 36
+   "Nightlife & Clubs": 8,
+   "Pop & Tours": 35
   },
   "promo_filtered": {
-   "shopping": 2,
-   "off-topic outlet": 50,
+   "shopping": 3,
+   "how to watch": 7,
+   "off-topic outlet": 49,
    "ticket resale": 4,
    "promo code": 2,
    "promo publisher": 4,
-   "how to watch": 6,
    "horoscope": 7,
    "ticket how-to": 2,
-   "puzzle answers": 2,
+   "puzzle answers": 1,
    "betting": 2
   }
  },
  "calendar": {
-  "events": 1291,
+  "events": 1292,
   "festivals": 48,
-  "events_updated": 1796707052,
+  "events_updated": 1796707448,
   "las_vegas": {
    "next_30_days": 614,
    "next_60_days": 864,
-   "next_120_days": 1160,
+   "next_120_days": 1161,
    "venues": 99
   },
   "sources": {
@@ -177,8 +175,8 @@
    "No Cover las-vegas-edm-club": 0,
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
-   "Wynn Nightlife XS (official)": 32,
-   "Las Vegas (merged)": 1155,
+   "Wynn Nightlife XS (official)": 33,
+   "Las Vegas (merged)": 1156,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -191,7 +189,7 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 361
+   "Las Vegas first seen this build": 0
   }
  },
  "onsale": {
