@@ -1,4 +1,4 @@
-{"updated":1797194889,"count":493,"checked":{"at":1797194889,"oembed":2224,"live_checked":88,"unknown":308,"dropped":0,"added":0,"http429":0,"secs":303},"channels":[
+{"updated":1797293277,"count":492,"checked":{"at":1797293277,"oembed":2224,"live_checked":88,"unknown":307,"dropped":1,"added":0,"http429":0,"secs":303},"channels":[
 {"id":"livecam-EO_1LWqsCNE","cat":"LIVE CAM","maxIdx":1,"label":"📡 Los Angeles · Venice Beach · Venice V Hotel · Stream","embed":"https://www.youtube.com/embed/EO_1LWqsCNE","src":"Teleport.camera","live":true,"origin":"verified-3.0"},
 {"id":"livecam-YWs0HMRVCBY","cat":"LIVE CAM","maxIdx":1,"label":"📡 BandCam Elbo Room Dance Floor & Bands","embed":"https://www.youtube.com/embed/YWs0HMRVCBY","src":"Elbo Room (Home of ElboTV)","live":true,"origin":"verified-3.0"},
 {"id":"livecam-dfVK7ld38Ys","cat":"LIVE CAM","maxIdx":1,"label":"📡 【ライブ】いまの渋谷・スクランブル交差点　ライブカメラ　Shibuya Scramble Crossing…","embed":"https://www.youtube.com/embed/dfVK7ld38Ys","src":"FNNプライムオンライン","live":true,"origin":"verified-3.0"},
@@ -57,7 +57,6 @@
 {"id":"livecam-N5Mb2bjYwZo","cat":"LIVE CAM","maxIdx":1,"label":"📡 Boardwalk — Great Bay Beach","embed":"https://www.youtube.com/embed/N5Mb2bjYwZo","src":"SHOWME Caribbean","live":true,"origin":"verified-3.0"},
 {"id":"livecam-Bz9Hkrk1NcY","cat":"LIVE CAM","maxIdx":1,"label":"📡 Panorama Rio de Janeiro — Copacabana beach — Posto 6","embed":"https://www.youtube.com/embed/Bz9Hkrk1NcY","src":"Homes in Rio","live":true,"origin":"verified-3.0"},
 {"id":"livecam-TObte08ESr0","cat":"LIVE CAM","maxIdx":1,"label":"📡 新宿 歌舞伎町LIVE 東京 Tokyo Kabukicho Shinjuku Japan 24時間ライブ","embed":"https://www.youtube.com/embed/TObte08ESr0","src":"歌舞伎町ゴジラ前ライブ","live":true,"origin":"verified-3.0"},
-{"id":"livecam-dwfDgWHogsY","cat":"LIVE CAM","maxIdx":1,"label":"📡 Key West Harbor at the Marker Hotel","embed":"https://www.youtube.com/embed/dwfDgWHogsY","src":"BLC Streams","live":true,"origin":"verified-3.0"},
 {"id":"livecam-QIJku1LZGRE","cat":"LIVE CAM","maxIdx":1,"label":"📡 Beach Club","embed":"https://www.youtube.com/embed/QIJku1LZGRE","src":"The Sea Pines Resort","live":true,"origin":"verified-3.0"},
 {"id":"livecam-YIjxwMxWzgE","cat":"LIVE CAM","maxIdx":1,"label":"📡 ライブ配信・夜景がきれい！あべのハルカス・大阪の夜景/JAPAN NIGHT VEW / streaming and…","embed":"https://www.youtube.com/embed/YIjxwMxWzgE","src":"starstyle","live":true,"origin":"verified-3.0"},
 {"id":"livecam-Pgjsoeq7iGM","cat":"LIVE CAM","maxIdx":1,"label":"📡 Mallorca Tora Beach Paguera 24/7 Mar y Mar Restaurant","embed":"https://www.youtube.com/embed/Pgjsoeq7iGM","src":"Mallorca Webcam","live":true,"origin":"verified-3.0"},
