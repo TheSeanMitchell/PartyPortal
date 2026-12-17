@@ -1,57 +1,54 @@
 {
  "version": "3.5.0",
- "built_utc": "2026-12-17T12:11:10Z",
- "build_seconds": 56.6,
+ "built_utc": "2026-12-17T21:40:37Z",
+ "build_seconds": 61.1,
  "feeds": {
   "total": 253,
-  "returned_items": 243,
+  "returned_items": 245,
   "empty": 8,
-  "failed": 2,
-  "failed_names": [
-   "Dance Music NW",
-   "The Nocturnal Times"
-  ]
+  "failed": 0,
+  "failed_names": []
  },
  "news": {
   "items": 140,
-  "multi_outlet": 86,
-  "hot": 78,
+  "multi_outlet": 129,
+  "hot": 90,
   "tabs": {
-   "Las Vegas": 12,
-   "Tickets & Lineups": 11,
-   "Fashion & Swim": 10,
+   "Las Vegas": 17,
+   "Tickets & Lineups": 10,
+   "Fashion & Swim": 8,
    "Ibiza & Global": 6,
-   "Festivals": 20,
-   "Hip-Hop": 8,
-   "Rock": 9,
+   "Festivals": 10,
+   "Hip-Hop": 7,
+   "Rock": 8,
    "Retro & Culture": 6,
    "Techno & House": 6,
-   "EDM & Dance": 9,
-   "Nightlife & Clubs": 7,
-   "Pop & Tours": 36
+   "EDM & Dance": 7,
+   "Nightlife & Clubs": 8,
+   "Pop & Tours": 47
   },
   "promo_filtered": {
-   "shopping": 14,
-   "horoscope": 9,
-   "betting": 1,
+   "shopping": 9,
+   "how to watch": 9,
+   "quiz / poll": 3,
    "promo code": 13,
-   "off-topic outlet": 18,
-   "ticket how-to": 11,
+   "betting": 2,
+   "ticket resale": 5,
    "promo publisher": 3,
-   "how to watch": 7,
-   "ticket resale": 3,
-   "quiz / poll": 1
+   "off-topic outlet": 13,
+   "horoscope": 9,
+   "ticket how-to": 2
   }
  },
  "calendar": {
-  "events": 885,
+  "events": 830,
   "festivals": 47,
-  "events_updated": 1797509470,
+  "events_updated": 1797543637,
   "las_vegas": {
-   "next_30_days": 465,
+   "next_30_days": 466,
    "next_60_days": 612,
    "next_120_days": 698,
-   "venues": 86
+   "venues": 85
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
@@ -59,7 +56,7 @@
    "Concerts.Vegas schedule": 40,
    "Concerts.Vegas mgm-grand-garden-arena-events": 0,
    "Concerts.Vegas michelob-ultra-arena-events": 24,
-   "Concerts.Vegas orleans-arena-the-orleans-hotel": 3,
+   "Concerts.Vegas orleans-arena-the-orleans-hotel": 4,
    "Concerts.Vegas las-vegas-festival-grounds-events": 0,
    "Concerts.Vegas las-vegas-motor-speedway-events": 0,
    "Concerts.Vegas downtown-las-vegas-events-center-events": 0,
@@ -88,7 +85,7 @@
    "Concerts.Vegas primm-valley-event-center": 0,
    "Concerts.Vegas house-of-blues-las-vegas": 20,
    "Concerts.Vegas b-side-room-at-house-of-blues-las-vegas": 1,
-   "Concerts.Vegas brooklyn-bowl-las-vegas": 16,
+   "Concerts.Vegas brooklyn-bowl-las-vegas": 17,
    "Concerts.Vegas cosmopolitan": 30,
    "Concerts.Vegas the-stage-at-zouk-at-resorts-world-las-vegas": 5,
    "Concerts.Vegas a-lot-at-area15": 3,
@@ -97,12 +94,12 @@
    "Concerts.Vegas backstage-bar-billiards": 0,
    "Concerts.Vegas bel-aire-backyard": 2,
    "Concerts.Vegas grey-witch": 2,
-   "Concerts.Vegas swan-dive-las-vegas": 8,
+   "Concerts.Vegas swan-dive-las-vegas": 9,
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 4,
-   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 19,
-   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 19,
+   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 18,
+   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 18,
    "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 20,
    "Concerts.Vegas liv-nightclub-at-fontainebleau": 1,
    "Concerts.Vegas thomas-mack-center": 0,
@@ -186,29 +183,29 @@
    "19hz Bay Area": 15,
    "19hz Las Vegas": 1,
    "19hz Texas": 12,
-   "Eventbrite NYC": 10,
-   "Eventbrite NYC parties": 10,
-   "Eventbrite LA": 15,
-   "Eventbrite Miami": 17,
-   "Eventbrite London": 9,
-   "Eventbrite Ibiza": 2,
-   "Las Vegas first seen this build": 2
+   "Eventbrite NYC": 0,
+   "Eventbrite NYC parties": 0,
+   "Eventbrite LA": 0,
+   "Eventbrite Miami": 0,
+   "Eventbrite London": 0,
+   "Eventbrite Ibiza": 0,
+   "Las Vegas first seen this build": 4
   }
  },
  "onsale": {
   "alerts": 7,
   "sources": {
    "TicketNews": 3,
-   "Google News": 14,
+   "Google News": 22,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
  },
  "tickets": {
   "coming_up": {
-   "7_days": 39,
-   "30_days": 95,
-   "90_days": 209
+   "7_days": 41,
+   "30_days": 97,
+   "90_days": 211
   },
   "tags_90_days": {
    "nfr": 0,
@@ -216,14 +213,14 @@
    "nye": 15,
    "special": 1
   },
-  "just_announced": 22,
+  "just_announced": 25,
   "going_on_sale": 2,
   "just_went_on_sale": 5,
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 492,
-  "videos": 2240,
-  "live": 87
+  "channels": 491,
+  "videos": 2239,
+  "live": 86
  }
 }
