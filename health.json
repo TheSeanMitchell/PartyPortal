@@ -1,7 +1,7 @@
 {
  "version": "3.5.0",
- "built_utc": "2026-12-18T11:51:08Z",
- "build_seconds": 59.8,
+ "built_utc": "2026-12-18T17:13:07Z",
+ "build_seconds": 86.8,
  "feeds": {
   "total": 253,
   "returned_items": 245,
@@ -11,51 +11,51 @@
  },
  "news": {
   "items": 140,
-  "multi_outlet": 87,
-  "hot": 79,
+  "multi_outlet": 128,
+  "hot": 102,
   "tabs": {
-   "Las Vegas": 10,
-   "Tickets & Lineups": 16,
-   "Fashion & Swim": 7,
-   "Ibiza & Global": 8,
-   "Festivals": 15,
-   "Hip-Hop": 6,
-   "Rock": 6,
-   "Retro & Culture": 6,
+   "Las Vegas": 11,
+   "Tickets & Lineups": 11,
+   "Fashion & Swim": 6,
+   "Ibiza & Global": 7,
+   "Festivals": 11,
+   "Hip-Hop": 8,
+   "Rock": 8,
+   "Retro & Culture": 7,
    "Techno & House": 6,
    "EDM & Dance": 14,
-   "Nightlife & Clubs": 11,
-   "Pop & Tours": 35
+   "Nightlife & Clubs": 9,
+   "Pop & Tours": 42
   },
   "promo_filtered": {
-   "shopping": 11,
-   "horoscope": 9,
-   "promo publisher": 3,
-   "off-topic outlet": 13,
-   "promo code": 8,
-   "how to watch": 9,
-   "betting": 2,
+   "off-topic outlet": 17,
+   "shopping": 9,
+   "promo publisher": 4,
+   "how to watch": 11,
+   "horoscope": 7,
+   "promo code": 9,
+   "betting": 3,
    "quiz / poll": 2,
    "ticket resale": 5,
-   "ticket how-to": 2
+   "ticket how-to": 1
   }
  },
  "calendar": {
-  "events": 830,
+  "events": 831,
   "festivals": 47,
-  "events_updated": 1797594668,
+  "events_updated": 1797613987,
   "las_vegas": {
-   "next_30_days": 475,
+   "next_30_days": 476,
    "next_60_days": 612,
    "next_120_days": 700,
-   "venues": 84
+   "venues": 85
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
    "Concerts.Vegas allegiant-stadium": 12,
    "Concerts.Vegas schedule": 40,
    "Concerts.Vegas mgm-grand-garden-arena-events": 0,
-   "Concerts.Vegas michelob-ultra-arena-events": 24,
+   "Concerts.Vegas michelob-ultra-arena-events": 23,
    "Concerts.Vegas orleans-arena-the-orleans-hotel": 5,
    "Concerts.Vegas las-vegas-festival-grounds-events": 0,
    "Concerts.Vegas las-vegas-motor-speedway-events": 0,
@@ -94,7 +94,7 @@
    "Concerts.Vegas backstage-bar-billiards": 0,
    "Concerts.Vegas bel-aire-backyard": 2,
    "Concerts.Vegas grey-witch": 2,
-   "Concerts.Vegas swan-dive-las-vegas": 8,
+   "Concerts.Vegas swan-dive-las-vegas": 7,
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 4,
@@ -103,7 +103,7 @@
    "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 20,
    "Concerts.Vegas liv-nightclub-at-fontainebleau": 4,
    "Concerts.Vegas thomas-mack-center": 0,
-   "Concerts.Vegas sports": 29,
+   "Concerts.Vegas sports": 28,
    "Concerts.Vegas sphere": 26,
    "Concerts.Vegas atrium-showroom-at-the-luxor-hotel": 20,
    "Concerts.Vegas blue-man-theater-at-the-luxor-hotel": 20,
@@ -177,7 +177,7 @@
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 31,
    "Las Vegas (merged)": 700,
-   "Discotech Miami": 19,
+   "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
    "19hz Bay Area": 15,
@@ -189,14 +189,14 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 8
+   "Las Vegas first seen this build": 1
   }
  },
  "onsale": {
   "alerts": 3,
   "sources": {
    "TicketNews": 3,
-   "Google News": 18,
+   "Google News": 16,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
@@ -204,8 +204,8 @@
  "tickets": {
   "coming_up": {
    "7_days": 42,
-   "30_days": 109,
-   "90_days": 219
+   "30_days": 108,
+   "90_days": 218
   },
   "tags_90_days": {
    "nfr": 0,
