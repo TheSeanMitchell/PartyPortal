@@ -311,12 +311,22 @@ def main():
         elif k == "ids":
             vids.extend(v)
     vids = list(dict.fromkeys(vids))
+    # 3.6 (ORDER-713 A7): the catalogue is now larger than one run's time budget checks, so each run starts where
+    # the previous one stopped (three runs a day walk the whole list; a video never checked still counts as keep)
+    try:
+        start = int((data.get("checked") or {}).get("next", 0)) % max(1, len(vids))
+    except Exception:
+        start = 0
+    vids = vids[start:] + vids[:start]
     oe = {}
     deadline = t0 + BUDGET_OEMBED
+
+    reached = [0]
 
     def chk(v):
         if time.time() > deadline or _429[0] > 25:
             return v, "unknown"
+        reached[0] += 1
         return v, oembed(v)
     with ThreadPoolExecutor(max_workers=6) as ex:
         for v, st in ex.map(chk, vids):
@@ -407,7 +417,8 @@ def main():
             final.append(c)
     unknown = sum(1 for s in list(oe.values()) + list(ws.values()) if s == "unknown")
     stats = {"at": int(time.time()), "oembed": len(oe), "live_checked": len(ws), "unknown": unknown,
-             "dropped": len(dropped), "added": len(added), "http429": _429[0], "secs": int(time.time() - t0)}
+             "dropped": len(dropped), "added": len(added), "http429": _429[0], "secs": int(time.time() - t0),
+             "next": (start + reached[0]) % max(1, len(vids))}
     print(f"[curate] checked {len(oe)} videos + {len(ws)} live + {len(ps)} playlists in {stats['secs']}s; "
           f"unknown {unknown}; 429s {_429[0]}; drop {len(dropped)}; add {len(added)}")
     if len(dropped) > max(3, int(original * MAX_DROP_SHARE)) or len(final) < MIN_TOTAL:

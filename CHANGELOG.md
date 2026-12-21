@@ -1,5 +1,42 @@
 # Changelog
 
+## v3.6.0 — Far more party videos, and the calendar open to the world (20 Dec 2026)
+
+Asked for on 19 December: "we really want to see the numbers jump ... the "Live Rock" the "Swim Bikini Runway",
+"Festival Mainstage" and/or similar categories jump to much higher numbers. A lot higher. Much much higher." -
+"Quality over quantity, like it has been so far." And: Party Portal open to the world, not only Las Vegas.
+
+### The wall: 2,239 -> 6,180 videos, 491 -> 1,265 channels
+Searched on 20 December: 17,022 long videos across eight lanes. Kept only full sets and full shows from the people
+who own them (the artists, the festivals, the clubs, the fashion houses and the media that film the shows), never
+clips, reactions or re-uploads, and never a slow-motion edit or a close-up. Every kept video was then played inside
+this site's own page on 20 December: 3,941 played, 13 refused to play outside YouTube and were left out.
+
+| Lane | Videos before | Videos now |
+|---|---|---|
+| Rock Live | 383 | 643 |
+| Swim & Bikini Runway | 253 | 383 |
+| Fashion Week Runway | 119 | 499 |
+| Festival Mainstage | 172 | 1,472 |
+| Cercle & Scenic | 181 | 476 |
+| Arena Concerts | 51 | 132 |
+| Club & Boiler Room | 167 | 1,101 |
+| Rave, DnB & Hard Techno | 79 | 640 |
+
+- New full-concert sources for Rock Live: Pinkpop's own archive, Resurrection Fest, Bloodstock and Qello Concerts.
+- Swim & Bikini Runway: full Miami Swim Week, Paraiso and Art Hearts shows.
+- Rock Live, Swim, Fashion, Rave and Arena Concerts come up more often on the wall.
+- channels.json is 990 KB (254 KB as sent to a browser; was 95 KB). The page and the curator read it as before:
+  curate.py checked all 1,265 channels on the new file and kept them all.
+
+### The calendar: open to the world
+- 11 more cities from 19hz: Chicago, Seattle, Toronto, Vancouver, Atlanta, Denver, Washington DC, Boston, Detroit,
+  Phoenix and Portland, each night at 9 pm local time (Bay Area and Texas now 40 nights each).
+- The Where row starts with Worldwide; Las Vegas is last. Measured on a full build on 20 December: 1,268 events and
+  46 festivals - Worldwide 490, Las Vegas 688, Miami 74, Ibiza 3.
+- curate.py now walks the whole catalogue over the day instead of the same first part each run.
+- The service worker is party-portal-v10, so phones pick up the new page on their next visit.
+
 ## v3.5.0 — The whole Las Vegas calendar: shows, burlesque, comedy & magic, attractions (7 Dec 2026)
 
 Asked for on 7 December: "every live venue, ticketed event, attraction, burlesque shows, and every type of event we
