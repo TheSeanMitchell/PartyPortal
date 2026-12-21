@@ -1332,7 +1332,22 @@ _HZ_TAGS_OK = re.compile(r"house|techno|edm|dnb|drum|jungle|trance|bass|dubstep|
 def _strip_tags(s):
     return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
-def _hz_parse(page, region_default, metro):
+_HZ_TZ = {"19hz Bay Area": "America/Los_Angeles", "19hz Texas": "America/Chicago", "19hz Chicago": "America/Chicago",
+          "19hz Seattle": "America/Los_Angeles", "19hz Toronto": "America/Toronto", "19hz Vancouver": "America/Vancouver",
+          "19hz Atlanta": "America/New_York", "19hz Denver": "America/Denver", "19hz Washington DC": "America/New_York",
+          "19hz Boston": "America/New_York", "19hz Detroit": "America/Detroit", "19hz Phoenix": "America/Phoenix",
+          "19hz Portland": "America/Los_Angeles"}
+
+
+def _hz_local_ts(y, mo, d, tzname):
+    """3.6: 9 pm in the city's own time zone (the world rows used 20:00 UTC - mid-afternoon in America)."""
+    try:
+        return int(datetime(y, mo, d, 21, 0, tzinfo=_ZoneInfo(tzname)).timestamp())
+    except Exception:
+        return None
+
+
+def _hz_parse(page, region_default, metro, tzname=None):
     out = []
     for row in _HZ_ROW.findall(page):
         cells = _HZ_TD.findall(row)
@@ -1357,9 +1372,10 @@ def _hz_parse(page, region_default, metro):
         if not name or len(name) < 3:
             continue
         reg = region_default if (not city or metro.search(city)) else "world"
+        local = _hz_local_ts(y, mo, d, tzname) if (tzname and region_default == "world") else None
         out.append({"artist": name[:80], "venue": venue[:80] or city, "type": "club", "city": city or "",
                     "region": reg, "date": "%04d-%02d-%02d" % (y, mo, d),
-                    "ts": (lv_ts(y, mo, d, 21) if region_default in ("vegas", "la")      # 3.3: Pacific time, PST/PDT
+                    "ts": (local if local else lv_ts(y, mo, d, 21) if region_default in ("vegas", "la")      # 3.3: Pacific time, PST/PDT
                            else _cal.timegm((y, mo, d, 20, 0, 0, 0, 0, 0)) + (7 * 3600 if region_default != "world" else 0)),
                     "url": url if url.startswith("http") else "https://19hz.info", "src": "19hz.info"})
     return out
@@ -1374,9 +1390,23 @@ CAL_SOURCES = [
     ("Discotech Miami",   "https://www.discotech.me/miami/events/", "ld", "Miami", "club", "Miami", "miami", 40),
     ("19hz Miami",        "https://19hz.info/eventlisting_Miami.php", "hz", "", "club", "Miami", "miami", 40),
     ("19hz Los Angeles",  "https://19hz.info/eventlisting_LosAngeles.php", "hz", "", "club", "Los Angeles", "la", 45),
-    ("19hz Bay Area",     "https://19hz.info/eventlisting_BayArea.php", "hz", "", "club", "San Francisco", "world", 15),
+    ("19hz Bay Area",     "https://19hz.info/eventlisting_BayArea.php", "hz", "", "club", "San Francisco", "world", 40),
     ("19hz Las Vegas",    "https://19hz.info/eventlisting_LasVegas.php", "hz", "", "club", "Las Vegas", "vegas", 40),
-    ("19hz Texas",        "https://19hz.info/eventlisting_Texas.php", "hz", "", "club", "Texas", "world", 12),
+    ("19hz Texas",        "https://19hz.info/eventlisting_Texas.php", "hz", "", "club", "Texas", "world", 40),
+    # 3.6 (ORDER-713 A8, the user 19 Dec 2026: Party Portal open to the world - BleauRadar now covers Las Vegas, so
+    # Vegas stays but is no longer the centre). Every party city 19hz.info lists (it has no robots.txt limits;
+    # measured 20 Dec: each page answered with its own nights).
+    ("19hz Chicago",      "https://19hz.info/eventlisting_CHI.php", "hz", "", "club", "Chicago", "world", 40),
+    ("19hz Seattle",      "https://19hz.info/eventlisting_Seattle.php", "hz", "", "club", "Seattle", "world", 40),
+    ("19hz Toronto",      "https://19hz.info/eventlisting_Toronto.php", "hz", "", "club", "Toronto", "world", 40),
+    ("19hz Vancouver",    "https://19hz.info/eventlisting_BC.php", "hz", "", "club", "Vancouver", "world", 30),
+    ("19hz Atlanta",      "https://19hz.info/eventlisting_Atlanta.php", "hz", "", "club", "Atlanta", "world", 30),
+    ("19hz Denver",       "https://19hz.info/eventlisting_Denver.php", "hz", "", "club", "Denver", "world", 30),
+    ("19hz Washington DC", "https://19hz.info/eventlisting_DC.php", "hz", "", "club", "Washington, DC", "world", 30),
+    ("19hz Boston",       "https://19hz.info/eventlisting_Massachusetts.php", "hz", "", "club", "Boston", "world", 30),
+    ("19hz Detroit",      "https://19hz.info/eventlisting_Detroit.php", "hz", "", "club", "Detroit", "world", 30),
+    ("19hz Phoenix",      "https://19hz.info/eventlisting_Phoenix.php", "hz", "", "club", "Phoenix", "world", 30),
+    ("19hz Portland",     "https://19hz.info/eventlisting_ORE.php", "hz", "", "club", "Portland", "world", 30),
     ("Eventbrite NYC",    "https://www.eventbrite.com/d/ny--new-york/nightlife/", "eb", "New York", "club", "New York", "nyc", 30),
     ("Eventbrite NYC parties", "https://www.eventbrite.com/d/ny--new-york/parties/", "eb", "New York", "club", "New York", "nyc", 30),
     ("Eventbrite LA",     "https://www.eventbrite.com/d/ca--los-angeles/nightlife/", "eb", "Los Angeles", "club", "Los Angeles", "la", 20),
@@ -1522,7 +1552,7 @@ def scrape_world():
             return label, []
         if kind == "hz":
             metro = _LA_METRO if region == "la" else (_MIAMI_METRO if region == "miami" else re.compile(re.escape(dcity), re.I))
-            evs = _hz_parse(page, region, metro)
+            evs = _hz_parse(page, region, metro, _HZ_TZ.get(label))
         else:
             evs = _jsonld_events(page, dvenue, dtype, dcity, None, label.replace(" parties", ""))
             for e in evs:
@@ -2614,7 +2644,7 @@ if __name__ == "__main__":
         _vg_ev = [e for e in _ev.get("events", []) if e.get("region") == "vegas"]
         _now_h = int(time.time())
         health = {
-            "version": "3.5.0",
+            "version": "3.6.0",
             "built_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "build_seconds": round(time.time() - _T0, 1),
             "feeds": {"total": len(CULTURE_SOURCES),
