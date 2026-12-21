@@ -1,7 +1,7 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-21T08:12:19Z",
- "build_seconds": 34.3,
+ "built_utc": "2026-12-21T13:56:19Z",
+ "build_seconds": 97.4,
  "feeds": {
   "total": 253,
   "returned_items": 242,
@@ -10,44 +10,45 @@
   "failed_names": []
  },
  "news": {
-  "items": 96,
-  "multi_outlet": 42,
-  "hot": 38,
+  "items": 140,
+  "multi_outlet": 53,
+  "hot": 39,
   "tabs": {
-   "Las Vegas": 10,
-   "Tickets & Lineups": 6,
+   "Las Vegas": 9,
+   "Tickets & Lineups": 10,
    "Fashion & Swim": 12,
    "Ibiza & Global": 8,
-   "Festivals": 10,
-   "Hip-Hop": 10,
-   "Rock": 4,
-   "Retro & Culture": 3,
-   "Techno & House": 3,
-   "EDM & Dance": 5,
+   "Festivals": 18,
+   "Hip-Hop": 9,
+   "Rock": 14,
+   "Retro & Culture": 6,
+   "Techno & House": 6,
+   "EDM & Dance": 12,
    "Nightlife & Clubs": 9,
-   "Pop & Tours": 16
+   "Pop & Tours": 27
   },
   "promo_filtered": {
-   "horoscope": 6,
-   "how to watch": 18,
+   "horoscope": 7,
+   "off-topic outlet": 27,
+   "how to watch": 15,
+   "promo publisher": 1,
    "shopping": 2,
-   "off-topic outlet": 22,
-   "ticket how-to": 4,
-   "promo code": 2,
+   "ticket how-to": 2,
+   "promo code": 1,
    "betting": 2,
    "quiz / poll": 1,
-   "ticket resale": 3
+   "ticket resale": 1
   }
  },
  "calendar": {
-  "events": 1215,
+  "events": 1207,
   "festivals": 45,
-  "events_updated": 1797840739,
+  "events_updated": 1797861379,
   "las_vegas": {
-   "next_30_days": 447,
-   "next_60_days": 592,
-   "next_120_days": 685,
-   "venues": 87
+   "next_30_days": 448,
+   "next_60_days": 588,
+   "next_120_days": 677,
+   "venues": 89
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
@@ -134,11 +135,11 @@
    "Concerts.Vegas cirque-du-soleil-o": 16,
    "Concerts.Vegas cirque-du-soleil-mystere": 16,
    "Concerts.Vegas sahara": 24,
-   "Concerts.Vegas horseshoe": 18,
+   "Concerts.Vegas horseshoe": 19,
    "Concerts.Vegas linq": 16,
    "Concerts.Vegas paris": 0,
    "Concerts.Vegas luxor": 18,
-   "Concerts.Vegas las-vegas": 22,
+   "Concerts.Vegas las-vegas": 24,
    "Concerts.Vegas comedy": 30,
    "Concerts.Vegas magic-shows": 0,
    "Concerts.Vegas burlesque-shows": 0,
@@ -149,7 +150,7 @@
    "No Cover xs-nightclub": 2,
    "No Cover omnia-nightclub-las-vegas": 6,
    "No Cover marquee-nightclub-las-vegas": 5,
-   "No Cover tao-nightclub-las-vegas": 5,
+   "No Cover tao-nightclub-las-vegas": 4,
    "No Cover hakkasan-nightclub": 4,
    "No Cover liv-nightclub": 1,
    "No Cover jewel-nightclub": 0,
@@ -174,8 +175,8 @@
    "No Cover las-vegas-edm-club": 0,
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
-   "Wynn Nightlife XS (official)": 31,
-   "Las Vegas (merged)": 685,
+   "Wynn Nightlife XS (official)": 22,
+   "Las Vegas (merged)": 677,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -199,7 +200,7 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 0
+   "Las Vegas first seen this build": 2
   }
  },
  "onsale": {
