@@ -1,37 +1,37 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-21T08:00:15Z",
- "build_seconds": 49.1,
+ "built_utc": "2026-12-21T08:12:19Z",
+ "build_seconds": 34.3,
  "feeds": {
   "total": 253,
-  "returned_items": 243,
-  "empty": 10,
+  "returned_items": 242,
+  "empty": 11,
   "failed": 0,
   "failed_names": []
  },
  "news": {
-  "items": 92,
+  "items": 96,
   "multi_outlet": 42,
-  "hot": 41,
+  "hot": 38,
   "tabs": {
-   "Las Vegas": 9,
+   "Las Vegas": 10,
    "Tickets & Lineups": 6,
-   "Fashion & Swim": 11,
-   "Ibiza & Global": 7,
+   "Fashion & Swim": 12,
+   "Ibiza & Global": 8,
    "Festivals": 10,
    "Hip-Hop": 10,
    "Rock": 4,
    "Retro & Culture": 3,
    "Techno & House": 3,
    "EDM & Dance": 5,
-   "Nightlife & Clubs": 7,
-   "Pop & Tours": 17
+   "Nightlife & Clubs": 9,
+   "Pop & Tours": 16
   },
   "promo_filtered": {
-   "horoscope": 5,
+   "horoscope": 6,
    "how to watch": 18,
    "shopping": 2,
-   "off-topic outlet": 23,
+   "off-topic outlet": 22,
    "ticket how-to": 4,
    "promo code": 2,
    "betting": 2,
@@ -40,13 +40,13 @@
   }
  },
  "calendar": {
-  "events": 1216,
+  "events": 1215,
   "festivals": 45,
-  "events_updated": 1797840015,
+  "events_updated": 1797840739,
   "las_vegas": {
-   "next_30_days": 448,
-   "next_60_days": 593,
-   "next_120_days": 686,
+   "next_30_days": 447,
+   "next_60_days": 592,
+   "next_120_days": 685,
    "venues": 87
   },
   "sources": {
@@ -147,7 +147,7 @@
    "Concerts.Vegas this-week": 19,
    "No Cover zouk-nightclub": 1,
    "No Cover xs-nightclub": 2,
-   "No Cover omnia-nightclub-las-vegas": 7,
+   "No Cover omnia-nightclub-las-vegas": 6,
    "No Cover marquee-nightclub-las-vegas": 5,
    "No Cover tao-nightclub-las-vegas": 5,
    "No Cover hakkasan-nightclub": 4,
@@ -175,7 +175,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 31,
-   "Las Vegas (merged)": 686,
+   "Las Vegas (merged)": 685,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -199,7 +199,7 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 8
+   "Las Vegas first seen this build": 0
   }
  },
  "onsale": {
@@ -230,7 +230,7 @@
  },
  "channels": {
   "channels": 1265,
-  "videos": 6180,
+  "videos": 6179,
   "live": 86
  }
 }
