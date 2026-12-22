@@ -1,55 +1,59 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-21T23:57:30Z",
- "build_seconds": 49.4,
+ "built_utc": "2026-12-22T13:16:49Z",
+ "build_seconds": 44.8,
  "feeds": {
   "total": 253,
-  "returned_items": 241,
-  "empty": 12,
-  "failed": 0,
-  "failed_names": []
+  "returned_items": 238,
+  "empty": 13,
+  "failed": 2,
+  "failed_names": [
+   "HotNewHipHop",
+   "Majorca Daily Bulletin"
+  ]
  },
  "news": {
   "items": 140,
-  "multi_outlet": 96,
-  "hot": 69,
+  "multi_outlet": 81,
+  "hot": 73,
   "tabs": {
-   "Las Vegas": 14,
-   "Tickets & Lineups": 9,
-   "Fashion & Swim": 7,
-   "Ibiza & Global": 8,
-   "Festivals": 23,
-   "Hip-Hop": 9,
-   "Rock": 8,
+   "Las Vegas": 12,
+   "Tickets & Lineups": 8,
+   "Fashion & Swim": 9,
+   "Ibiza & Global": 7,
+   "Festivals": 14,
+   "Hip-Hop": 6,
+   "Rock": 7,
    "Retro & Culture": 6,
-   "Techno & House": 7,
-   "EDM & Dance": 7,
-   "Nightlife & Clubs": 8,
-   "Pop & Tours": 34
+   "Techno & House": 6,
+   "EDM & Dance": 12,
+   "Nightlife & Clubs": 15,
+   "Pop & Tours": 38
   },
   "promo_filtered": {
-   "shopping": 4,
-   "promo code": 2,
+   "shopping": 8,
+   "horoscope": 6,
+   "off-topic outlet": 25,
+   "promo code": 4,
+   "ticket resale": 3,
    "ticket how-to": 2,
-   "off-topic outlet": 29,
-   "promo publisher": 3,
-   "how to watch": 15,
+   "how to watch": 7,
    "quiz / poll": 2,
    "sponsored": 1,
+   "promo publisher": 2,
    "betting": 2,
-   "horoscope": 8,
    "puzzle answers": 1
   }
  },
  "calendar": {
-  "events": 1228,
+  "events": 1222,
   "festivals": 45,
-  "events_updated": 1797897450,
+  "events_updated": 1797945409,
   "las_vegas": {
-   "next_30_days": 461,
-   "next_60_days": 605,
-   "next_120_days": 698,
-   "venues": 91
+   "next_30_days": 460,
+   "next_60_days": 607,
+   "next_120_days": 692,
+   "venues": 89
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
@@ -109,8 +113,8 @@
    "Concerts.Vegas atrium-showroom-at-the-luxor-hotel": 20,
    "Concerts.Vegas blue-man-theater-at-the-luxor-hotel": 20,
    "Concerts.Vegas bodies-the-exhibition-at-the-luxor-hotel": 0,
-   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 19,
-   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 19,
+   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 20,
+   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 20,
    "Concerts.Vegas bugsys-cabaret-at-flamingo-hotel": 21,
    "Concerts.Vegas jimmy-kimmels-comedy-club-at-the-linq": 20,
    "Concerts.Vegas the-magicians-room-at-the-linq": 20,
@@ -140,7 +144,7 @@
    "Concerts.Vegas linq": 16,
    "Concerts.Vegas paris": 0,
    "Concerts.Vegas luxor": 18,
-   "Concerts.Vegas las-vegas": 27,
+   "Concerts.Vegas las-vegas": 30,
    "Concerts.Vegas comedy": 30,
    "Concerts.Vegas magic-shows": 0,
    "Concerts.Vegas burlesque-shows": 0,
@@ -150,7 +154,7 @@
    "No Cover zouk-nightclub": 1,
    "No Cover xs-nightclub": 2,
    "No Cover omnia-nightclub-las-vegas": 6,
-   "No Cover marquee-nightclub-las-vegas": 5,
+   "No Cover marquee-nightclub-las-vegas": 4,
    "No Cover tao-nightclub-las-vegas": 4,
    "No Cover hakkasan-nightclub": 4,
    "No Cover liv-nightclub": 1,
@@ -177,7 +181,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 31,
-   "Las Vegas (merged)": 698,
+   "Las Vegas (merged)": 692,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -201,23 +205,23 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 3
+   "Las Vegas first seen this build": 0
   }
  },
  "onsale": {
   "alerts": 3,
   "sources": {
    "TicketNews": 3,
-   "Google News": 14,
+   "Google News": 8,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
  },
  "tickets": {
   "coming_up": {
-   "7_days": 24,
-   "30_days": 102,
-   "90_days": 221
+   "7_days": 23,
+   "30_days": 106,
+   "90_days": 222
   },
   "tags_90_days": {
    "nfr": 0,
