@@ -1,57 +1,56 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-27T12:26:50Z",
- "build_seconds": 41.7,
+ "built_utc": "2026-12-27T21:47:25Z",
+ "build_seconds": 153.3,
  "feeds": {
   "total": 253,
-  "returned_items": 235,
-  "empty": 18,
+  "returned_items": 234,
+  "empty": 19,
   "failed": 0,
   "failed_names": []
  },
  "news": {
   "items": 140,
-  "multi_outlet": 37,
-  "hot": 30,
+  "multi_outlet": 46,
+  "hot": 33,
   "tabs": {
-   "Las Vegas": 6,
-   "Tickets & Lineups": 8,
+   "Las Vegas": 9,
+   "Tickets & Lineups": 6,
    "Fashion & Swim": 7,
-   "Ibiza & Global": 8,
-   "Festivals": 17,
+   "Ibiza & Global": 7,
+   "Festivals": 18,
    "Hip-Hop": 10,
-   "Rock": 16,
-   "Retro & Culture": 6,
-   "Techno & House": 9,
-   "EDM & Dance": 6,
-   "Nightlife & Clubs": 22,
-   "Pop & Tours": 25
+   "Rock": 10,
+   "Retro & Culture": 10,
+   "Techno & House": 10,
+   "EDM & Dance": 12,
+   "Nightlife & Clubs": 13,
+   "Pop & Tours": 28
   },
   "promo_filtered": {
-   "off-topic outlet": 87,
-   "horoscope": 3,
-   "shopping": 11,
-   "how to watch": 14,
+   "how to watch": 11,
+   "shopping": 8,
+   "off-topic outlet": 77,
+   "quiz / poll": 3,
+   "horoscope": 4,
+   "puzzle answers": 2,
    "betting": 1,
-   "puzzle answers": 1,
-   "ticket how-to": 1,
-   "quiz / poll": 2,
-   "ticket resale": 1
+   "ticket how-to": 1
   }
  },
  "calendar": {
-  "events": 1198,
+  "events": 1172,
   "festivals": 45,
-  "events_updated": 1798374410,
+  "events_updated": 1798408045,
   "las_vegas": {
-   "next_30_days": 476,
-   "next_60_days": 579,
-   "next_120_days": 665,
-   "venues": 89
+   "next_30_days": 468,
+   "next_60_days": 562,
+   "next_120_days": 650,
+   "venues": 90
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
-   "Concerts.Vegas allegiant-stadium": 11,
+   "Concerts.Vegas allegiant-stadium": 10,
    "Concerts.Vegas schedule": 40,
    "Concerts.Vegas mgm-grand-garden-arena-events": 0,
    "Concerts.Vegas michelob-ultra-arena-events": 24,
@@ -63,7 +62,7 @@
    "Concerts.Vegas dolby-live-at-park-mgm-tickets": 22,
    "Concerts.Vegas colosseum-events": 0,
    "Concerts.Vegas virgin-hotels": 11,
-   "Concerts.Vegas resorts-world": 17,
+   "Concerts.Vegas resorts-world": 24,
    "Concerts.Vegas encore-events": 24,
    "Concerts.Vegas venetian": 24,
    "Concerts.Vegas pearl-concert-theater-at-palms-casino-resort": 20,
@@ -93,7 +92,7 @@
    "Concerts.Vegas backstage-bar-billiards": 0,
    "Concerts.Vegas bel-aire-backyard": 2,
    "Concerts.Vegas grey-witch": 2,
-   "Concerts.Vegas swan-dive-las-vegas": 8,
+   "Concerts.Vegas swan-dive-las-vegas": 9,
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 5,
@@ -144,7 +143,7 @@
    "Concerts.Vegas burlesque-shows": 0,
    "Concerts.Vegas adult-shows": 0,
    "Concerts.Vegas attractions": 0,
-   "Concerts.Vegas this-week": 8,
+   "Concerts.Vegas this-week": 6,
    "No Cover zouk-nightclub": 1,
    "No Cover xs-nightclub": 2,
    "No Cover omnia-nightclub-las-vegas": 4,
@@ -170,12 +169,12 @@
    "No Cover omnia-dayclub": 0,
    "No Cover stadium-swim": 0,
    "No Cover ghostbar-nightclub": 1,
-   "No Cover vinyl-room": 3,
+   "No Cover vinyl-room": 2,
    "No Cover las-vegas-edm-club": 0,
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
-   "Wynn Nightlife XS (official)": 31,
-   "Las Vegas (merged)": 665,
+   "Wynn Nightlife XS (official)": 8,
+   "Las Vegas (merged)": 650,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -185,7 +184,7 @@
    "19hz Chicago": 40,
    "19hz Seattle": 40,
    "19hz Toronto": 40,
-   "19hz Vancouver": 18,
+   "19hz Vancouver": 9,
    "19hz Atlanta": 30,
    "19hz Denver": 30,
    "19hz Washington DC": 30,
@@ -199,27 +198,27 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 6
+   "Las Vegas first seen this build": 9
   }
  },
  "onsale": {
   "alerts": 2,
   "sources": {
    "TicketNews": 2,
-   "Google News": 1,
+   "Google News": 2,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
  },
  "tickets": {
   "coming_up": {
-   "7_days": 57,
-   "30_days": 113,
+   "7_days": 54,
+   "30_days": 111,
    "90_days": 211
   },
   "tags_90_days": {
    "nfr": 0,
-   "holiday": 1,
+   "holiday": 0,
    "nye": 27,
    "special": 4
   },
@@ -229,8 +228,8 @@
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 1203,
-  "videos": 6115,
-  "live": 24
+  "channels": 1211,
+  "videos": 6123,
+  "live": 32
  }
 }
