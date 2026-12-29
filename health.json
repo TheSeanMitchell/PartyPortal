@@ -1,52 +1,54 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-29T01:24:44Z",
- "build_seconds": 53.2,
+ "built_utc": "2026-12-29T14:20:06Z",
+ "build_seconds": 37.0,
  "feeds": {
   "total": 253,
-  "returned_items": 235,
-  "empty": 18,
+  "returned_items": 238,
+  "empty": 15,
   "failed": 0,
   "failed_names": []
  },
  "news": {
   "items": 140,
-  "multi_outlet": 86,
-  "hot": 66,
+  "multi_outlet": 76,
+  "hot": 61,
   "tabs": {
-   "Las Vegas": 16,
-   "Tickets & Lineups": 6,
-   "Fashion & Swim": 10,
-   "Ibiza & Global": 12,
-   "Festivals": 10,
-   "Hip-Hop": 11,
-   "Rock": 10,
+   "Las Vegas": 14,
+   "Tickets & Lineups": 8,
+   "Fashion & Swim": 12,
+   "Ibiza & Global": 9,
+   "Festivals": 14,
+   "Hip-Hop": 7,
+   "Rock": 9,
    "Retro & Culture": 7,
-   "Techno & House": 8,
-   "EDM & Dance": 6,
-   "Nightlife & Clubs": 12,
-   "Pop & Tours": 32
+   "Techno & House": 6,
+   "EDM & Dance": 9,
+   "Nightlife & Clubs": 14,
+   "Pop & Tours": 31
   },
   "promo_filtered": {
-   "shopping": 7,
-   "horoscope": 6,
-   "off-topic outlet": 38,
-   "how to watch": 11,
-   "ticket how-to": 4,
+   "promo publisher": 3,
+   "off-topic outlet": 22,
+   "ticket how-to": 5,
+   "ticket resale": 1,
+   "horoscope": 9,
+   "how to watch": 14,
+   "shopping": 5,
+   "promo code": 1,
    "puzzle answers": 2,
-   "quiz / poll": 4,
-   "promo code": 2
+   "quiz / poll": 4
   }
  },
  "calendar": {
-  "events": 1196,
+  "events": 1194,
   "festivals": 45,
-  "events_updated": 1798507484,
+  "events_updated": 1798554006,
   "las_vegas": {
    "next_30_days": 474,
-   "next_60_days": 584,
-   "next_120_days": 674,
-   "venues": 91
+   "next_60_days": 591,
+   "next_120_days": 672,
+   "venues": 90
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
@@ -97,7 +99,7 @@
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 5,
    "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 15,
-   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 17,
+   "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 18,
    "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 20,
    "Concerts.Vegas liv-nightclub-at-fontainebleau": 7,
    "Concerts.Vegas thomas-mack-center": 0,
@@ -134,10 +136,10 @@
    "Concerts.Vegas cirque-du-soleil-mystere": 16,
    "Concerts.Vegas sahara": 24,
    "Concerts.Vegas horseshoe": 19,
-   "Concerts.Vegas linq": 17,
+   "Concerts.Vegas linq": 18,
    "Concerts.Vegas paris": 0,
    "Concerts.Vegas luxor": 18,
-   "Concerts.Vegas las-vegas": 27,
+   "Concerts.Vegas las-vegas": 30,
    "Concerts.Vegas comedy": 30,
    "Concerts.Vegas magic-shows": 0,
    "Concerts.Vegas burlesque-shows": 0,
@@ -147,7 +149,7 @@
    "No Cover zouk-nightclub": 1,
    "No Cover xs-nightclub": 2,
    "No Cover omnia-nightclub-las-vegas": 3,
-   "No Cover marquee-nightclub-las-vegas": 3,
+   "No Cover marquee-nightclub-las-vegas": 2,
    "No Cover tao-nightclub-las-vegas": 1,
    "No Cover hakkasan-nightclub": 2,
    "No Cover liv-nightclub": 1,
@@ -174,7 +176,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 31,
-   "Las Vegas (merged)": 674,
+   "Las Vegas (merged)": 672,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -198,28 +200,28 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 5
+   "Las Vegas first seen this build": 1
   }
  },
  "onsale": {
   "alerts": 2,
   "sources": {
    "TicketNews": 2,
-   "Google News": 3,
+   "Google News": 4,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
  },
  "tickets": {
   "coming_up": {
-   "7_days": 61,
-   "30_days": 121,
-   "90_days": 220
+   "7_days": 62,
+   "30_days": 124,
+   "90_days": 221
   },
   "tags_90_days": {
    "nfr": 0,
    "holiday": 0,
-   "nye": 35,
+   "nye": 36,
    "special": 4
   },
   "just_announced": 10,
@@ -228,8 +230,8 @@
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 1221,
-  "videos": 6133,
-  "live": 42
+  "channels": 1222,
+  "videos": 6134,
+  "live": 43
  }
 }
