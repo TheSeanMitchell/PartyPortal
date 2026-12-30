@@ -1,53 +1,53 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-30T13:30:16Z",
- "build_seconds": 72.1,
+ "built_utc": "2026-12-30T23:09:41Z",
+ "build_seconds": 46.0,
  "feeds": {
   "total": 253,
-  "returned_items": 237,
-  "empty": 16,
+  "returned_items": 239,
+  "empty": 14,
   "failed": 0,
   "failed_names": []
  },
  "news": {
   "items": 140,
-  "multi_outlet": 65,
-  "hot": 53,
+  "multi_outlet": 90,
+  "hot": 58,
   "tabs": {
-   "Las Vegas": 19,
-   "Tickets & Lineups": 9,
-   "Fashion & Swim": 10,
-   "Ibiza & Global": 6,
-   "Festivals": 12,
-   "Hip-Hop": 6,
-   "Rock": 12,
+   "Las Vegas": 21,
+   "Tickets & Lineups": 8,
+   "Fashion & Swim": 7,
+   "Ibiza & Global": 8,
+   "Festivals": 14,
+   "Hip-Hop": 10,
+   "Rock": 10,
    "Retro & Culture": 6,
    "Techno & House": 6,
-   "EDM & Dance": 7,
-   "Nightlife & Clubs": 19,
+   "EDM & Dance": 6,
+   "Nightlife & Clubs": 16,
    "Pop & Tours": 28
   },
   "promo_filtered": {
-   "ticket resale": 5,
-   "how to watch": 7,
-   "shopping": 7,
+   "how to watch": 15,
+   "shopping": 8,
+   "promo publisher": 3,
+   "promo code": 4,
+   "off-topic outlet": 18,
+   "quiz / poll": 3,
    "horoscope": 6,
-   "ticket how-to": 6,
-   "off-topic outlet": 19,
-   "promo code": 3,
-   "puzzle answers": 2,
-   "lottery": 1,
-   "promo publisher": 2,
-   "quiz / poll": 3
+   "ticket resale": 5,
+   "ticket how-to": 5,
+   "puzzle answers": 1,
+   "lottery": 1
   }
  },
  "calendar": {
-  "events": 1203,
+  "events": 1233,
   "festivals": 45,
-  "events_updated": 1798637416,
+  "events_updated": 1798672181,
   "las_vegas": {
-   "next_30_days": 463,
-   "next_60_days": 585,
+   "next_30_days": 465,
+   "next_60_days": 584,
    "next_120_days": 655,
    "venues": 88
   },
@@ -64,7 +64,7 @@
    "Concerts.Vegas bleaulive-theater-at-fontainebleau-las-vegas": 20,
    "Concerts.Vegas dolby-live-at-park-mgm-tickets": 22,
    "Concerts.Vegas colosseum-events": 0,
-   "Concerts.Vegas virgin-hotels": 12,
+   "Concerts.Vegas virgin-hotels": 13,
    "Concerts.Vegas resorts-world": 24,
    "Concerts.Vegas encore-events": 24,
    "Concerts.Vegas venetian": 24,
@@ -95,7 +95,7 @@
    "Concerts.Vegas backstage-bar-billiards": 0,
    "Concerts.Vegas bel-aire-backyard": 2,
    "Concerts.Vegas grey-witch": 2,
-   "Concerts.Vegas swan-dive-las-vegas": 8,
+   "Concerts.Vegas swan-dive-las-vegas": 9,
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
    "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 5,
@@ -109,9 +109,9 @@
    "Concerts.Vegas atrium-showroom-at-the-luxor-hotel": 20,
    "Concerts.Vegas blue-man-theater-at-the-luxor-hotel": 20,
    "Concerts.Vegas bodies-the-exhibition-at-the-luxor-hotel": 0,
-   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 21,
-   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 21,
-   "Concerts.Vegas bugsys-cabaret-at-flamingo-hotel": 17,
+   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 20,
+   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 20,
+   "Concerts.Vegas bugsys-cabaret-at-flamingo-hotel": 15,
    "Concerts.Vegas jimmy-kimmels-comedy-club-at-the-linq": 20,
    "Concerts.Vegas the-magicians-room-at-the-linq": 20,
    "Concerts.Vegas mat-franco-theater-at-the-linq": 20,
@@ -136,10 +136,10 @@
    "Concerts.Vegas cirque-du-soleil-o": 16,
    "Concerts.Vegas cirque-du-soleil-mystere": 16,
    "Concerts.Vegas sahara": 24,
-   "Concerts.Vegas horseshoe": 19,
+   "Concerts.Vegas horseshoe": 18,
    "Concerts.Vegas linq": 16,
    "Concerts.Vegas paris": 0,
-   "Concerts.Vegas luxor": 18,
+   "Concerts.Vegas luxor": 17,
    "Concerts.Vegas las-vegas": 30,
    "Concerts.Vegas comedy": 30,
    "Concerts.Vegas magic-shows": 0,
@@ -172,7 +172,7 @@
    "No Cover omnia-dayclub": 0,
    "No Cover stadium-swim": 0,
    "No Cover ghostbar-nightclub": 1,
-   "No Cover vinyl-room": 1,
+   "No Cover vinyl-room": 0,
    "No Cover las-vegas-edm-club": 0,
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
@@ -192,7 +192,7 @@
    "19hz Denver": 30,
    "19hz Washington DC": 30,
    "19hz Boston": 30,
-   "19hz Detroit": 0,
+   "19hz Detroit": 30,
    "19hz Phoenix": 30,
    "19hz Portland": 30,
    "Eventbrite NYC": 12,
@@ -201,14 +201,14 @@
    "Eventbrite Miami": 17,
    "Eventbrite London": 13,
    "Eventbrite Ibiza": 2,
-   "Las Vegas first seen this build": 1
+   "Las Vegas first seen this build": 2
   }
  },
  "onsale": {
   "alerts": 2,
   "sources": {
    "TicketNews": 2,
-   "Google News": 4,
+   "Google News": 1,
    "Ticketmaster": 0
   },
   "ticketmaster_key": false
@@ -216,23 +216,23 @@
  "tickets": {
   "coming_up": {
    "7_days": 60,
-   "30_days": 128,
-   "90_days": 223
+   "30_days": 131,
+   "90_days": 225
   },
   "tags_90_days": {
    "nfr": 0,
    "holiday": 0,
-   "nye": 39,
+   "nye": 40,
    "special": 4
   },
-  "just_announced": 9,
+  "just_announced": 10,
   "going_on_sale": 2,
   "just_went_on_sale": 0,
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 1223,
-  "videos": 6135,
-  "live": 44
+  "channels": 1225,
+  "videos": 6137,
+  "live": 46
  }
 }
