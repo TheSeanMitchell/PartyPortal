@@ -1,7 +1,7 @@
 {
  "version": "3.6.0",
- "built_utc": "2026-12-31T13:44:28Z",
- "build_seconds": 37.4,
+ "built_utc": "2026-12-31T23:00:13Z",
+ "build_seconds": 33.9,
  "feeds": {
   "total": 253,
   "returned_items": 239,
@@ -11,50 +11,49 @@
  },
  "news": {
   "items": 140,
-  "multi_outlet": 67,
-  "hot": 57,
+  "multi_outlet": 98,
+  "hot": 67,
   "tabs": {
-   "Las Vegas": 16,
-   "Tickets & Lineups": 10,
-   "Fashion & Swim": 10,
-   "Ibiza & Global": 8,
-   "Festivals": 11,
-   "Hip-Hop": 8,
-   "Rock": 8,
-   "Retro & Culture": 8,
+   "Las Vegas": 20,
+   "Tickets & Lineups": 9,
+   "Fashion & Swim": 8,
+   "Ibiza & Global": 6,
+   "Festivals": 9,
+   "Hip-Hop": 13,
+   "Rock": 6,
+   "Retro & Culture": 7,
    "Techno & House": 6,
-   "EDM & Dance": 11,
-   "Nightlife & Clubs": 17,
-   "Pop & Tours": 27
+   "EDM & Dance": 8,
+   "Nightlife & Clubs": 15,
+   "Pop & Tours": 33
   },
   "promo_filtered": {
-   "off-topic outlet": 20,
-   "how to watch": 14,
-   "sponsored": 1,
-   "horoscope": 8,
-   "shopping": 4,
-   "quiz / poll": 3,
-   "ticket how-to": 5,
-   "promo code": 4,
-   "puzzle answers": 1,
+   "how to watch": 18,
+   "off-topic outlet": 34,
+   "betting": 1,
    "promo publisher": 5,
-   "ticket resale": 4,
-   "lottery": 1
+   "shopping": 4,
+   "sponsored": 1,
+   "horoscope": 9,
+   "quiz / poll": 3,
+   "ticket how-to": 6,
+   "promo code": 4,
+   "ticket resale": 4
   }
  },
  "calendar": {
   "events": 1165,
-  "festivals": 45,
-  "events_updated": 1798724668,
+  "festivals": 41,
+  "events_updated": 1798758013,
   "las_vegas": {
    "next_30_days": 457,
    "next_60_days": 571,
-   "next_120_days": 642,
+   "next_120_days": 640,
    "venues": 86
   },
   "sources": {
    "Concerts.Vegas t-mobile-arena-events": 0,
-   "Concerts.Vegas allegiant-stadium": 10,
+   "Concerts.Vegas allegiant-stadium": 9,
    "Concerts.Vegas schedule": 40,
    "Concerts.Vegas mgm-grand-garden-arena-events": 0,
    "Concerts.Vegas michelob-ultra-arena-events": 24,
@@ -79,7 +78,7 @@
    "Concerts.Vegas the-showroom-at-the-golden-nugget": 20,
    "Concerts.Vegas showroom-at-south-point-hotel-and-casino": 20,
    "Concerts.Vegas orleans-showroom-at-the-orleans-hotel": 0,
-   "Concerts.Vegas chrome-showroom-at-santa-fe-station-casino": 9,
+   "Concerts.Vegas chrome-showroom-at-santa-fe-station-casino": 7,
    "Concerts.Vegas penn-teller-theater-at-rio-las-vegas": 0,
    "Concerts.Vegas criss-angel-theater-at-planet-hollywood-resort-casino": 0,
    "Concerts.Vegas mgm-grand": 24,
@@ -99,19 +98,19 @@
    "Concerts.Vegas swan-dive-las-vegas": 9,
    "Concerts.Vegas substance": 2,
    "Concerts.Vegas the-usual-place": 1,
-   "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 5,
-   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 13,
+   "Concerts.Vegas the-railhead-boulder-station-hotel-casino": 4,
+   "Concerts.Vegas marquee-dayclub-at-cosmopolitan-hotel": 15,
    "Concerts.Vegas marquee-nightclub-at-cosmopolitan-hotel": 16,
    "Concerts.Vegas omnia-nightclub-las-vegas-at-caesars-palace": 20,
-   "Concerts.Vegas liv-nightclub-at-fontainebleau": 7,
+   "Concerts.Vegas liv-nightclub-at-fontainebleau": 13,
    "Concerts.Vegas thomas-mack-center": 0,
    "Concerts.Vegas sports": 29,
    "Concerts.Vegas sphere": 26,
    "Concerts.Vegas atrium-showroom-at-the-luxor-hotel": 20,
    "Concerts.Vegas blue-man-theater-at-the-luxor-hotel": 20,
    "Concerts.Vegas bodies-the-exhibition-at-the-luxor-hotel": 0,
-   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 20,
-   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 20,
+   "Concerts.Vegas thunderland-showroom-at-excalibur-hotel-casino": 21,
+   "Concerts.Vegas excalibur-arena-at-excalibur-hotel-casino": 21,
    "Concerts.Vegas bugsys-cabaret-at-flamingo-hotel": 16,
    "Concerts.Vegas jimmy-kimmels-comedy-club-at-the-linq": 20,
    "Concerts.Vegas the-magicians-room-at-the-linq": 20,
@@ -140,14 +139,14 @@
    "Concerts.Vegas horseshoe": 18,
    "Concerts.Vegas linq": 17,
    "Concerts.Vegas paris": 0,
-   "Concerts.Vegas luxor": 18,
-   "Concerts.Vegas las-vegas": 30,
+   "Concerts.Vegas luxor": 17,
+   "Concerts.Vegas las-vegas": 28,
    "Concerts.Vegas comedy": 30,
    "Concerts.Vegas magic-shows": 0,
    "Concerts.Vegas burlesque-shows": 0,
    "Concerts.Vegas adult-shows": 0,
    "Concerts.Vegas attractions": 0,
-   "Concerts.Vegas this-week": 27,
+   "Concerts.Vegas this-week": 17,
    "No Cover zouk-nightclub": 1,
    "No Cover xs-nightclub": 1,
    "No Cover omnia-nightclub-las-vegas": 1,
@@ -178,7 +177,7 @@
    "No Cover las-vegas-hip-hop-club": 0,
    "No Cover las-vegas-dayclub": 0,
    "Wynn Nightlife XS (official)": 30,
-   "Las Vegas (merged)": 642,
+   "Las Vegas (merged)": 640,
    "Discotech Miami": 20,
    "19hz Miami": 40,
    "19hz Los Angeles": 45,
@@ -188,7 +187,7 @@
    "19hz Chicago": 40,
    "19hz Seattle": 40,
    "19hz Toronto": 40,
-   "19hz Vancouver": 8,
+   "19hz Vancouver": 9,
    "19hz Atlanta": 30,
    "19hz Denver": 30,
    "19hz Washington DC": 30,
@@ -202,7 +201,7 @@
    "Eventbrite Miami": 0,
    "Eventbrite London": 0,
    "Eventbrite Ibiza": 0,
-   "Las Vegas first seen this build": 2
+   "Las Vegas first seen this build": 12
   }
  },
  "onsale": {
@@ -216,24 +215,24 @@
  },
  "tickets": {
   "coming_up": {
-   "7_days": 60,
-   "30_days": 131,
-   "90_days": 224
+   "7_days": 38,
+   "30_days": 107,
+   "90_days": 200
   },
   "tags_90_days": {
    "nfr": 0,
    "holiday": 0,
-   "nye": 39,
-   "special": 4
+   "nye": 24,
+   "special": 3
   },
-  "just_announced": 10,
+  "just_announced": 7,
   "going_on_sale": 2,
   "just_went_on_sale": 0,
   "seen_since": 1795788808
  },
  "channels": {
-  "channels": 1226,
-  "videos": 6138,
-  "live": 47
+  "channels": 1227,
+  "videos": 6139,
+  "live": 48
  }
 }
